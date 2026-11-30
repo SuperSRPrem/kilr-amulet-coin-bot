@@ -1764,16 +1764,16 @@
   "current_cycle_match_count": 1,
   "last_announced_event_time": "2026-11-29T22:30:00+00:00",
   "daily_quests": {
-    "date": "2026-11-29",
-    "created_at": "2026-11-29T00:01:36.949014+00:00",
+    "date": "2026-11-30",
+    "created_at": "2026-11-30T00:01:31.498962+00:00",
     "quests": {
       "easy": {
         "level": "easy",
         "kind": "map_wins",
-        "map": "Cliffs",
+        "map": "Desert",
         "target": 4,
         "reward": 50,
-        "text": "Win 4 times on Cliffs",
+        "text": "Win 4 times on Desert",
         "done_by": null,
         "done_at": null,
         "halfway_posted": false,
@@ -1782,10 +1782,10 @@
       "medium": {
         "level": "medium",
         "kind": "map_wins",
-        "map": "Pond",
-        "target": 6,
+        "map": "World 1",
+        "target": 3,
         "reward": 100,
-        "text": "Win 6 times on Pond",
+        "text": "Win 3 times on World 1",
         "done_by": null,
         "done_at": null,
         "halfway_posted": false,
@@ -1807,84 +1807,26 @@
     "data": {
       "easy": {},
       "medium": {},
-      "hard": {
-        "8wL5S": {
-          "World 2": 1
-        },
-        "piknk": {
-          "World 2": 1
-        },
-        "88529": {
-          "World 2": 1
-        },
-        "m9qTq": {
-          "World 2": 1
-        },
-        "5bBjn": {
-          "World 2": 1
-        },
-        "nWG8V": {
-          "World 2": 1
-        },
-        "wB85j": {
-          "World 2": 1
-        },
-        "eIoJe": {
-          "World 2": 1
-        },
-        "XjONh": {
-          "World 2": 1
-        },
-        "vd5yL": {
-          "World 2": 1
-        },
-        "q2gyB": {
-          "World 2": 1
-        },
-        "UmCsx": {
-          "World 2": 1
-        },
-        "tCGbW": {
-          "World 2": 1
-        },
-        "V7jdb": {
-          "World 2": 1
-        },
-        "CkDcW": {
-          "World 2": 1
-        },
-        "59ycQ": {
-          "World 2": 1
-        },
-        "WbGNM": {
-          "World 2": 1
-        },
-        "YtWd2": {
-          "World 2": 1
-        },
-        "vdqTd": {
-          "World 2": 1
-        }
-      }
+      "hard": {}
     }
   },
   "last_quest_day": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "quests": {
       "easy": {
-        "text": "Win 4 times on Pond",
+        "text": "Win 4 times on Cliffs",
         "reward": 50,
         "done_by": null,
         "done_at": null
       },
       "medium": {
-        "text": "Win 3 times on Caucasia",
+        "text": "Win 6 times on Pond",
         "reward": 100,
         "done_by": null,
         "done_at": null
       },
       "hard": {
-        "text": "Win 6 times on World 1",
+        "text": "Win 6 times on World 2",
         "reward": 150,
         "done_by": null,
         "done_at": null
@@ -26435,7 +26377,7 @@
     }
   },
   "win_last_id": "1576743097348522077",
-  "team_last_id": "1576745903543427397",
+  "team_last_id": "1576749879479242905",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
