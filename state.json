@@ -1742,7 +1742,7 @@
       "eligible_match_count": 19
     }
   ],
-  "last_seen_time": "2026-11-30T16:25:44+00:00",
+  "last_seen_time": "2026-11-30T16:42:14+00:00",
   "current_scores": {
     "yjQkb": {
       "points": 6.17,
@@ -1928,10 +1928,25 @@
       "points": 0.0,
       "match_count": 1,
       "last_score_time": "2026-11-30T16:25:44+00:00"
+    },
+    "2T988": {
+      "points": 18.99,
+      "match_count": 1,
+      "last_score_time": "2026-11-30T16:42:14+00:00"
+    },
+    "Ky27M": {
+      "points": 0.01,
+      "match_count": 1,
+      "last_score_time": "2026-11-30T16:42:14+00:00"
+    },
+    "LUPqy": {
+      "points": 0.0,
+      "match_count": 1,
+      "last_score_time": "2026-11-30T16:42:14+00:00"
     }
   },
   "current_cycle_started_at": "2026-11-29T22:30:00+00:00",
-  "current_cycle_match_count": 8,
+  "current_cycle_match_count": 9,
   "last_announced_event_time": "2026-11-29T22:30:00+00:00",
   "daily_quests": {
     "date": "2026-11-30",
@@ -26673,10 +26688,27 @@
       "claim_ids": [
         "1576997692150644757"
       ]
+    },
+    "1577001840757702788": {
+      "id": "1577001840757702788",
+      "time": "2026-11-30T16:42:14+00:00",
+      "map": "Japan",
+      "prev": "10.90900",
+      "curr": "10.93943",
+      "contest": false,
+      "accounts": [
+        "2T988```"
+      ],
+      "claims": [],
+      "points": 20,
+      "posted": false,
+      "claim_ids": [
+        "1577001841902755972"
+      ]
     }
   },
-  "win_last_id": "1576997692150644757",
-  "team_last_id": "1576998988274733099",
+  "win_last_id": "1577001841902755972",
+  "team_last_id": "1577002684983156767",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
