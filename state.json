@@ -1756,7 +1756,7 @@
       "eligible_match_count": 6
     }
   ],
-  "last_seen_time": "2026-12-01T20:38:45+00:00",
+  "last_seen_time": "2026-12-01T20:56:34+00:00",
   "current_scores": {
     "v5bmB": {
       "points": 73.47999999999999,
@@ -1904,9 +1904,9 @@
       "last_score_time": "2026-12-01T13:30:05+00:00"
     },
     "eIoJe": {
-      "points": 51.400000000000006,
-      "match_count": 6,
-      "last_score_time": "2026-12-01T19:15:50+00:00"
+      "points": 69.69,
+      "match_count": 7,
+      "last_score_time": "2026-12-01T20:56:34+00:00"
     },
     "2TBdc": {
       "points": 5.28,
@@ -2682,10 +2682,60 @@
       "points": 1.07,
       "match_count": 1,
       "last_score_time": "2026-12-01T20:38:45+00:00"
+    },
+    "bKbQ4": {
+      "points": 5.24,
+      "match_count": 1,
+      "last_score_time": "2026-12-01T20:56:34+00:00"
+    },
+    "tK2C8": {
+      "points": 3.44,
+      "match_count": 1,
+      "last_score_time": "2026-12-01T20:56:34+00:00"
+    },
+    "sFxag": {
+      "points": 2.57,
+      "match_count": 1,
+      "last_score_time": "2026-12-01T20:56:34+00:00"
+    },
+    "BTyDW": {
+      "points": 2.28,
+      "match_count": 1,
+      "last_score_time": "2026-12-01T20:56:34+00:00"
+    },
+    "CYS2a": {
+      "points": 1.86,
+      "match_count": 1,
+      "last_score_time": "2026-12-01T20:56:34+00:00"
+    },
+    "77B7q": {
+      "points": 1.73,
+      "match_count": 1,
+      "last_score_time": "2026-12-01T20:56:34+00:00"
+    },
+    "tYqcy": {
+      "points": 1.61,
+      "match_count": 1,
+      "last_score_time": "2026-12-01T20:56:34+00:00"
+    },
+    "EmDMt": {
+      "points": 1.43,
+      "match_count": 1,
+      "last_score_time": "2026-12-01T20:56:34+00:00"
+    },
+    "JdyGb": {
+      "points": 0.48,
+      "match_count": 1,
+      "last_score_time": "2026-12-01T20:56:34+00:00"
+    },
+    "BVC9q": {
+      "points": 0.05,
+      "match_count": 1,
+      "last_score_time": "2026-12-01T20:56:34+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-01T12:30:00+00:00",
-  "current_cycle_match_count": 23,
+  "current_cycle_match_count": 24,
   "last_announced_event_time": "2026-12-01T12:30:00+00:00",
   "daily_quests": {
     "date": "2026-12-01",
@@ -2788,7 +2838,8 @@
         },
         "eIoJe": {
           "Scandinavia": 2,
-          "Caucasia": 1
+          "Caucasia": 1,
+          "British Isles": 1
         },
         "Mjj9K": {
           "Scandinavia": 1
@@ -2942,6 +2993,36 @@
         },
         "KQjDM": {
           "Scandinavia": 1
+        },
+        "bKbQ4": {
+          "British Isles": 1
+        },
+        "tK2C8": {
+          "British Isles": 1
+        },
+        "sFxag": {
+          "British Isles": 1
+        },
+        "BTyDW": {
+          "British Isles": 1
+        },
+        "CYS2a": {
+          "British Isles": 1
+        },
+        "77B7q": {
+          "British Isles": 1
+        },
+        "tYqcy": {
+          "British Isles": 1
+        },
+        "EmDMt": {
+          "British Isles": 1
+        },
+        "JdyGb": {
+          "British Isles": 1
+        },
+        "BVC9q": {
+          "British Isles": 1
         }
       }
     }
@@ -28257,10 +28338,29 @@
       "claim_ids": [
         "1577423756438151189"
       ]
+    },
+    "1577428235619401931": {
+      "id": "1577428235619401931",
+      "time": "2026-12-01T20:56:34+00:00",
+      "map": "British Isles",
+      "prev": "11.88186",
+      "curr": "11.94300",
+      "contest": false,
+      "accounts": [
+        "eIoJe```"
+      ],
+      "claims": [
+        "1305799712087216198"
+      ],
+      "points": 43,
+      "posted": false,
+      "claim_ids": [
+        "1577428236579774486"
+      ]
     }
   },
-  "win_last_id": "1577423756438151189",
-  "team_last_id": "1577425417323806862",
+  "win_last_id": "1577428236579774486",
+  "team_last_id": "1577429417553174549",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
@@ -38007,6 +38107,13 @@
         "time": "2026-12-01T18:23:03+00:00",
         "block": "18:00-21:00",
         "points": 51
+      },
+      "1577428235619401931:1305799712087216198": {
+        "user": "1305799712087216198",
+        "game": "1577428235619401931",
+        "time": "2026-12-01T20:56:34+00:00",
+        "block": "18:00-21:00",
+        "points": 43
       }
     }
   },
