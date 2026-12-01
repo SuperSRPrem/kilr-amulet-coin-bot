@@ -1756,7 +1756,7 @@
       "eligible_match_count": 6
     }
   ],
-  "last_seen_time": "2026-12-01T19:15:50+00:00",
+  "last_seen_time": "2026-12-01T20:38:45+00:00",
   "current_scores": {
     "v5bmB": {
       "points": 73.47999999999999,
@@ -2667,10 +2667,25 @@
       "points": 0.06,
       "match_count": 1,
       "last_score_time": "2026-12-01T19:15:50+00:00"
+    },
+    "faajU": {
+      "points": 11.5,
+      "match_count": 1,
+      "last_score_time": "2026-12-01T20:38:45+00:00"
+    },
+    "7MJJD": {
+      "points": 3.43,
+      "match_count": 1,
+      "last_score_time": "2026-12-01T20:38:45+00:00"
+    },
+    "GueSH": {
+      "points": 1.07,
+      "match_count": 1,
+      "last_score_time": "2026-12-01T20:38:45+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-01T12:30:00+00:00",
-  "current_cycle_match_count": 22,
+  "current_cycle_match_count": 23,
   "last_announced_event_time": "2026-12-01T12:30:00+00:00",
   "daily_quests": {
     "date": "2026-12-01",
@@ -28225,10 +28240,27 @@
       "claim_ids": [
         "1577402884667080838"
       ]
+    },
+    "1577423755267940465": {
+      "id": "1577423755267940465",
+      "time": "2026-12-01T20:38:45+00:00",
+      "map": "Africa",
+      "prev": "11.87330",
+      "curr": "11.89838",
+      "contest": false,
+      "accounts": [
+        "GueSH```"
+      ],
+      "claims": [],
+      "points": 20,
+      "posted": false,
+      "claim_ids": [
+        "1577423756438151189"
+      ]
     }
   },
-  "win_last_id": "1577402884667080838",
-  "team_last_id": "1577421817218342943",
+  "win_last_id": "1577423756438151189",
+  "team_last_id": "1577425417323806862",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
