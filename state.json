@@ -2798,16 +2798,16 @@
   "current_cycle_match_count": 26,
   "last_announced_event_time": "2026-12-01T12:30:00+00:00",
   "daily_quests": {
-    "date": "2026-12-01",
-    "created_at": "2026-12-01T00:01:33.908042+00:00",
+    "date": "2026-12-02",
+    "created_at": "2026-12-02T00:01:29.028099+00:00",
     "quests": {
       "easy": {
         "level": "easy",
         "kind": "map_wins",
-        "map": "Cliffs",
+        "map": "Island Kingdom",
         "target": 4,
         "reward": 50,
-        "text": "Win 4 times on Cliffs",
+        "text": "Win 4 times on Island Kingdom",
         "done_by": null,
         "done_at": null,
         "halfway_posted": false,
@@ -2816,10 +2816,10 @@
       "medium": {
         "level": "medium",
         "kind": "map_wins",
-        "map": "Halo",
-        "target": 6,
+        "map": "Caucasia",
+        "target": 3,
         "reward": 100,
-        "text": "Win 6 times on Halo",
+        "text": "Win 3 times on Caucasia",
         "done_by": null,
         "done_at": null,
         "halfway_posted": false,
@@ -2840,300 +2840,33 @@
         "text": "Win on all regional maps",
         "done_by": null,
         "done_at": null,
-        "halfway_posted": true,
-        "last_leader": "eIoJe"
+        "halfway_posted": false,
+        "last_leader": null
       }
     },
     "data": {
       "easy": {},
       "medium": {},
-      "hard": {
-        "tv999": {
-          "Caucasia": 4
-        },
-        "_tFM4": {
-          "Caucasia": 2
-        },
-        "LJBVy": {
-          "Caucasia": 1
-        },
-        "Z2Yfi": {
-          "Caucasia": 3
-        },
-        "J9jtd": {
-          "Caucasia": 1
-        },
-        "v5bmB": {
-          "Caucasia": 1
-        },
-        "qnTWC": {
-          "Caucasia": 1
-        },
-        "wvvrm": {
-          "Caucasia": 1
-        },
-        "tSMk4": {
-          "Caucasia": 1
-        },
-        "MGcbv": {
-          "Caucasia": 1
-        },
-        "MQ5Vt": {
-          "Caucasia": 1
-        },
-        "vqdQY": {
-          "Caucasia": 1
-        },
-        "yT7Mk": {
-          "Caucasia": 1
-        },
-        "7tLQn": {
-          "Caucasia": 1
-        },
-        "m99Ty": {
-          "Caucasia": 1
-        },
-        "BgBLN": {
-          "Scandinavia": 1
-        },
-        "eIoJe": {
-          "Scandinavia": 3,
-          "Caucasia": 1,
-          "British Isles": 1
-        },
-        "Mjj9K": {
-          "Scandinavia": 1
-        },
-        "gurgm": {
-          "Scandinavia": 1
-        },
-        "LNqL8": {
-          "Scandinavia": 1
-        },
-        "bm2qT": {
-          "Scandinavia": 1
-        },
-        "Mb2WY": {
-          "Scandinavia": 1
-        },
-        "QV5qT": {
-          "Scandinavia": 1
-        },
-        "JkvY8": {
-          "Scandinavia": 1
-        },
-        "rVmYm": {
-          "Scandinavia": 1
-        },
-        "RrG87": {
-          "Scandinavia": 2
-        },
-        "cKCmy": {
-          "Scandinavia": 1
-        },
-        "Vrk7m": {
-          "Scandinavia": 1
-        },
-        "dqjkm": {
-          "Scandinavia": 1
-        },
-        "RYq2b": {
-          "Scandinavia": 1
-        },
-        "vL9nB": {
-          "Scandinavia": 1
-        },
-        "3AW2l": {
-          "Caucasia": 1
-        },
-        "7Tn2M": {
-          "Caucasia": 1
-        },
-        "97LnN": {
-          "Caucasia": 1
-        },
-        "m22TB": {
-          "British Isles": 1
-        },
-        "BjxRv": {
-          "British Isles": 1
-        },
-        "jByq5": {
-          "British Isles": 1
-        },
-        "YwttD": {
-          "British Isles": 1
-        },
-        "MnvNb": {
-          "British Isles": 1
-        },
-        "Nk5mc": {
-          "British Isles": 1
-        },
-        "98qMy": {
-          "British Isles": 1
-        },
-        "59VYq": {
-          "British Isles": 1
-        },
-        "gbmy5": {
-          "British Isles": 1
-        },
-        "jyY9Q": {
-          "British Isles": 1
-        },
-        "GrVrn": {
-          "British Isles": 1
-        },
-        "RRCgr": {
-          "Caucasia": 2
-        },
-        "GYTL5": {
-          "Caucasia": 2
-        },
-        "WKr7G": {
-          "Caucasia": 1
-        },
-        "2tRL2": {
-          "Caucasia": 1
-        },
-        "oRLsf": {
-          "Caucasia": 1
-        },
-        "BjD8m": {
-          "Caucasia": 1
-        },
-        "8g8Wd": {
-          "Caucasia": 1
-        },
-        "wLLy5": {
-          "Caucasia": 1
-        },
-        "7BTkR": {
-          "Caucasia": 1
-        },
-        "yR5Cb": {
-          "Caucasia": 1
-        },
-        "Vt725": {
-          "Caucasia": 1
-        },
-        "TTQ9Q": {
-          "Caucasia": 1
-        },
-        "Ltq2V": {
-          "Caucasia": 1
-        },
-        "5DQJK": {
-          "Scandinavia": 1
-        },
-        "pp8jN": {
-          "Scandinavia": 1
-        },
-        "LBGj2": {
-          "Scandinavia": 1
-        },
-        "tQDWw": {
-          "Scandinavia": 1
-        },
-        "cgVt9": {
-          "Scandinavia": 1
-        },
-        "R9gLN": {
-          "Scandinavia": 1
-        },
-        "rVGvw": {
-          "Scandinavia": 1
-        },
-        "kWW5N": {
-          "Scandinavia": 1
-        },
-        "VjdNT": {
-          "Scandinavia": 1
-        },
-        "KQjDM": {
-          "Scandinavia": 1
-        },
-        "bKbQ4": {
-          "British Isles": 1
-        },
-        "tK2C8": {
-          "British Isles": 1
-        },
-        "sFxag": {
-          "British Isles": 1
-        },
-        "BTyDW": {
-          "British Isles": 1
-        },
-        "CYS2a": {
-          "British Isles": 1
-        },
-        "77B7q": {
-          "British Isles": 1
-        },
-        "tYqcy": {
-          "British Isles": 1
-        },
-        "EmDMt": {
-          "British Isles": 1
-        },
-        "JdyGb": {
-          "British Isles": 1
-        },
-        "BVC9q": {
-          "British Isles": 1
-        },
-        "fq5qh": {
-          "Scandinavia": 1
-        },
-        "ttrR9": {
-          "Scandinavia": 1
-        },
-        "qvKR9": {
-          "Scandinavia": 1
-        },
-        "LNnRt": {
-          "Scandinavia": 1
-        },
-        "3BoMU": {
-          "Scandinavia": 1
-        },
-        "RjBgv": {
-          "Scandinavia": 1
-        },
-        "rnVRB": {
-          "Scandinavia": 1
-        },
-        "d5w27": {
-          "Scandinavia": 1
-        },
-        "kdcCN": {
-          "Scandinavia": 1
-        },
-        "VQdMk": {
-          "Scandinavia": 1
-        }
-      }
+      "hard": {}
     }
   },
   "last_quest_day": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "quests": {
       "easy": {
-        "text": "Win 4 times on Desert",
+        "text": "Win 4 times on Cliffs",
         "reward": 50,
         "done_by": null,
         "done_at": null
       },
       "medium": {
-        "text": "Win 3 times on World 1",
+        "text": "Win 6 times on Halo",
         "reward": 100,
         "done_by": null,
         "done_at": null
       },
       "hard": {
-        "text": "Win 6 times on World 2",
+        "text": "Win on all regional maps",
         "reward": 150,
         "done_by": null,
         "done_at": null
@@ -28488,7 +28221,7 @@
     }
   },
   "win_last_id": "1577469896382611607",
-  "team_last_id": "1577470740092035093",
+  "team_last_id": "1577474719282761769",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
