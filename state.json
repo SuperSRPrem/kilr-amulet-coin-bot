@@ -1763,10 +1763,41 @@
       "eligible_match_count": 28
     }
   ],
-  "last_seen_time": "2026-12-02T05:26:07+00:00",
-  "current_scores": {},
+  "last_seen_time": "2026-12-02T07:46:39+00:00",
+  "current_scores": {
+    "79RQ9": {
+      "points": 10.63,
+      "match_count": 1,
+      "last_score_time": "2026-12-02T07:46:39+00:00"
+    },
+    "dyKXY": {
+      "points": 4.53,
+      "match_count": 1,
+      "last_score_time": "2026-12-02T07:46:39+00:00"
+    },
+    "wkWvD": {
+      "points": 1.27,
+      "match_count": 1,
+      "last_score_time": "2026-12-02T07:46:39+00:00"
+    },
+    "V87Mq": {
+      "points": 1.02,
+      "match_count": 1,
+      "last_score_time": "2026-12-02T07:46:39+00:00"
+    },
+    "NTr2c": {
+      "points": 0.85,
+      "match_count": 1,
+      "last_score_time": "2026-12-02T07:46:39+00:00"
+    },
+    "ky9WL": {
+      "points": 0.71,
+      "match_count": 1,
+      "last_score_time": "2026-12-02T07:46:39+00:00"
+    }
+  },
   "current_cycle_started_at": "2026-12-02T06:00:00+00:00",
-  "current_cycle_match_count": 0,
+  "current_cycle_match_count": 1,
   "last_announced_event_time": "2026-12-02T06:00:00+00:00",
   "daily_quests": {
     "date": "2026-12-02",
@@ -1818,7 +1849,26 @@
     "data": {
       "easy": {},
       "medium": {},
-      "hard": {}
+      "hard": {
+        "79RQ9": {
+          "Middle East": 1
+        },
+        "dyKXY": {
+          "Middle East": 1
+        },
+        "wkWvD": {
+          "Middle East": 1
+        },
+        "V87Mq": {
+          "Middle East": 1
+        },
+        "NTr2c": {
+          "Middle East": 1
+        },
+        "ky9WL": {
+          "Middle East": 1
+        }
+      }
     }
   },
   "last_quest_day": {
@@ -27227,10 +27277,27 @@
       "claim_ids": [
         "1577556470000648223"
       ]
+    },
+    "1577591838347632785": {
+      "id": "1577591838347632785",
+      "time": "2026-12-02T07:46:39+00:00",
+      "map": "Middle East",
+      "prev": "11.89672",
+      "curr": "11.92650",
+      "contest": false,
+      "accounts": [
+        "dyKXY```"
+      ],
+      "claims": [],
+      "points": 19,
+      "posted": false,
+      "claim_ids": [
+        "1577591839920361512"
+      ]
     }
   },
-  "win_last_id": "1577556470000648223",
-  "team_last_id": "1577591523611254794",
+  "win_last_id": "1577591839920361512",
+  "team_last_id": "1577595489589928017",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
