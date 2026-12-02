@@ -1763,7 +1763,7 @@
       "eligible_match_count": 28
     }
   ],
-  "last_seen_time": "2026-12-02T17:14:24+00:00",
+  "last_seen_time": "2026-12-02T17:39:17+00:00",
   "current_scores": {
     "79RQ9": {
       "points": 10.63,
@@ -2369,10 +2369,20 @@
       "points": 0.77,
       "match_count": 1,
       "last_score_time": "2026-12-02T17:14:24+00:00"
+    },
+    "GYTL5": {
+      "points": 50.78,
+      "match_count": 1,
+      "last_score_time": "2026-12-02T17:39:17+00:00"
+    },
+    "O30x9": {
+      "points": 0.22,
+      "match_count": 1,
+      "last_score_time": "2026-12-02T17:39:17+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-02T06:00:00+00:00",
-  "current_cycle_match_count": 19,
+  "current_cycle_match_count": 20,
   "last_announced_event_time": "2026-12-02T06:00:00+00:00",
   "daily_quests": {
     "date": "2026-12-02",
@@ -2437,6 +2447,12 @@
           "Caucasia": 1
         },
         "mv5rT": {
+          "Caucasia": 1
+        },
+        "GYTL5": {
+          "Caucasia": 1
+        },
+        "O30x9": {
           "Caucasia": 1
         }
       },
@@ -2598,6 +2614,12 @@
         },
         "dJWmm": {
           "British Isles": 1
+        },
+        "GYTL5": {
+          "Caucasia": 1
+        },
+        "O30x9": {
+          "Caucasia": 1
         }
       }
     }
@@ -28360,14 +28382,31 @@
         "1191801665389608990"
       ],
       "points": 20,
-      "posted": false,
+      "posted": true,
       "claim_ids": [
         "1577734720081367163"
       ]
+    },
+    "1577740974124310744": {
+      "id": "1577740974124310744",
+      "time": "2026-12-02T17:39:17+00:00",
+      "map": "Caucasia",
+      "prev": "12.46025",
+      "curr": "12.53843",
+      "contest": false,
+      "accounts": [
+        "GYTL5```"
+      ],
+      "claims": [],
+      "points": 54,
+      "posted": false,
+      "claim_ids": [
+        "1577740975659294862"
+      ]
     }
   },
-  "win_last_id": "1577734720081367163",
-  "team_last_id": "1577738920870023242",
+  "win_last_id": "1577740975659294862",
+  "team_last_id": "1577742580811042980",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
