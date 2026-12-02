@@ -1763,7 +1763,7 @@
       "eligible_match_count": 28
     }
   ],
-  "last_seen_time": "2026-12-02T11:34:42+00:00",
+  "last_seen_time": "2026-12-02T12:15:13+00:00",
   "current_scores": {
     "79RQ9": {
       "points": 10.63,
@@ -1801,9 +1801,9 @@
       "last_score_time": "2026-12-02T08:23:11+00:00"
     },
     "eIoJe": {
-      "points": 75.42,
-      "match_count": 5,
-      "last_score_time": "2026-12-02T11:34:42+00:00"
+      "points": 93.61,
+      "match_count": 6,
+      "last_score_time": "2026-12-02T12:15:13+00:00"
     },
     "rR8nN": {
       "points": 21.84,
@@ -2179,10 +2179,25 @@
       "points": 0.01,
       "match_count": 1,
       "last_score_time": "2026-12-02T11:34:42+00:00"
+    },
+    "Z2Yfi": {
+      "points": 29.1,
+      "match_count": 1,
+      "last_score_time": "2026-12-02T12:15:13+00:00"
+    },
+    "_9myG": {
+      "points": 11.6,
+      "match_count": 1,
+      "last_score_time": "2026-12-02T12:15:13+00:00"
+    },
+    "dJWmm": {
+      "points": 0.12,
+      "match_count": 1,
+      "last_score_time": "2026-12-02T12:15:13+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-02T06:00:00+00:00",
-  "current_cycle_match_count": 10,
+  "current_cycle_match_count": 11,
   "last_announced_event_time": "2026-12-02T06:00:00+00:00",
   "daily_quests": {
     "date": "2026-12-02",
@@ -2228,7 +2243,7 @@
         "done_by": null,
         "done_at": null,
         "halfway_posted": true,
-        "last_leader": "rGtjy"
+        "last_leader": "eIoJe"
       }
     },
     "data": {
@@ -2334,7 +2349,8 @@
           "Scandinavia": 1
         },
         "eIoJe": {
-          "Scandinavia": 2
+          "Scandinavia": 2,
+          "British Isles": 1
         },
         "DqLqV": {
           "Scandinavia": 1
@@ -2398,6 +2414,15 @@
         },
         "5GMQB": {
           "Scandinavia": 1
+        },
+        "Z2Yfi": {
+          "British Isles": 1
+        },
+        "_9myG": {
+          "British Isles": 1
+        },
+        "dJWmm": {
+          "British Isles": 1
         }
       }
     }
@@ -27988,14 +28013,35 @@
         "1305799712087216198"
       ],
       "points": 34,
-      "posted": false,
+      "posted": true,
       "claim_ids": [
         "1577649230137266379"
       ]
+    },
+    "1577659421624897738": {
+      "id": "1577659421624897738",
+      "time": "2026-12-02T12:15:13+00:00",
+      "map": "British Isles",
+      "prev": "12.26973",
+      "curr": "12.36097",
+      "contest": false,
+      "accounts": [
+        "Z2Yfi",
+        "eIoJe```"
+      ],
+      "claims": [
+        "1305799712087216198",
+        "1402645821505278114"
+      ],
+      "points": 65,
+      "posted": false,
+      "claim_ids": [
+        "1577659423109943347"
+      ]
     }
   },
-  "win_last_id": "1577649230137266379",
-  "team_last_id": "1577655937328480268",
+  "win_last_id": "1577659423109943347",
+  "team_last_id": "1577659610641203294",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
@@ -37819,6 +37865,20 @@
         "time": "2026-12-02T11:34:42+00:00",
         "block": "09:00-12:00",
         "points": 34
+      },
+      "1577659421624897738:1305799712087216198": {
+        "user": "1305799712087216198",
+        "game": "1577659421624897738",
+        "time": "2026-12-02T12:15:13+00:00",
+        "block": "12:00-15:00",
+        "points": 65
+      },
+      "1577659421624897738:1402645821505278114": {
+        "user": "1402645821505278114",
+        "game": "1577659421624897738",
+        "time": "2026-12-02T12:15:13+00:00",
+        "block": "12:00-15:00",
+        "points": 65
       }
     }
   },
