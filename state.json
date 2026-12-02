@@ -1756,7 +1756,7 @@
       "eligible_match_count": 6
     }
   ],
-  "last_seen_time": "2026-12-02T00:57:05+00:00",
+  "last_seen_time": "2026-12-02T05:26:07+00:00",
   "current_scores": {
     "v5bmB": {
       "points": 73.47999999999999,
@@ -2827,10 +2827,20 @@
       "points": 0.36,
       "match_count": 1,
       "last_score_time": "2026-12-02T00:57:05+00:00"
+    },
+    "9BQqQ": {
+      "points": 63.52,
+      "match_count": 1,
+      "last_score_time": "2026-12-02T05:26:07+00:00"
+    },
+    "bKcVN": {
+      "points": 0.48,
+      "match_count": 1,
+      "last_score_time": "2026-12-02T05:26:07+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-01T12:30:00+00:00",
-  "current_cycle_match_count": 27,
+  "current_cycle_match_count": 28,
   "last_announced_event_time": "2026-12-01T12:30:00+00:00",
   "daily_quests": {
     "date": "2026-12-02",
@@ -28272,10 +28282,29 @@
       "claim_ids": [
         "1577488760801861823"
       ]
+    },
+    "1577556468893356052": {
+      "id": "1577556468893356052",
+      "time": "2026-12-02T05:26:07+00:00",
+      "map": "Africa",
+      "prev": "11.88552",
+      "curr": "11.98584",
+      "contest": true,
+      "accounts": [
+        "9BQqQ```"
+      ],
+      "claims": [
+        "1402645821505278114"
+      ],
+      "points": 74,
+      "posted": false,
+      "claim_ids": [
+        "1577556470000648223"
+      ]
     }
   },
-  "win_last_id": "1577488760801861823",
-  "team_last_id": "1577553862712238203",
+  "win_last_id": "1577556470000648223",
+  "team_last_id": "1577557613040640080",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
@@ -38050,6 +38079,13 @@
         "time": "2026-12-02T00:57:05+00:00",
         "block": "00:00-03:00",
         "points": 46
+      },
+      "1577556468893356052:1402645821505278114": {
+        "user": "1402645821505278114",
+        "game": "1577556468893356052",
+        "time": "2026-12-02T05:26:07+00:00",
+        "block": "03:00-06:00",
+        "points": 74
       }
     }
   },
