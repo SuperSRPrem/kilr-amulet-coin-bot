@@ -1777,12 +1777,12 @@
       "eligible_match_count": 17
     }
   ],
-  "last_seen_time": "2026-12-04T17:43:38+00:00",
+  "last_seen_time": "2026-12-04T17:59:28+00:00",
   "current_scores": {
     "tv999": {
       "points": 22.630000000000003,
-      "match_count": 4,
-      "last_score_time": "2026-12-04T16:41:37+00:00"
+      "match_count": 5,
+      "last_score_time": "2026-12-04T17:59:28+00:00"
     },
     "9MYv9": {
       "points": 3.43,
@@ -2005,9 +2005,9 @@
       "last_score_time": "2026-12-04T12:40:34+00:00"
     },
     "Oyf9y": {
-      "points": 227.57,
-      "match_count": 3,
-      "last_score_time": "2026-12-04T17:22:38+00:00"
+      "points": 408.46,
+      "match_count": 4,
+      "last_score_time": "2026-12-04T17:59:28+00:00"
     },
     "7KTLj": {
       "points": 46.76,
@@ -2323,10 +2323,15 @@
       "points": 0.16,
       "match_count": 1,
       "last_score_time": "2026-12-04T17:43:38+00:00"
+    },
+    "Wwq29": {
+      "points": 1.11,
+      "match_count": 1,
+      "last_score_time": "2026-12-04T17:59:28+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-04T04:30:00+00:00",
-  "current_cycle_match_count": 15,
+  "current_cycle_match_count": 16,
   "last_announced_event_time": "2026-12-04T04:30:00+00:00",
   "daily_quests": {
     "date": "2026-12-04",
@@ -2403,6 +2408,15 @@
           "Caucasia": 1
         },
         "BjxRv": {
+          "Caucasia": 1
+        },
+        "Oyf9y": {
+          "Caucasia": 1
+        },
+        "Wwq29": {
+          "Caucasia": 1
+        },
+        "tv999": {
           "Caucasia": 1
         }
       },
@@ -29241,7 +29255,7 @@
         "879398730762186752"
       ],
       "points": 178,
-      "posted": false,
+      "posted": true,
       "claim_ids": [
         "1578461559930224724"
       ]
@@ -29270,10 +29284,30 @@
       "claim_ids": [
         "1578466843448967321"
       ]
+    },
+    "1578470830294175756": {
+      "id": "1578470830294175756",
+      "time": "2026-12-04T17:59:28+00:00",
+      "map": "Caucasia",
+      "prev": "13.19515",
+      "curr": "13.46745",
+      "contest": true,
+      "accounts": [
+        "Oyf9y",
+        "tv999```"
+      ],
+      "claims": [
+        "1478994639603372206"
+      ],
+      "points": 206,
+      "posted": false,
+      "claim_ids": [
+        "1578470831493750958"
+      ]
     }
   },
-  "win_last_id": "1578466843448967321",
-  "team_last_id": "1578467294475063418",
+  "win_last_id": "1578470831493750958",
+  "team_last_id": "1578471271916634285",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
@@ -39615,6 +39649,13 @@
         "time": "2026-12-04T17:43:38+00:00",
         "block": "15:00-18:00",
         "points": 71
+      },
+      "1578470830294175756:1478994639603372206": {
+        "user": "1478994639603372206",
+        "game": "1578470830294175756",
+        "time": "2026-12-04T17:59:28+00:00",
+        "block": "15:00-18:00",
+        "points": 206
       }
     }
   },
