@@ -2037,16 +2037,16 @@
   "current_cycle_match_count": 15,
   "last_announced_event_time": "2026-12-03T13:30:00+00:00",
   "daily_quests": {
-    "date": "2026-12-03",
-    "created_at": "2026-12-03T00:01:28.666639+00:00",
+    "date": "2026-12-04",
+    "created_at": "2026-12-04T00:01:28.053093+00:00",
     "quests": {
       "easy": {
         "level": "easy",
         "kind": "map_wins",
-        "map": "Halo",
+        "map": "Cliffs",
         "target": 4,
         "reward": 50,
-        "text": "Win 4 times on Halo",
+        "text": "Win 4 times on Cliffs",
         "done_by": null,
         "done_at": null,
         "halfway_posted": false,
@@ -2055,10 +2055,10 @@
       "medium": {
         "level": "medium",
         "kind": "map_wins",
-        "map": "World 2",
-        "target": 3,
+        "map": "Caucasia",
+        "target": 4,
         "reward": 100,
-        "text": "Win 3 times on World 2",
+        "text": "Win 4 times on Caucasia",
         "done_by": null,
         "done_at": null,
         "halfway_posted": false,
@@ -2067,10 +2067,10 @@
       "hard": {
         "level": "hard",
         "kind": "map_wins",
-        "map": "World 1",
+        "map": "World 2",
         "target": 6,
         "reward": 150,
-        "text": "Win 6 times on World 1",
+        "text": "Win 6 times on World 2",
         "done_by": null,
         "done_at": null,
         "halfway_posted": false,
@@ -2079,61 +2079,27 @@
     },
     "data": {
       "easy": {},
-      "medium": {
-        "eIoJe": {
-          "World 2": 1
-        },
-        "gttbt": {
-          "World 2": 1
-        },
-        "TxyA0": {
-          "World 2": 1
-        },
-        "BgBQD": {
-          "World 2": 1
-        },
-        "CJvvJ": {
-          "World 2": 1
-        },
-        "8NV8t": {
-          "World 2": 1
-        },
-        "tqG8k": {
-          "World 2": 1
-        },
-        "52rRr": {
-          "World 2": 1
-        },
-        "39wxZ": {
-          "World 2": 1
-        },
-        "qJb7W": {
-          "World 2": 1
-        },
-        "Ly77g": {
-          "World 2": 1
-        }
-      },
+      "medium": {},
       "hard": {}
     }
   },
   "last_quest_day": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "quests": {
       "easy": {
-        "text": "Win 4 times on Island Kingdom",
+        "text": "Win 4 times on Halo",
         "reward": 50,
         "done_by": null,
         "done_at": null
       },
       "medium": {
-        "text": "Win 3 times on Caucasia",
+        "text": "Win 3 times on World 2",
         "reward": 100,
-        "done_by": "v5bmB",
-        "done_at": "2026-12-02T21:15:50.602635+00:00"
+        "done_by": null,
+        "done_at": null
       },
       "hard": {
-        "text": "Win on all regional maps",
+        "text": "Win 6 times on World 1",
         "reward": 150,
         "done_by": null,
         "done_at": null
@@ -28464,7 +28430,7 @@
     }
   },
   "win_last_id": "1578172578575683646",
-  "team_last_id": "1578195480104534157",
+  "team_last_id": "1578199429377163367",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
