@@ -1777,7 +1777,7 @@
       "eligible_match_count": 17
     }
   ],
-  "last_seen_time": "2026-12-05T16:37:10+00:00",
+  "last_seen_time": "2026-12-05T17:00:31+00:00",
   "current_scores": {
     "tv999": {
       "points": 81.78,
@@ -1890,9 +1890,9 @@
       "last_score_time": "2026-12-04T08:05:40+00:00"
     },
     "Z2Yfi": {
-      "points": 473.83000000000004,
-      "match_count": 20,
-      "last_score_time": "2026-12-05T16:37:10+00:00"
+      "points": 475.73,
+      "match_count": 21,
+      "last_score_time": "2026-12-05T16:58:13+00:00"
     },
     "dMbnn": {
       "points": 7.88,
@@ -1985,9 +1985,9 @@
       "last_score_time": "2026-12-04T12:40:34+00:00"
     },
     "vWrB2": {
-      "points": 16.94,
-      "match_count": 5,
-      "last_score_time": "2026-12-05T16:37:10+00:00"
+      "points": 18.32,
+      "match_count": 6,
+      "last_score_time": "2026-12-05T16:58:13+00:00"
     },
     "8BcnJ": {
       "points": 3.37,
@@ -2005,9 +2005,9 @@
       "last_score_time": "2026-12-04T12:40:34+00:00"
     },
     "Oyf9y": {
-      "points": 452.36999999999995,
-      "match_count": 7,
-      "last_score_time": "2026-12-05T14:20:59+00:00"
+      "points": 465.22999999999996,
+      "match_count": 8,
+      "last_score_time": "2026-12-05T17:00:09+00:00"
     },
     "7KTLj": {
       "points": 46.76,
@@ -2760,9 +2760,9 @@
       "last_score_time": "2026-12-05T14:52:48+00:00"
     },
     "SqUUu": {
-      "points": 85.17999999999999,
-      "match_count": 7,
-      "last_score_time": "2026-12-05T14:12:44+00:00"
+      "points": 91.46,
+      "match_count": 8,
+      "last_score_time": "2026-12-05T17:00:09+00:00"
     },
     "Vg5Gj": {
       "points": 16.07,
@@ -2815,9 +2815,9 @@
       "last_score_time": "2026-12-05T10:22:12+00:00"
     },
     "8wL5S": {
-      "points": 201.19,
-      "match_count": 17,
-      "last_score_time": "2026-12-05T16:37:10+00:00"
+      "points": 203.9,
+      "match_count": 18,
+      "last_score_time": "2026-12-05T16:58:13+00:00"
     },
     "dwt7G": {
       "points": 2.05,
@@ -3335,9 +3335,9 @@
       "last_score_time": "2026-12-05T14:39:16+00:00"
     },
     "RKQKJ": {
-      "points": 63.459999999999994,
-      "match_count": 4,
-      "last_score_time": "2026-12-05T15:06:29+00:00"
+      "points": 72.69,
+      "match_count": 5,
+      "last_score_time": "2026-12-05T17:00:31+00:00"
     },
     "RMrQ5": {
       "points": 66.72,
@@ -3480,9 +3480,9 @@
       "last_score_time": "2026-12-05T15:06:29+00:00"
     },
     "YwDC2": {
-      "points": 14.489999999999998,
-      "match_count": 4,
-      "last_score_time": "2026-12-05T16:21:07+00:00"
+      "points": 16.619999999999997,
+      "match_count": 5,
+      "last_score_time": "2026-12-05T16:58:13+00:00"
     },
     "XF-LP": {
       "points": 2.5,
@@ -3765,9 +3765,9 @@
       "last_score_time": "2026-12-05T16:21:07+00:00"
     },
     "1DwDY": {
-      "points": 19.49,
-      "match_count": 1,
-      "last_score_time": "2026-12-05T16:37:10+00:00"
+      "points": 26.189999999999998,
+      "match_count": 2,
+      "last_score_time": "2026-12-05T16:58:13+00:00"
     },
     "4ow1S": {
       "points": 5.72,
@@ -3783,10 +3783,130 @@
       "points": 1.08,
       "match_count": 1,
       "last_score_time": "2026-12-05T16:37:10+00:00"
+    },
+    "m8m8g": {
+      "points": 35.23,
+      "match_count": 1,
+      "last_score_time": "2026-12-05T16:58:13+00:00"
+    },
+    "TLmVk": {
+      "points": 4.78,
+      "match_count": 1,
+      "last_score_time": "2026-12-05T16:58:13+00:00"
+    },
+    "TyWRT": {
+      "points": 1.94,
+      "match_count": 1,
+      "last_score_time": "2026-12-05T16:58:13+00:00"
+    },
+    "RK2yQ": {
+      "points": 0.43,
+      "match_count": 1,
+      "last_score_time": "2026-12-05T16:58:13+00:00"
+    },
+    "mJNYk": {
+      "points": 0.41,
+      "match_count": 1,
+      "last_score_time": "2026-12-05T16:58:13+00:00"
+    },
+    "LTrLw": {
+      "points": 0.39,
+      "match_count": 1,
+      "last_score_time": "2026-12-05T16:58:13+00:00"
+    },
+    "mM9yD": {
+      "points": 8.09,
+      "match_count": 1,
+      "last_score_time": "2026-12-05T17:00:09+00:00"
+    },
+    "C5Ydm": {
+      "points": 6.47,
+      "match_count": 1,
+      "last_score_time": "2026-12-05T17:00:09+00:00"
+    },
+    "8vv5m": {
+      "points": 3.5,
+      "match_count": 1,
+      "last_score_time": "2026-12-05T17:00:09+00:00"
+    },
+    "CBjdc": {
+      "points": 3.1,
+      "match_count": 1,
+      "last_score_time": "2026-12-05T17:00:09+00:00"
+    },
+    "yGvvk": {
+      "points": 3.06,
+      "match_count": 1,
+      "last_score_time": "2026-12-05T17:00:09+00:00"
+    },
+    "MwKkJ": {
+      "points": 1.48,
+      "match_count": 1,
+      "last_score_time": "2026-12-05T17:00:09+00:00"
+    },
+    "GCKvG": {
+      "points": 1.4,
+      "match_count": 1,
+      "last_score_time": "2026-12-05T17:00:09+00:00"
+    },
+    "B5S3g": {
+      "points": 1.08,
+      "match_count": 1,
+      "last_score_time": "2026-12-05T17:00:09+00:00"
+    },
+    "NMjvL": {
+      "points": 1.08,
+      "match_count": 1,
+      "last_score_time": "2026-12-05T17:00:09+00:00"
+    },
+    "O7Zc0": {
+      "points": 0.98,
+      "match_count": 1,
+      "last_score_time": "2026-12-05T17:00:09+00:00"
+    },
+    "tVnq5": {
+      "points": 0.77,
+      "match_count": 1,
+      "last_score_time": "2026-12-05T17:00:09+00:00"
+    },
+    "mCwmR": {
+      "points": 0.54,
+      "match_count": 1,
+      "last_score_time": "2026-12-05T17:00:09+00:00"
+    },
+    "5bMd9": {
+      "points": 0.18,
+      "match_count": 1,
+      "last_score_time": "2026-12-05T17:00:09+00:00"
+    },
+    "jntYd": {
+      "points": 0.08,
+      "match_count": 1,
+      "last_score_time": "2026-12-05T17:00:09+00:00"
+    },
+    "8822G": {
+      "points": 0.05,
+      "match_count": 1,
+      "last_score_time": "2026-12-05T17:00:09+00:00"
+    },
+    "XXuJO": {
+      "points": 2.43,
+      "match_count": 1,
+      "last_score_time": "2026-12-05T17:00:31+00:00"
+    },
+    "ynJ9N": {
+      "points": 1.73,
+      "match_count": 1,
+      "last_score_time": "2026-12-05T17:00:31+00:00"
+    },
+    "dqQcM": {
+      "points": 0.62,
+      "match_count": 1,
+      "last_score_time": "2026-12-05T17:00:31+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-04T04:30:00+00:00",
-  "current_cycle_match_count": 62,
+  "current_cycle_match_count": 65,
   "last_announced_event_time": "2026-12-04T04:30:00+00:00",
   "daily_quests": {
     "date": "2026-12-05",
@@ -3945,9 +4065,12 @@
     ],
     "916267100195155999": [
       "TJDLZ"
+    ],
+    "811175434548150292": [
+      "nttmr"
     ]
   },
-  "link_last_id": "1578814118524354642",
+  "link_last_id": "1578815417777000642",
   "games": {
     "1558900526643552380": {
       "id": "1558900526643552380",
@@ -31854,7 +31977,7 @@
         "915478313328316466"
       ],
       "points": 47,
-      "posted": false,
+      "posted": true,
       "claim_ids": [
         "1578807162317185125"
       ]
@@ -31889,7 +32012,7 @@
         "879398730762186752"
       ],
       "points": 192,
-      "posted": false,
+      "posted": true,
       "claim_ids": [
         "1578808472089268247"
       ]
@@ -31929,10 +32052,69 @@
       "claim_ids": [
         "1578812513741439109"
       ]
+    },
+    "1578817807704137760": {
+      "id": "1578817807704137760",
+      "time": "2026-12-05T16:58:13+00:00",
+      "map": "Anatolia",
+      "prev": "17.85515",
+      "curr": "17.93083",
+      "contest": false,
+      "accounts": [
+        "m8m8g",
+        "1DwDY",
+        "8wL5S",
+        "YwDC2",
+        "Z2Yfi",
+        "vWrB2```"
+      ],
+      "claims": [
+        "1402645821505278114"
+      ],
+      "points": 60,
+      "posted": false,
+      "claim_ids": [
+        "1578817809452896308"
+      ]
+    },
+    "1578818303114084526": {
+      "id": "1578818303114084526",
+      "time": "2026-12-05T17:00:09+00:00",
+      "map": "Scandinavia",
+      "prev": "17.92719",
+      "curr": "17.99361",
+      "contest": false,
+      "accounts": [
+        "Oyf9y",
+        "SqUUu```"
+      ],
+      "claims": [],
+      "points": 52,
+      "posted": false,
+      "claim_ids": [
+        "1578818304481693708"
+      ]
+    },
+    "1578818385616048130": {
+      "id": "1578818385616048130",
+      "time": "2026-12-05T17:00:31+00:00",
+      "map": "Caucasia",
+      "prev": "17.99361",
+      "curr": "18.01180",
+      "contest": false,
+      "accounts": [
+        "RKQKJ```"
+      ],
+      "claims": [],
+      "points": 16,
+      "posted": false,
+      "claim_ids": [
+        "1578818386715217993"
+      ]
     }
   },
-  "win_last_id": "1578812513741439109",
-  "team_last_id": "1578814634033676339",
+  "win_last_id": "1578818386715217993",
+  "team_last_id": "1578818464108380302",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
@@ -44199,6 +44381,13 @@
         "time": "2026-12-05T16:37:10+00:00",
         "block": "15:00-18:00",
         "points": 192
+      },
+      "1578817807704137760:1402645821505278114": {
+        "user": "1402645821505278114",
+        "game": "1578817807704137760",
+        "time": "2026-12-05T16:58:13+00:00",
+        "block": "15:00-18:00",
+        "points": 60
       }
     }
   },
