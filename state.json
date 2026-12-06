@@ -1784,7 +1784,7 @@
       "eligible_match_count": 71
     }
   ],
-  "last_seen_time": "2026-12-06T16:29:30+00:00",
+  "last_seen_time": "2026-12-06T16:53:15+00:00",
   "current_scores": {
     "eIoJe": {
       "points": 66.5,
@@ -2100,10 +2100,30 @@
       "points": 0.53,
       "match_count": 1,
       "last_score_time": "2026-12-06T16:29:30+00:00"
+    },
+    "9vgGn": {
+      "points": 8.72,
+      "match_count": 1,
+      "last_score_time": "2026-12-06T16:53:15+00:00"
+    },
+    "RBnnL": {
+      "points": 3.48,
+      "match_count": 1,
+      "last_score_time": "2026-12-06T16:53:15+00:00"
+    },
+    "vQGLr": {
+      "points": 3.31,
+      "match_count": 1,
+      "last_score_time": "2026-12-06T16:53:15+00:00"
+    },
+    "YT8GY": {
+      "points": 1.49,
+      "match_count": 1,
+      "last_score_time": "2026-12-06T16:53:15+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-05T19:30:00+00:00",
-  "current_cycle_match_count": 15,
+  "current_cycle_match_count": 16,
   "last_announced_event_time": "2026-12-05T19:30:00+00:00",
   "daily_quests": {
     "date": "2026-12-06",
@@ -30838,14 +30858,33 @@
       ],
       "claims": [],
       "points": 53,
-      "posted": false,
+      "posted": true,
       "claim_ids": [
         "1579172971761639566"
       ]
+    },
+    "1579178946191298664": {
+      "id": "1579178946191298664",
+      "time": "2026-12-06T16:53:15+00:00",
+      "map": "Africa",
+      "prev": "14.54671",
+      "curr": "14.57093",
+      "contest": false,
+      "accounts": [
+        "RBnnL```"
+      ],
+      "claims": [
+        "1324374573495353395"
+      ],
+      "points": 20,
+      "posted": false,
+      "claim_ids": [
+        "1579178947357311201"
+      ]
     }
   },
-  "win_last_id": "1579172971761639566",
-  "team_last_id": "1579176973589291121",
+  "win_last_id": "1579178947357311201",
+  "team_last_id": "1579180947113382089",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
@@ -43434,6 +43473,13 @@
         "time": "2026-12-06T15:40:45+00:00",
         "block": "15:00-18:00",
         "points": 222
+      },
+      "1579178946191298664:1324374573495353395": {
+        "user": "1324374573495353395",
+        "game": "1579178946191298664",
+        "time": "2026-12-06T16:53:15+00:00",
+        "block": "15:00-18:00",
+        "points": 20
       }
     }
   },
