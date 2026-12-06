@@ -1784,7 +1784,7 @@
       "eligible_match_count": 71
     }
   ],
-  "last_seen_time": "2026-12-06T00:15:30+00:00",
+  "last_seen_time": "2026-12-06T10:30:53+00:00",
   "current_scores": {
     "eIoJe": {
       "points": 66.5,
@@ -1915,10 +1915,15 @@
       "points": 9.04,
       "match_count": 1,
       "last_score_time": "2026-12-06T00:15:30+00:00"
+    },
+    "YwDC2": {
+      "points": 4.0,
+      "match_count": 1,
+      "last_score_time": "2026-12-06T10:30:53+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-05T19:30:00+00:00",
-  "current_cycle_match_count": 9,
+  "current_cycle_match_count": 10,
   "last_announced_event_time": "2026-12-05T19:30:00+00:00",
   "daily_quests": {
     "date": "2026-12-06",
@@ -30462,10 +30467,27 @@
       "claim_ids": [
         "1578927842845265981"
       ]
+    },
+    "1579082715540492309": {
+      "id": "1579082715540492309",
+      "time": "2026-12-06T10:30:53+00:00",
+      "map": "Europe",
+      "prev": "15.79635",
+      "curr": "15.80187",
+      "contest": false,
+      "accounts": [
+        "YwDC2```"
+      ],
+      "claims": [],
+      "points": 5,
+      "posted": false,
+      "claim_ids": [
+        "1579082717100773429"
+      ]
     }
   },
-  "win_last_id": "1578927842845265981",
-  "team_last_id": "1579078495974461443",
+  "win_last_id": "1579082717100773429",
+  "team_last_id": "1579082715540492309",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
