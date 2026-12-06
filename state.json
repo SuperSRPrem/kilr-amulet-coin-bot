@@ -1784,7 +1784,7 @@
       "eligible_match_count": 71
     }
   ],
-  "last_seen_time": "2026-12-06T10:41:51+00:00",
+  "last_seen_time": "2026-12-06T10:50:19+00:00",
   "current_scores": {
     "eIoJe": {
       "points": 66.5,
@@ -1917,9 +1917,9 @@
       "last_score_time": "2026-12-06T00:15:30+00:00"
     },
     "YwDC2": {
-      "points": 10.24,
-      "match_count": 2,
-      "last_score_time": "2026-12-06T10:41:51+00:00"
+      "points": 12.25,
+      "match_count": 3,
+      "last_score_time": "2026-12-06T10:50:19+00:00"
     },
     "7bHPI": {
       "points": 26.64,
@@ -1930,10 +1930,15 @@
       "points": 3.12,
       "match_count": 1,
       "last_score_time": "2026-12-06T10:41:51+00:00"
+    },
+    "B0JP0": {
+      "points": 1.99,
+      "match_count": 1,
+      "last_score_time": "2026-12-06T10:50:19+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-05T19:30:00+00:00",
-  "current_cycle_match_count": 11,
+  "current_cycle_match_count": 12,
   "last_announced_event_time": "2026-12-05T19:30:00+00:00",
   "daily_quests": {
     "date": "2026-12-06",
@@ -30490,7 +30495,7 @@
       ],
       "claims": [],
       "points": 5,
-      "posted": false,
+      "posted": true,
       "claim_ids": [
         "1579082717100773429"
       ]
@@ -30513,10 +30518,29 @@
       "claim_ids": [
         "1579085482741076070"
       ]
+    },
+    "1579087608611479604": {
+      "id": "1579087608611479604",
+      "time": "2026-12-06T10:50:19+00:00",
+      "map": "Mare Nostrum",
+      "prev": "15.78247",
+      "curr": "15.78799",
+      "contest": false,
+      "accounts": [
+        "YwDC2```"
+      ],
+      "claims": [
+        "1284726086537707632"
+      ],
+      "points": 4,
+      "posted": false,
+      "claim_ids": [
+        "1579087609819570299"
+      ]
     }
   },
-  "win_last_id": "1579085482741076070",
-  "team_last_id": "1579086388840632330",
+  "win_last_id": "1579087609819570299",
+  "team_last_id": "1579090354055946291",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
@@ -43056,6 +43080,13 @@
         "time": "2026-12-06T10:41:51+00:00",
         "block": "09:00-12:00",
         "points": 42
+      },
+      "1579087608611479604:1284726086537707632": {
+        "user": "1284726086537707632",
+        "game": "1579087608611479604",
+        "time": "2026-12-06T10:50:19+00:00",
+        "block": "09:00-12:00",
+        "points": 4
       }
     }
   },
