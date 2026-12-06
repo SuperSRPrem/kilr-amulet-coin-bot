@@ -1791,7 +1791,7 @@
       "eligible_match_count": 19
     }
   ],
-  "last_seen_time": "2026-12-06T22:20:55+00:00",
+  "last_seen_time": "2026-12-06T22:31:01+00:00",
   "current_scores": {
     "N9vLn": {
       "points": 37.89,
@@ -1799,13 +1799,23 @@
       "last_score_time": "2026-12-06T22:20:55+00:00"
     },
     "Q8K5q": {
-      "points": 12.11,
+      "points": 29.25,
+      "match_count": 2,
+      "last_score_time": "2026-12-06T22:31:01+00:00"
+    },
+    "XjONh": {
+      "points": 15.38,
       "match_count": 1,
-      "last_score_time": "2026-12-06T22:20:55+00:00"
+      "last_score_time": "2026-12-06T22:31:01+00:00"
+    },
+    "2v78t": {
+      "points": 1.47,
+      "match_count": 1,
+      "last_score_time": "2026-12-06T22:31:01+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-06T19:30:00+00:00",
-  "current_cycle_match_count": 1,
+  "current_cycle_match_count": 2,
   "last_announced_event_time": "2026-12-06T19:30:00+00:00",
   "daily_quests": {
     "date": "2026-12-06",
@@ -30680,7 +30690,7 @@
     }
   },
   "win_last_id": "1579263944705441935",
-  "team_last_id": "1579263942881050768",
+  "team_last_id": "1579267390712189009",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
