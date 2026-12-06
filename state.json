@@ -1784,7 +1784,7 @@
       "eligible_match_count": 71
     }
   ],
-  "last_seen_time": "2026-12-05T23:43:48+00:00",
+  "last_seen_time": "2026-12-05T23:47:42+00:00",
   "current_scores": {
     "eIoJe": {
       "points": 66.5,
@@ -1847,9 +1847,9 @@
       "last_score_time": "2026-12-05T21:51:15+00:00"
     },
     "Q8K5q": {
-      "points": 17.95,
-      "match_count": 1,
-      "last_score_time": "2026-12-05T23:19:46+00:00"
+      "points": 25.63,
+      "match_count": 2,
+      "last_score_time": "2026-12-05T23:47:42+00:00"
     },
     "CFlW2": {
       "points": 9.86,
@@ -1885,22 +1885,47 @@
       "points": 2.56,
       "match_count": 1,
       "last_score_time": "2026-12-05T23:43:48+00:00"
+    },
+    "V6ScM": {
+      "points": 5.57,
+      "match_count": 1,
+      "last_score_time": "2026-12-05T23:47:42+00:00"
+    },
+    "N9vLn": {
+      "points": 1.99,
+      "match_count": 1,
+      "last_score_time": "2026-12-05T23:47:42+00:00"
+    },
+    "wWjMr": {
+      "points": 0.45,
+      "match_count": 1,
+      "last_score_time": "2026-12-05T23:47:42+00:00"
+    },
+    "DXFDy": {
+      "points": 0.21,
+      "match_count": 1,
+      "last_score_time": "2026-12-05T23:47:42+00:00"
+    },
+    "VBGmW": {
+      "points": 0.1,
+      "match_count": 1,
+      "last_score_time": "2026-12-05T23:47:42+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-05T19:30:00+00:00",
-  "current_cycle_match_count": 7,
+  "current_cycle_match_count": 8,
   "last_announced_event_time": "2026-12-05T19:30:00+00:00",
   "daily_quests": {
-    "date": "2026-12-05",
-    "created_at": "2026-12-05T00:01:33.990410+00:00",
+    "date": "2026-12-06",
+    "created_at": "2026-12-06T00:01:23.545006+00:00",
     "quests": {
       "easy": {
         "level": "easy",
         "kind": "map_wins",
-        "map": "Swamp",
+        "map": "Desert",
         "target": 4,
         "reward": 50,
-        "text": "Win 4 times on Swamp",
+        "text": "Win 4 times on Desert",
         "done_by": null,
         "done_at": null,
         "halfway_posted": false,
@@ -1909,10 +1934,10 @@
       "medium": {
         "level": "medium",
         "kind": "map_wins",
-        "map": "Island",
-        "target": 6,
+        "map": "World 2",
+        "target": 3,
         "reward": 100,
-        "text": "Win 6 times on Island",
+        "text": "Win 3 times on World 2",
         "done_by": null,
         "done_at": null,
         "halfway_posted": false,
@@ -1920,11 +1945,10 @@
       },
       "hard": {
         "level": "hard",
-        "kind": "map_wins",
-        "map": "World 1",
-        "target": 6,
+        "kind": "contest_wins",
+        "target": 2,
         "reward": 150,
-        "text": "Win 6 times on World 1",
+        "text": "Win 2 Contests",
         "done_by": null,
         "done_at": null,
         "halfway_posted": false,
@@ -1938,22 +1962,22 @@
     }
   },
   "last_quest_day": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "quests": {
       "easy": {
-        "text": "Win 4 times on Cliffs",
+        "text": "Win 4 times on Swamp",
         "reward": 50,
         "done_by": null,
         "done_at": null
       },
       "medium": {
-        "text": "Win 4 times on Caucasia",
+        "text": "Win 6 times on Island",
         "reward": 100,
         "done_by": null,
         "done_at": null
       },
       "hard": {
-        "text": "Win 6 times on World 2",
+        "text": "Win 6 times on World 1",
         "reward": 150,
         "done_by": null,
         "done_at": null
@@ -30374,7 +30398,7 @@
         "1533570480928329897"
       ],
       "points": 34,
-      "posted": false,
+      "posted": true,
       "claim_ids": [
         "1578913825929822300"
       ]
@@ -30397,10 +30421,29 @@
       "claim_ids": [
         "1578919876796485663"
       ]
+    },
+    "1578920857533948008": {
+      "id": "1578920857533948008",
+      "time": "2026-12-05T23:47:42+00:00",
+      "map": "Africa",
+      "prev": "17.70243",
+      "curr": "17.72340",
+      "contest": false,
+      "accounts": [
+        "Q8K5q```"
+      ],
+      "claims": [
+        "1533570480928329897"
+      ],
+      "points": 20,
+      "posted": false,
+      "claim_ids": [
+        "1578920859681431663"
+      ]
     }
   },
-  "win_last_id": "1578919876796485663",
-  "team_last_id": "1578920253969141761",
+  "win_last_id": "1578920859681431663",
+  "team_last_id": "1578924267284987988",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
@@ -42926,6 +42969,13 @@
         "time": "2026-12-05T23:43:48+00:00",
         "block": "21:00-00:00",
         "points": 32
+      },
+      "1578920857533948008:1533570480928329897": {
+        "user": "1533570480928329897",
+        "game": "1578920857533948008",
+        "time": "2026-12-05T23:47:42+00:00",
+        "block": "21:00-00:00",
+        "points": 20
       }
     }
   },
