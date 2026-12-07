@@ -1791,7 +1791,7 @@
       "eligible_match_count": 19
     }
   ],
-  "last_seen_time": "2026-12-06T22:31:01+00:00",
+  "last_seen_time": "2026-12-07T00:00:01+00:00",
   "current_scores": {
     "N9vLn": {
       "points": 37.89,
@@ -1812,14 +1812,29 @@
       "points": 1.47,
       "match_count": 1,
       "last_score_time": "2026-12-06T22:31:01+00:00"
+    },
+    "jSAzD": {
+      "points": 10.08,
+      "match_count": 1,
+      "last_score_time": "2026-12-07T00:00:01+00:00"
+    },
+    "dyKXY": {
+      "points": 6.73,
+      "match_count": 1,
+      "last_score_time": "2026-12-07T00:00:01+00:00"
+    },
+    "Yb2GB": {
+      "points": 1.2,
+      "match_count": 1,
+      "last_score_time": "2026-12-07T00:00:01+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-06T19:30:00+00:00",
-  "current_cycle_match_count": 2,
+  "current_cycle_match_count": 3,
   "last_announced_event_time": "2026-12-06T19:30:00+00:00",
   "daily_quests": {
-    "date": "2026-12-06",
-    "created_at": "2026-12-06T00:01:23.545006+00:00",
+    "date": "2026-12-07",
+    "created_at": "2026-12-07T00:01:28.787091+00:00",
     "quests": {
       "easy": {
         "level": "easy",
@@ -1836,10 +1851,10 @@
       "medium": {
         "level": "medium",
         "kind": "map_wins",
-        "map": "World 2",
+        "map": "Caucasia",
         "target": 3,
         "reward": 100,
-        "text": "Win 3 times on World 2",
+        "text": "Win 3 times on Caucasia",
         "done_by": null,
         "done_at": null,
         "halfway_posted": false,
@@ -1847,134 +1862,43 @@
       },
       "hard": {
         "level": "hard",
-        "kind": "contest_wins",
-        "target": 2,
+        "kind": "map_wins",
+        "map": "World 1",
+        "target": 6,
         "reward": 150,
-        "text": "Win 2 Contests",
-        "done_by": "wqV9b",
-        "done_at": "2026-12-06T17:15:59.897289+00:00",
+        "text": "Win 6 times on World 1",
+        "done_by": null,
+        "done_at": null,
         "halfway_posted": false,
         "last_leader": null
       }
     },
     "data": {
       "easy": {},
-      "medium": {
-        "QTTtm": {
-          "World 2": 1
-        },
-        "8dMBq": {
-          "World 2": 1
-        },
-        "wqV9b": {
-          "World 2": 1
-        },
-        "cjgBN": {
-          "World 2": 1
-        },
-        "8RKnM": {
-          "World 2": 1
-        },
-        "v5bmB": {
-          "World 2": 1
-        },
-        "cbNQJ": {
-          "World 2": 1
-        },
-        "gHwna": {
-          "World 2": 1
-        },
-        "2TBdc": {
-          "World 2": 1
-        },
-        "Z2Yfi": {
-          "World 2": 1
-        },
-        "Oyf9y": {
-          "World 2": 1
-        },
-        "rnLM5": {
-          "World 2": 1
-        }
-      },
-      "hard": {
-        "QTTtm": {
-          "Contest": 1
-        },
-        "8dMBq": {
-          "Contest": 1
-        },
-        "wqV9b": {
-          "Contest": 2
-        },
-        "cjgBN": {
-          "Contest": 1
-        },
-        "8RKnM": {
-          "Contest": 1
-        },
-        "v5bmB": {
-          "Contest": 1
-        },
-        "cbNQJ": {
-          "Contest": 1
-        },
-        "gHwna": {
-          "Contest": 1
-        },
-        "2TBdc": {
-          "Contest": 1
-        },
-        "Z2Yfi": {
-          "Contest": 1
-        },
-        "Oyf9y": {
-          "Contest": 1
-        },
-        "rnLM5": {
-          "Contest": 1
-        },
-        "GbbmD": {
-          "Contest": 1
-        },
-        "VVMmR": {
-          "Contest": 1
-        },
-        "vlGZo": {
-          "Contest": 1
-        },
-        "888nT": {
-          "Contest": 1
-        },
-        "8Vq22": {
-          "Contest": 1
-        },
-        "MNKvG": {
-          "Contest": 1
-        }
-      }
+      "medium": {},
+      "hard": {}
     }
   },
   "last_quest_day": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "quests": {
       "easy": {
-        "text": "Win 4 times on Swamp",
+        "text": "Win 4 times on Desert",
         "reward": 50,
         "done_by": null,
         "done_at": null
       },
       "medium": {
-        "text": "Win 6 times on Island",
+        "text": "Win 3 times on World 2",
         "reward": 100,
         "done_by": null,
         "done_at": null
       },
       "hard": {
-        "text": "Win 6 times on World 1",
+        "text": "Win 2 Contests",
         "reward": 150,
-        "done_by": null,
-        "done_at": null
+        "done_by": "wqV9b",
+        "done_at": "2026-12-06T17:15:59.897289+00:00"
       }
     }
   },
@@ -30687,10 +30611,27 @@
       "claim_ids": [
         "1579263944705441935"
       ]
+    },
+    "1579286341072453824": {
+      "id": "1579286341072453824",
+      "time": "2026-12-07T00:00:01+00:00",
+      "map": "Europe",
+      "prev": "13.86168",
+      "curr": "13.88801",
+      "contest": false,
+      "accounts": [
+        "dyKXY```"
+      ],
+      "claims": [],
+      "points": 20,
+      "posted": false,
+      "claim_ids": [
+        "1579286342150521105"
+      ]
     }
   },
-  "win_last_id": "1579263944705441935",
-  "team_last_id": "1579282364893372490",
+  "win_last_id": "1579286342150521105",
+  "team_last_id": "1579286618173341788",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
