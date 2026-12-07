@@ -1791,7 +1791,7 @@
       "eligible_match_count": 19
     }
   ],
-  "last_seen_time": "2026-12-07T06:48:42+00:00",
+  "last_seen_time": "2026-12-07T07:43:21+00:00",
   "current_scores": {
     "N9vLn": {
       "points": 37.89,
@@ -1867,10 +1867,35 @@
       "points": 0.7,
       "match_count": 1,
       "last_score_time": "2026-12-07T06:48:42+00:00"
+    },
+    "v5bmB": {
+      "points": 24.06,
+      "match_count": 1,
+      "last_score_time": "2026-12-07T07:43:21+00:00"
+    },
+    "7M9Nj": {
+      "points": 11.48,
+      "match_count": 1,
+      "last_score_time": "2026-12-07T07:43:21+00:00"
+    },
+    "EIJ0f": {
+      "points": 3.1,
+      "match_count": 1,
+      "last_score_time": "2026-12-07T07:43:21+00:00"
+    },
+    "Tw9kV": {
+      "points": 0.36,
+      "match_count": 1,
+      "last_score_time": "2026-12-07T07:43:21+00:00"
+    },
+    "Y5wT9": {
+      "points": 0.0,
+      "match_count": 1,
+      "last_score_time": "2026-12-07T07:43:21+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-06T19:30:00+00:00",
-  "current_cycle_match_count": 7,
+  "current_cycle_match_count": 8,
   "last_announced_event_time": "2026-12-06T19:30:00+00:00",
   "daily_quests": {
     "date": "2026-12-07",
@@ -30739,10 +30764,29 @@
       "claim_ids": [
         "1579389195015692420"
       ]
+    },
+    "1579402946737733704": {
+      "id": "1579402946737733704",
+      "time": "2026-12-07T07:43:21+00:00",
+      "map": "Denmark",
+      "prev": "13.29621",
+      "curr": "13.35441",
+      "contest": false,
+      "accounts": [
+        "v5bmB```"
+      ],
+      "claims": [
+        "1134147627399774268"
+      ],
+      "points": 42,
+      "posted": false,
+      "claim_ids": [
+        "1579402947903885333"
+      ]
     }
   },
-  "win_last_id": "1579389195015692420",
-  "team_last_id": "1579399801869434953",
+  "win_last_id": "1579402947903885333",
+  "team_last_id": "1579403341346377739",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
@@ -43373,6 +43417,13 @@
         "time": "2026-12-06T22:20:55+00:00",
         "block": "21:00-00:00",
         "points": 54
+      },
+      "1579402946737733704:1134147627399774268": {
+        "user": "1134147627399774268",
+        "game": "1579402946737733704",
+        "time": "2026-12-07T07:43:21+00:00",
+        "block": "06:00-09:00",
+        "points": 42
       }
     }
   },
