@@ -1798,7 +1798,7 @@
       "eligible_match_count": 9
     }
   ],
-  "last_seen_time": "2026-12-08T00:35:55+00:00",
+  "last_seen_time": "2026-12-08T05:45:46+00:00",
   "current_scores": {
     "eIoJe": {
       "points": 151.94,
@@ -2129,10 +2129,25 @@
       "points": 4.77,
       "match_count": 1,
       "last_score_time": "2026-12-08T00:35:55+00:00"
+    },
+    "dyKXY": {
+      "points": 13.33,
+      "match_count": 1,
+      "last_score_time": "2026-12-08T05:45:46+00:00"
+    },
+    "JYyjY": {
+      "points": 3.13,
+      "match_count": 1,
+      "last_score_time": "2026-12-08T05:45:46+00:00"
+    },
+    "VDdbv": {
+      "points": 2.53,
+      "match_count": 1,
+      "last_score_time": "2026-12-08T05:45:46+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-07T10:30:00+00:00",
-  "current_cycle_match_count": 20,
+  "current_cycle_match_count": 21,
   "last_announced_event_time": "2026-12-07T10:30:00+00:00",
   "daily_quests": {
     "date": "2026-12-08",
@@ -31434,10 +31449,27 @@
       "claim_ids": [
         "1579657769181646970"
       ]
+    },
+    "1579735739753693286": {
+      "id": "1579735739753693286",
+      "time": "2026-12-08T05:45:46+00:00",
+      "map": "South America",
+      "prev": "12.33790",
+      "curr": "12.36734",
+      "contest": false,
+      "accounts": [
+        "dyKXY```"
+      ],
+      "claims": [],
+      "points": 20,
+      "posted": false,
+      "claim_ids": [
+        "1579735740995080284"
+      ]
     }
   },
-  "win_last_id": "1579657769181646970",
-  "team_last_id": "1579735487428689962",
+  "win_last_id": "1579735740995080284",
+  "team_last_id": "1579739326798102694",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
