@@ -1798,7 +1798,7 @@
       "eligible_match_count": 9
     }
   ],
-  "last_seen_time": "2026-12-08T08:14:29+00:00",
+  "last_seen_time": "2026-12-08T08:22:41+00:00",
   "current_scores": {
     "eIoJe": {
       "points": 154.22,
@@ -1991,9 +1991,9 @@
       "last_score_time": "2026-12-07T17:47:36+00:00"
     },
     "GYTL5": {
-      "points": 26.330000000000002,
-      "match_count": 2,
-      "last_score_time": "2026-12-08T06:46:27+00:00"
+      "points": 37.150000000000006,
+      "match_count": 3,
+      "last_score_time": "2026-12-08T08:22:41+00:00"
     },
     "7BNWj": {
       "points": 1.05,
@@ -2199,10 +2199,30 @@
       "points": 9.62,
       "match_count": 1,
       "last_score_time": "2026-12-08T08:14:29+00:00"
+    },
+    "y98w8": {
+      "points": 2.84,
+      "match_count": 1,
+      "last_score_time": "2026-12-08T08:22:41+00:00"
+    },
+    "DcLTd": {
+      "points": 2.24,
+      "match_count": 1,
+      "last_score_time": "2026-12-08T08:22:41+00:00"
+    },
+    "jjvBm": {
+      "points": 1.09,
+      "match_count": 1,
+      "last_score_time": "2026-12-08T08:22:41+00:00"
+    },
+    "RdQKC": {
+      "points": 1.01,
+      "match_count": 1,
+      "last_score_time": "2026-12-08T08:22:41+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-07T10:30:00+00:00",
-  "current_cycle_match_count": 26,
+  "current_cycle_match_count": 27,
   "last_announced_event_time": "2026-12-07T10:30:00+00:00",
   "daily_quests": {
     "date": "2026-12-08",
@@ -2259,6 +2279,21 @@
         },
         "YwttD": {
           "Middle East": 1
+        },
+        "GYTL5": {
+          "Middle East": 1
+        },
+        "y98w8": {
+          "Middle East": 1
+        },
+        "DcLTd": {
+          "Middle East": 1
+        },
+        "jjvBm": {
+          "Middle East": 1
+        },
+        "RdQKC": {
+          "Middle East": 1
         }
       },
       "hard": {
@@ -2277,6 +2312,21 @@
         },
         "YwttD": {
           "British Isles": 1,
+          "Middle East": 1
+        },
+        "GYTL5": {
+          "Middle East": 1
+        },
+        "y98w8": {
+          "Middle East": 1
+        },
+        "DcLTd": {
+          "Middle East": 1
+        },
+        "jjvBm": {
+          "Middle East": 1
+        },
+        "RdQKC": {
           "Middle East": 1
         }
       }
@@ -31640,10 +31690,27 @@
       "claim_ids": [
         "1579773162806190223"
       ]
+    },
+    "1579775225866883124": {
+      "id": "1579775225866883124",
+      "time": "2026-12-08T08:22:41+00:00",
+      "map": "Middle East",
+      "prev": "12.51920",
+      "curr": "12.54694",
+      "contest": false,
+      "accounts": [
+        "GYTL5```"
+      ],
+      "claims": [],
+      "points": 18,
+      "posted": false,
+      "claim_ids": [
+        "1579775227468972043"
+      ]
     }
   },
-  "win_last_id": "1579773162806190223",
-  "team_last_id": "1579773475718045707",
+  "win_last_id": "1579775227468972043",
+  "team_last_id": "1579777327510855684",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
