@@ -1798,7 +1798,7 @@
       "eligible_match_count": 9
     }
   ],
-  "last_seen_time": "2026-12-07T22:37:37+00:00",
+  "last_seen_time": "2026-12-08T00:35:55+00:00",
   "current_scores": {
     "eIoJe": {
       "points": 151.94,
@@ -2119,10 +2119,20 @@
       "points": 0.73,
       "match_count": 1,
       "last_score_time": "2026-12-07T22:37:37+00:00"
+    },
+    "yVYIM": {
+      "points": 9.23,
+      "match_count": 1,
+      "last_score_time": "2026-12-08T00:35:55+00:00"
+    },
+    "rDNNq": {
+      "points": 4.77,
+      "match_count": 1,
+      "last_score_time": "2026-12-08T00:35:55+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-07T10:30:00+00:00",
-  "current_cycle_match_count": 19,
+  "current_cycle_match_count": 20,
   "last_announced_event_time": "2026-12-07T10:30:00+00:00",
   "daily_quests": {
     "date": "2026-12-08",
@@ -31407,10 +31417,27 @@
       "claim_ids": [
         "1579627997286113291"
       ]
+    },
+    "1579657768078409731": {
+      "id": "1579657768078409731",
+      "time": "2026-12-08T00:35:55+00:00",
+      "map": "Hong Kong",
+      "prev": "12.50518",
+      "curr": "12.52679",
+      "contest": false,
+      "accounts": [
+        "yVYIM```"
+      ],
+      "claims": [],
+      "points": 15,
+      "posted": false,
+      "claim_ids": [
+        "1579657769181646970"
+      ]
     }
   },
-  "win_last_id": "1579627997286113291",
-  "team_last_id": "1579656505202839604",
+  "win_last_id": "1579657769181646970",
+  "team_last_id": "1579660066955464898",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
