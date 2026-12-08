@@ -1798,12 +1798,12 @@
       "eligible_match_count": 9
     }
   ],
-  "last_seen_time": "2026-12-08T08:45:32+00:00",
+  "last_seen_time": "2026-12-08T08:47:06+00:00",
   "current_scores": {
     "eIoJe": {
-      "points": 154.22,
-      "match_count": 5,
-      "last_score_time": "2026-12-08T08:14:29+00:00"
+      "points": 175.38,
+      "match_count": 6,
+      "last_score_time": "2026-12-08T08:47:06+00:00"
     },
     "NC2my": {
       "points": 32.87,
@@ -2234,10 +2234,55 @@
       "points": 2.96,
       "match_count": 1,
       "last_score_time": "2026-12-08T08:45:32+00:00"
+    },
+    "-Ey0f": {
+      "points": 13.72,
+      "match_count": 1,
+      "last_score_time": "2026-12-08T08:47:06+00:00"
+    },
+    "VkTJc": {
+      "points": 10.43,
+      "match_count": 1,
+      "last_score_time": "2026-12-08T08:47:06+00:00"
+    },
+    "KLd7Q": {
+      "points": 2.64,
+      "match_count": 1,
+      "last_score_time": "2026-12-08T08:47:06+00:00"
+    },
+    "QTgYQ": {
+      "points": 2.28,
+      "match_count": 1,
+      "last_score_time": "2026-12-08T08:47:06+00:00"
+    },
+    "DBM7m": {
+      "points": 2.18,
+      "match_count": 1,
+      "last_score_time": "2026-12-08T08:47:06+00:00"
+    },
+    "v4ih9": {
+      "points": 2.09,
+      "match_count": 1,
+      "last_score_time": "2026-12-08T08:47:06+00:00"
+    },
+    "yVWBV": {
+      "points": 1.37,
+      "match_count": 1,
+      "last_score_time": "2026-12-08T08:47:06+00:00"
+    },
+    "NVrnd": {
+      "points": 1.19,
+      "match_count": 1,
+      "last_score_time": "2026-12-08T08:47:06+00:00"
+    },
+    "RjY2C": {
+      "points": 0.93,
+      "match_count": 1,
+      "last_score_time": "2026-12-08T08:47:06+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-07T10:30:00+00:00",
-  "current_cycle_match_count": 28,
+  "current_cycle_match_count": 29,
   "last_announced_event_time": "2026-12-07T10:30:00+00:00",
   "daily_quests": {
     "date": "2026-12-08",
@@ -2343,6 +2388,36 @@
         },
         "RdQKC": {
           "Middle East": 1
+        },
+        "eIoJe": {
+          "Caucasia": 1
+        },
+        "-Ey0f": {
+          "Caucasia": 1
+        },
+        "VkTJc": {
+          "Caucasia": 1
+        },
+        "KLd7Q": {
+          "Caucasia": 1
+        },
+        "QTgYQ": {
+          "Caucasia": 1
+        },
+        "DBM7m": {
+          "Caucasia": 1
+        },
+        "v4ih9": {
+          "Caucasia": 1
+        },
+        "yVWBV": {
+          "Caucasia": 1
+        },
+        "NVrnd": {
+          "Caucasia": 1
+        },
+        "RjY2C": {
+          "Caucasia": 1
         }
       }
     }
@@ -31718,7 +31793,7 @@
       ],
       "claims": [],
       "points": 18,
-      "posted": false,
+      "posted": true,
       "claim_ids": [
         "1579775227468972043"
       ]
@@ -31739,10 +31814,29 @@
       "claim_ids": [
         "1579780979747332137"
       ]
+    },
+    "1579781377539186861": {
+      "id": "1579781377539186861",
+      "time": "2026-12-08T08:47:06+00:00",
+      "map": "Caucasia",
+      "prev": "12.54358",
+      "curr": "12.63290",
+      "contest": false,
+      "accounts": [
+        "eIoJe```"
+      ],
+      "claims": [
+        "1305799712087216198"
+      ],
+      "points": 68,
+      "posted": false,
+      "claim_ids": [
+        "1579781378692743271"
+      ]
     }
   },
-  "win_last_id": "1579780979747332137",
-  "team_last_id": "1579780989239173175",
+  "win_last_id": "1579781378692743271",
+  "team_last_id": "1579784965996945412",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
@@ -44527,6 +44621,13 @@
         "time": "2026-12-08T08:14:29+00:00",
         "block": "06:00-09:00",
         "points": 28
+      },
+      "1579781377539186861:1305799712087216198": {
+        "user": "1305799712087216198",
+        "game": "1579781377539186861",
+        "time": "2026-12-08T08:47:06+00:00",
+        "block": "06:00-09:00",
+        "points": 68
       }
     }
   },
