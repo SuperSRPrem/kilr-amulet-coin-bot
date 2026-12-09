@@ -1805,7 +1805,7 @@
       "eligible_match_count": 40
     }
   ],
-  "last_seen_time": "2026-12-09T01:17:28+00:00",
+  "last_seen_time": "2026-12-09T04:37:44+00:00",
   "current_scores": {
     "W7JcD": {
       "points": 18.42,
@@ -1818,9 +1818,9 @@
       "last_score_time": "2026-12-08T14:48:14+00:00"
     },
     "dyKXY": {
-      "points": 12.54,
-      "match_count": 2,
-      "last_score_time": "2026-12-09T01:17:28+00:00"
+      "points": 16.65,
+      "match_count": 3,
+      "last_score_time": "2026-12-09T04:37:44+00:00"
     },
     "psE1Z": {
       "points": 3.55,
@@ -2411,10 +2411,25 @@
       "points": 0.52,
       "match_count": 1,
       "last_score_time": "2026-12-09T01:17:28+00:00"
+    },
+    "qBWLy": {
+      "points": 4.92,
+      "match_count": 1,
+      "last_score_time": "2026-12-09T04:37:44+00:00"
+    },
+    "yWBJC": {
+      "points": 1.7,
+      "match_count": 1,
+      "last_score_time": "2026-12-09T04:37:44+00:00"
+    },
+    "Wmbbw": {
+      "points": 0.26,
+      "match_count": 1,
+      "last_score_time": "2026-12-09T04:37:44+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-08T14:00:00+00:00",
-  "current_cycle_match_count": 24,
+  "current_cycle_match_count": 25,
   "last_announced_event_time": "2026-12-08T14:00:00+00:00",
   "daily_quests": {
     "date": "2026-12-09",
@@ -32532,10 +32547,27 @@
       "claim_ids": [
         "1580030609190027346"
       ]
+    },
+    "1580081002611474576": {
+      "id": "1580081002611474576",
+      "time": "2026-12-09T04:37:44+00:00",
+      "map": "Anatolia",
+      "prev": "12.78356",
+      "curr": "12.80038",
+      "contest": false,
+      "accounts": [
+        "dyKXY```"
+      ],
+      "claims": [],
+      "points": 13,
+      "posted": false,
+      "claim_ids": [
+        "1580081003911839765"
+      ]
     }
   },
-  "win_last_id": "1580030609190027346",
-  "team_last_id": "1580079056685244567",
+  "win_last_id": "1580081003911839765",
+  "team_last_id": "1580082777741598821",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
