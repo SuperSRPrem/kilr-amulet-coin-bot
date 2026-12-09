@@ -1805,7 +1805,7 @@
       "eligible_match_count": 40
     }
   ],
-  "last_seen_time": "2026-12-09T07:00:52+00:00",
+  "last_seen_time": "2026-12-09T08:46:23+00:00",
   "current_scores": {
     "W7JcD": {
       "points": 18.42,
@@ -1818,9 +1818,9 @@
       "last_score_time": "2026-12-08T14:48:14+00:00"
     },
     "dyKXY": {
-      "points": 23.61,
-      "match_count": 4,
-      "last_score_time": "2026-12-09T06:06:27+00:00"
+      "points": 35.47,
+      "match_count": 5,
+      "last_score_time": "2026-12-09T08:46:23+00:00"
     },
     "psE1Z": {
       "points": 3.55,
@@ -2551,10 +2551,20 @@
       "points": 39.19,
       "match_count": 2,
       "last_score_time": "2026-12-09T07:00:52+00:00"
+    },
+    "aFlzB": {
+      "points": 6.14,
+      "match_count": 1,
+      "last_score_time": "2026-12-09T08:46:23+00:00"
+    },
+    "qMb5B": {
+      "points": 0.0,
+      "match_count": 1,
+      "last_score_time": "2026-12-09T08:46:23+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-08T14:00:00+00:00",
-  "current_cycle_match_count": 30,
+  "current_cycle_match_count": 31,
   "last_announced_event_time": "2026-12-08T14:00:00+00:00",
   "daily_quests": {
     "date": "2026-12-09",
@@ -32796,10 +32806,27 @@
       "claim_ids": [
         "1580117028885233736"
       ]
+    },
+    "1580143578535960668": {
+      "id": "1580143578535960668",
+      "time": "2026-12-09T08:46:23+00:00",
+      "map": "Hong Kong",
+      "prev": "12.82995",
+      "curr": "12.85745",
+      "contest": false,
+      "accounts": [
+        "dyKXY```"
+      ],
+      "claims": [],
+      "points": 20,
+      "posted": false,
+      "claim_ids": [
+        "1580143579660296263"
+      ]
     }
   },
-  "win_last_id": "1580117028885233736",
-  "team_last_id": "1580142922433699962",
+  "win_last_id": "1580143579660296263",
+  "team_last_id": "1580147175948685315",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
