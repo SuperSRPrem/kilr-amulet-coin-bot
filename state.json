@@ -1805,7 +1805,7 @@
       "eligible_match_count": 40
     }
   ],
-  "last_seen_time": "2026-12-09T06:37:30+00:00",
+  "last_seen_time": "2026-12-09T07:00:52+00:00",
   "current_scores": {
     "W7JcD": {
       "points": 18.42,
@@ -2434,8 +2434,8 @@
     },
     "_tFM4": {
       "points": 32.72,
-      "match_count": 4,
-      "last_score_time": "2026-12-09T06:37:30+00:00"
+      "match_count": 5,
+      "last_score_time": "2026-12-09T07:00:52+00:00"
     },
     "NN72M": {
       "points": 4.06,
@@ -2548,13 +2548,13 @@
       "last_score_time": "2026-12-09T06:06:27+00:00"
     },
     "nbYgR": {
-      "points": 21.19,
-      "match_count": 1,
-      "last_score_time": "2026-12-09T06:37:30+00:00"
+      "points": 39.19,
+      "match_count": 2,
+      "last_score_time": "2026-12-09T07:00:52+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-08T14:00:00+00:00",
-  "current_cycle_match_count": 29,
+  "current_cycle_match_count": 30,
   "last_announced_event_time": "2026-12-08T14:00:00+00:00",
   "daily_quests": {
     "date": "2026-12-09",
@@ -32779,10 +32779,27 @@
       "claim_ids": [
         "1580111152871120958"
       ]
+    },
+    "1580117027782131773": {
+      "id": "1580117027782131773",
+      "time": "2026-12-09T07:00:52+00:00",
+      "map": "Mare Nostrum",
+      "prev": "12.91324",
+      "curr": "12.94069",
+      "contest": false,
+      "accounts": [
+        "_tFM4```"
+      ],
+      "claims": [],
+      "points": 20,
+      "posted": false,
+      "claim_ids": [
+        "1580117028885233736"
+      ]
     }
   },
-  "win_last_id": "1580111152871120958",
-  "team_last_id": "1580112875433885807",
+  "win_last_id": "1580117028885233736",
+  "team_last_id": "1580117027782131773",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
