@@ -1812,7 +1812,7 @@
       "eligible_match_count": 48
     }
   ],
-  "last_seen_time": "2026-12-10T17:12:57+00:00",
+  "last_seen_time": "2026-12-10T18:20:18+00:00",
   "current_scores": {
     "VgBDD": {
       "points": 21.53,
@@ -2025,9 +2025,9 @@
       "last_score_time": "2026-12-10T11:45:58+00:00"
     },
     "BjxRv": {
-      "points": 140.20999999999998,
-      "match_count": 8,
-      "last_score_time": "2026-12-10T17:12:57+00:00"
+      "points": 147.82999999999998,
+      "match_count": 9,
+      "last_score_time": "2026-12-10T18:20:18+00:00"
     },
     "RCrDr": {
       "points": 1.17,
@@ -2313,10 +2313,35 @@
       "points": 0.73,
       "match_count": 1,
       "last_score_time": "2026-12-10T17:12:57+00:00"
+    },
+    "asMVv": {
+      "points": 6.91,
+      "match_count": 1,
+      "last_score_time": "2026-12-10T18:20:18+00:00"
+    },
+    "WwDTJ": {
+      "points": 2.44,
+      "match_count": 1,
+      "last_score_time": "2026-12-10T18:20:18+00:00"
+    },
+    "cWkYB": {
+      "points": 0.35,
+      "match_count": 1,
+      "last_score_time": "2026-12-10T18:20:18+00:00"
+    },
+    "bn72r": {
+      "points": 0.34,
+      "match_count": 1,
+      "last_score_time": "2026-12-10T18:20:18+00:00"
+    },
+    "qR5JY": {
+      "points": 0.33,
+      "match_count": 1,
+      "last_score_time": "2026-12-10T18:20:18+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-09T19:00:00+00:00",
-  "current_cycle_match_count": 24,
+  "current_cycle_match_count": 25,
   "last_announced_event_time": "2026-12-09T19:00:00+00:00",
   "daily_quests": {
     "date": "2026-12-10",
@@ -2414,7 +2439,7 @@
           "Europe": 1
         },
         "BjxRv": {
-          "Africa": 1,
+          "Africa": 2,
           "South America": 1
         },
         "QNDBC": {
@@ -2464,6 +2489,21 @@
         },
         "EyTym": {
           "South America": 1
+        },
+        "asMVv": {
+          "Africa": 1
+        },
+        "WwDTJ": {
+          "Africa": 1
+        },
+        "cWkYB": {
+          "Africa": 1
+        },
+        "bn72r": {
+          "Africa": 1
+        },
+        "qR5JY": {
+          "Africa": 1
         }
       }
     }
@@ -33464,10 +33504,29 @@
       "claim_ids": [
         "1580633452750053419"
       ]
+    },
+    "1580650393367482399": {
+      "id": "1580650393367482399",
+      "time": "2026-12-10T18:20:18+00:00",
+      "map": "Africa",
+      "prev": "12.48362",
+      "curr": "12.51142",
+      "contest": false,
+      "accounts": [
+        "BjxRv```"
+      ],
+      "claims": [
+        "1423709238445867089"
+      ],
+      "points": 20,
+      "posted": false,
+      "claim_ids": [
+        "1580650394911252685"
+      ]
     }
   },
-  "win_last_id": "1580633452750053419",
-  "team_last_id": "1580649110632013885",
+  "win_last_id": "1580650394911252685",
+  "team_last_id": "1580653037352128657",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
@@ -46826,6 +46885,13 @@
         "time": "2026-12-10T17:12:57+00:00",
         "block": "15:00-18:00",
         "points": 46
+      },
+      "1580650393367482399:1423709238445867089": {
+        "user": "1423709238445867089",
+        "game": "1580650393367482399",
+        "time": "2026-12-10T18:20:18+00:00",
+        "block": "18:00-21:00",
+        "points": 20
       }
     }
   },
