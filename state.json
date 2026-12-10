@@ -1818,16 +1818,16 @@
   "current_cycle_match_count": 0,
   "last_announced_event_time": "2026-12-09T19:00:00+00:00",
   "daily_quests": {
-    "date": "2026-12-09",
-    "created_at": "2026-12-09T00:01:35.735608+00:00",
+    "date": "2026-12-10",
+    "created_at": "2026-12-10T00:01:32.208251+00:00",
     "quests": {
       "easy": {
         "level": "easy",
         "kind": "map_wins",
-        "map": "Mountains 2",
+        "map": "White Plains",
         "target": 4,
         "reward": 50,
-        "text": "Win 4 times on Mountains 2",
+        "text": "Win 4 times on White Plains",
         "done_by": null,
         "done_at": null,
         "halfway_posted": false,
@@ -1847,12 +1847,20 @@
       },
       "hard": {
         "level": "hard",
-        "kind": "contest_wins",
-        "target": 2,
+        "kind": "map_set",
+        "maps": [
+          "Europe",
+          "Africa",
+          "North America",
+          "South America",
+          "Asia",
+          "Australia"
+        ],
+        "target": 6,
         "reward": 150,
-        "text": "Win 2 Contests",
-        "done_by": "Z2Yfi",
-        "done_at": "2026-12-09T13:45:53.058494+00:00",
+        "text": "Win on all continent maps",
+        "done_by": null,
+        "done_at": null,
         "halfway_posted": false,
         "last_leader": null
       }
@@ -1860,36 +1868,29 @@
     "data": {
       "easy": {},
       "medium": {},
-      "hard": {
-        "Z2Yfi": {
-          "Contest": 2
-        },
-        "eIoJe": {
-          "Contest": 1
-        }
-      }
+      "hard": {}
     }
   },
   "last_quest_day": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "quests": {
       "easy": {
-        "text": "Win 4 times on Swamp",
+        "text": "Win 4 times on Mountains 2",
         "reward": 50,
         "done_by": null,
         "done_at": null
       },
       "medium": {
-        "text": "Win 4 times on Middle East",
+        "text": "Win 4 times on North America",
         "reward": 100,
         "done_by": null,
         "done_at": null
       },
       "hard": {
-        "text": "Win on all regional maps",
+        "text": "Win 2 Contests",
         "reward": 150,
-        "done_by": null,
-        "done_at": null
+        "done_by": "Z2Yfi",
+        "done_at": "2026-12-09T13:45:53.058494+00:00"
       }
     }
   },
@@ -32415,7 +32416,7 @@
     }
   },
   "win_last_id": "1580289539765706776",
-  "team_last_id": "1580369391625969706",
+  "team_last_id": "1580373768856014970",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
