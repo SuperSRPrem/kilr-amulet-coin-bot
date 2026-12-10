@@ -1812,7 +1812,7 @@
       "eligible_match_count": 48
     }
   ],
-  "last_seen_time": "2026-12-10T07:23:17+00:00",
+  "last_seen_time": "2026-12-10T07:38:26+00:00",
   "current_scores": {
     "VgBDD": {
       "points": 21.53,
@@ -1820,9 +1820,9 @@
       "last_score_time": "2026-12-10T03:53:13+00:00"
     },
     "dyKXY": {
-      "points": 23.16,
-      "match_count": 3,
-      "last_score_time": "2026-12-10T07:23:17+00:00"
+      "points": 38.550000000000004,
+      "match_count": 5,
+      "last_score_time": "2026-12-10T07:38:26+00:00"
     },
     "MkQq7": {
       "points": 3.75,
@@ -1883,10 +1883,45 @@
       "points": 3.87,
       "match_count": 1,
       "last_score_time": "2026-12-10T07:23:17+00:00"
+    },
+    "BOt5j": {
+      "points": 4.75,
+      "match_count": 1,
+      "last_score_time": "2026-12-10T07:32:36+00:00"
+    },
+    "qYQMc": {
+      "points": 3.48,
+      "match_count": 1,
+      "last_score_time": "2026-12-10T07:32:36+00:00"
+    },
+    "CKwRC": {
+      "points": 5.76,
+      "match_count": 1,
+      "last_score_time": "2026-12-10T07:38:26+00:00"
+    },
+    "vmnvN": {
+      "points": 2.87,
+      "match_count": 1,
+      "last_score_time": "2026-12-10T07:38:26+00:00"
+    },
+    "7VTkK": {
+      "points": 2.65,
+      "match_count": 1,
+      "last_score_time": "2026-12-10T07:38:26+00:00"
+    },
+    "ntmr7": {
+      "points": 1.08,
+      "match_count": 1,
+      "last_score_time": "2026-12-10T07:38:26+00:00"
+    },
+    "cLBT7": {
+      "points": 0.01,
+      "match_count": 1,
+      "last_score_time": "2026-12-10T07:38:26+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-09T19:00:00+00:00",
-  "current_cycle_match_count": 3,
+  "current_cycle_match_count": 5,
   "last_announced_event_time": "2026-12-09T19:00:00+00:00",
   "daily_quests": {
     "date": "2026-12-10",
@@ -1944,7 +1979,8 @@
           "Europe": 1
         },
         "dyKXY": {
-          "Europe": 1
+          "Europe": 2,
+          "South America": 1
         },
         "MkQq7": {
           "Europe": 1
@@ -1957,6 +1993,27 @@
         },
         "VMc2J": {
           "Europe": 1
+        },
+        "BOt5j": {
+          "Europe": 1
+        },
+        "qYQMc": {
+          "Europe": 1
+        },
+        "CKwRC": {
+          "South America": 1
+        },
+        "vmnvN": {
+          "South America": 1
+        },
+        "7VTkK": {
+          "South America": 1
+        },
+        "ntmr7": {
+          "South America": 1
+        },
+        "cLBT7": {
+          "South America": 1
         }
       }
     }
@@ -32554,10 +32611,44 @@
       "claim_ids": [
         "1580485057616023573"
       ]
+    },
+    "1580487404945416303": {
+      "id": "1580487404945416303",
+      "time": "2026-12-10T07:32:36+00:00",
+      "map": "Europe",
+      "prev": "12.28378",
+      "curr": "12.31324",
+      "contest": false,
+      "accounts": [
+        "dyKXY```"
+      ],
+      "claims": [],
+      "points": 20,
+      "posted": false,
+      "claim_ids": [
+        "1580487406337921095"
+      ]
+    },
+    "1580488864706072658": {
+      "id": "1580488864706072658",
+      "time": "2026-12-10T07:38:26+00:00",
+      "map": "South America",
+      "prev": "12.30978",
+      "curr": "12.33613",
+      "contest": false,
+      "accounts": [
+        "dyKXY```"
+      ],
+      "claims": [],
+      "points": 20,
+      "posted": false,
+      "claim_ids": [
+        "1580488867113603094"
+      ]
     }
   },
-  "win_last_id": "1580485057616023573",
-  "team_last_id": "1580486953009291356",
+  "win_last_id": "1580488867113603094",
+  "team_last_id": "1580490640507281459",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
