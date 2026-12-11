@@ -1825,16 +1825,16 @@
   "current_cycle_match_count": 0,
   "last_announced_event_time": "2026-12-10T21:30:00+00:00",
   "daily_quests": {
-    "date": "2026-12-10",
-    "created_at": "2026-12-10T00:01:32.208251+00:00",
+    "date": "2026-12-11",
+    "created_at": "2026-12-11T00:01:29.902184+00:00",
     "quests": {
       "easy": {
         "level": "easy",
         "kind": "map_wins",
-        "map": "White Plains",
+        "map": "White Arena",
         "target": 4,
         "reward": 50,
-        "text": "Win 4 times on White Plains",
+        "text": "Win 4 times on White Arena",
         "done_by": null,
         "done_at": null,
         "halfway_posted": false,
@@ -1843,10 +1843,10 @@
       "medium": {
         "level": "medium",
         "kind": "map_wins",
-        "map": "North America",
+        "map": "Caucasia",
         "target": 4,
         "reward": 100,
-        "text": "Win 4 times on North America",
+        "text": "Win 4 times on Caucasia",
         "done_by": null,
         "done_at": null,
         "halfway_posted": false,
@@ -1856,16 +1856,15 @@
         "level": "hard",
         "kind": "map_set",
         "maps": [
-          "Europe",
-          "Africa",
-          "North America",
-          "South America",
-          "Asia",
-          "Australia"
+          "Caucasia",
+          "Scandinavia",
+          "Middle East",
+          "British Isles",
+          "Mare Nostrum"
         ],
-        "target": 6,
+        "target": 5,
         "reward": 150,
-        "text": "Win on all continent maps",
+        "text": "Win on all regional maps",
         "done_by": null,
         "done_at": null,
         "halfway_posted": false,
@@ -1875,131 +1874,14 @@
     "data": {
       "easy": {},
       "medium": {},
-      "hard": {
-        "VgBDD": {
-          "Europe": 1
-        },
-        "dyKXY": {
-          "Europe": 3,
-          "South America": 1
-        },
-        "MkQq7": {
-          "Europe": 1
-        },
-        "T8Lnq": {
-          "Europe": 1
-        },
-        "nWkYj": {
-          "Europe": 1
-        },
-        "VMc2J": {
-          "Europe": 1
-        },
-        "BOt5j": {
-          "Europe": 1
-        },
-        "qYQMc": {
-          "Europe": 1
-        },
-        "CKwRC": {
-          "South America": 1
-        },
-        "vmnvN": {
-          "South America": 1
-        },
-        "7VTkK": {
-          "South America": 1
-        },
-        "ntmr7": {
-          "South America": 1
-        },
-        "cLBT7": {
-          "South America": 1
-        },
-        "9VNrd": {
-          "Europe": 1
-        },
-        "BjxRv": {
-          "Africa": 2,
-          "South America": 1
-        },
-        "QNDBC": {
-          "Africa": 1
-        },
-        "VcQtQ": {
-          "Europe": 1
-        },
-        "GYTL5": {
-          "Europe": 1
-        },
-        "K1BXK": {
-          "Europe": 1
-        },
-        "CCGGr": {
-          "Europe": 1
-        },
-        "2ry82": {
-          "Europe": 1
-        },
-        "g5NYW": {
-          "Europe": 1
-        },
-        "VQDvY": {
-          "Europe": 1
-        },
-        "pnCEV": {
-          "Europe": 1
-        },
-        "vD2WG": {
-          "Europe": 1
-        },
-        "ynNvW": {
-          "Europe": 1
-        },
-        "GDTMn": {
-          "Europe": 1
-        },
-        "3fkC9": {
-          "South America": 1
-        },
-        "2WNbL": {
-          "South America": 1
-        },
-        "KKqwq": {
-          "South America": 1
-        },
-        "EyTym": {
-          "South America": 1
-        },
-        "asMVv": {
-          "Africa": 1
-        },
-        "WwDTJ": {
-          "Africa": 1
-        },
-        "cWkYB": {
-          "Africa": 1
-        },
-        "bn72r": {
-          "Africa": 1
-        },
-        "qR5JY": {
-          "Africa": 1
-        },
-        "9wJwL": {
-          "Europe": 1
-        },
-        "MRtLb": {
-          "Europe": 1
-        }
-      }
+      "hard": {}
     }
   },
   "last_quest_day": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "quests": {
       "easy": {
-        "text": "Win 4 times on Mountains 2",
+        "text": "Win 4 times on White Plains",
         "reward": 50,
         "done_by": null,
         "done_at": null
@@ -2011,10 +1893,10 @@
         "done_at": null
       },
       "hard": {
-        "text": "Win 2 Contests",
+        "text": "Win on all continent maps",
         "reward": 150,
-        "done_by": "Z2Yfi",
-        "done_at": "2026-12-09T13:45:53.058494+00:00"
+        "done_by": null,
+        "done_at": null
       }
     }
   },
@@ -33195,7 +33077,7 @@
     }
   },
   "win_last_id": "1580696195934720161",
-  "team_last_id": "1580732258371895489",
+  "team_last_id": "1580736196714168413",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
