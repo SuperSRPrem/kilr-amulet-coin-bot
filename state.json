@@ -1826,7 +1826,7 @@
       "eligible_match_count": 10
     }
   ],
-  "last_seen_time": "2026-12-12T01:59:21+00:00",
+  "last_seen_time": "2026-12-12T02:21:22+00:00",
   "current_scores": {
     "Z2Yfi": {
       "points": 92.33,
@@ -2019,9 +2019,9 @@
       "last_score_time": "2026-12-11T13:37:56+00:00"
     },
     "vt2Mr": {
-      "points": 81.08999999999999,
-      "match_count": 8,
-      "last_score_time": "2026-12-12T01:59:21+00:00"
+      "points": 102.74999999999999,
+      "match_count": 9,
+      "last_score_time": "2026-12-12T02:21:22+00:00"
     },
     "DGR7n": {
       "points": 13.12,
@@ -2149,9 +2149,9 @@
       "last_score_time": "2026-12-11T14:59:21+00:00"
     },
     "kVWBK": {
-      "points": 62.56,
-      "match_count": 5,
-      "last_score_time": "2026-12-12T01:47:38+00:00"
+      "points": 65.46000000000001,
+      "match_count": 6,
+      "last_score_time": "2026-12-12T02:21:22+00:00"
     },
     "sx3gf": {
       "points": 1.36,
@@ -2477,10 +2477,30 @@
       "points": 14.2,
       "match_count": 1,
       "last_score_time": "2026-12-12T01:59:21+00:00"
+    },
+    "v9ymt": {
+      "points": 1.78,
+      "match_count": 1,
+      "last_score_time": "2026-12-12T02:21:22+00:00"
+    },
+    "tG7yG": {
+      "points": 1.55,
+      "match_count": 1,
+      "last_score_time": "2026-12-12T02:21:22+00:00"
+    },
+    "SiyGP": {
+      "points": 1.12,
+      "match_count": 1,
+      "last_score_time": "2026-12-12T02:21:22+00:00"
+    },
+    "bYwcv": {
+      "points": 0.01,
+      "match_count": 1,
+      "last_score_time": "2026-12-12T02:21:22+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-11T11:30:00+00:00",
-  "current_cycle_match_count": 28,
+  "current_cycle_match_count": 29,
   "last_announced_event_time": "2026-12-11T11:30:00+00:00",
   "daily_quests": {
     "date": "2026-12-12",
@@ -2525,7 +2545,26 @@
     },
     "data": {
       "easy": {},
-      "medium": {},
+      "medium": {
+        "vt2Mr": {
+          "Europe": 1
+        },
+        "kVWBK": {
+          "Europe": 1
+        },
+        "v9ymt": {
+          "Europe": 1
+        },
+        "tG7yG": {
+          "Europe": 1
+        },
+        "SiyGP": {
+          "Europe": 1
+        },
+        "bYwcv": {
+          "Europe": 1
+        }
+      },
       "hard": {}
     }
   },
@@ -34502,7 +34541,7 @@
         "1368404926249566270"
       ],
       "points": 20,
-      "posted": false,
+      "posted": true,
       "claim_ids": [
         "1581125361540931696"
       ]
@@ -34522,14 +34561,35 @@
         "1368404926249566270"
       ],
       "points": 30,
-      "posted": false,
+      "posted": true,
       "claim_ids": [
         "1581128317963079751"
       ]
+    },
+    "1581133852561375304": {
+      "id": "1581133852561375304",
+      "time": "2026-12-12T02:21:22+00:00",
+      "map": "Europe",
+      "prev": "13.12162",
+      "curr": "13.16565",
+      "contest": false,
+      "accounts": [
+        "vt2Mr",
+        "kVWBK```"
+      ],
+      "claims": [
+        "1321954579503513640",
+        "1368404926249566270"
+      ],
+      "points": 32,
+      "posted": false,
+      "claim_ids": [
+        "1581133853412691970"
+      ]
     }
   },
-  "win_last_id": "1581128317963079751",
-  "team_last_id": "1581132180103368745",
+  "win_last_id": "1581133853412691970",
+  "team_last_id": "1581136079103197306",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
@@ -48497,6 +48557,20 @@
         "time": "2026-12-12T01:59:21+00:00",
         "block": "00:00-03:00",
         "points": 30
+      },
+      "1581133852561375304:1321954579503513640": {
+        "user": "1321954579503513640",
+        "game": "1581133852561375304",
+        "time": "2026-12-12T02:21:22+00:00",
+        "block": "00:00-03:00",
+        "points": 32
+      },
+      "1581133852561375304:1368404926249566270": {
+        "user": "1368404926249566270",
+        "game": "1581133852561375304",
+        "time": "2026-12-12T02:21:22+00:00",
+        "block": "00:00-03:00",
+        "points": 32
       }
     }
   },
