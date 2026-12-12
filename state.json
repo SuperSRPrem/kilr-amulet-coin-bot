@@ -2478,16 +2478,16 @@
   "current_cycle_match_count": 25,
   "last_announced_event_time": "2026-12-11T11:30:00+00:00",
   "daily_quests": {
-    "date": "2026-12-11",
-    "created_at": "2026-12-11T00:01:29.902184+00:00",
+    "date": "2026-12-12",
+    "created_at": "2026-12-12T00:01:23.873785+00:00",
     "quests": {
       "easy": {
         "level": "easy",
         "kind": "map_wins",
-        "map": "White Arena",
+        "map": "Cliffs",
         "target": 4,
         "reward": 50,
-        "text": "Win 4 times on White Arena",
+        "text": "Win 4 times on Cliffs",
         "done_by": null,
         "done_at": null,
         "halfway_posted": false,
@@ -2496,278 +2496,51 @@
       "medium": {
         "level": "medium",
         "kind": "map_wins",
-        "map": "Caucasia",
+        "map": "Europe",
         "target": 4,
         "reward": 100,
-        "text": "Win 4 times on Caucasia",
+        "text": "Win 4 times on Europe",
         "done_by": null,
         "done_at": null,
-        "halfway_posted": true,
-        "last_leader": "BjxRv"
+        "halfway_posted": false,
+        "last_leader": null
       },
       "hard": {
         "level": "hard",
-        "kind": "map_set",
-        "maps": [
-          "Caucasia",
-          "Scandinavia",
-          "Middle East",
-          "British Isles",
-          "Mare Nostrum"
-        ],
-        "target": 5,
+        "kind": "map_wins",
+        "map": "World 2",
+        "target": 6,
         "reward": 150,
-        "text": "Win on all regional maps",
+        "text": "Win 6 times on World 2",
         "done_by": null,
         "done_at": null,
-        "halfway_posted": true,
-        "last_leader": "Z2Yfi"
+        "halfway_posted": false,
+        "last_leader": null
       }
     },
     "data": {
       "easy": {},
-      "medium": {
-        "kJc9b": {
-          "Caucasia": 1
-        },
-        "9K5K9": {
-          "Caucasia": 1
-        },
-        "2T988": {
-          "Caucasia": 1
-        },
-        "BjxRv": {
-          "Caucasia": 2
-        },
-        "mcJ88": {
-          "Caucasia": 1
-        },
-        "YwvqC": {
-          "Caucasia": 1
-        },
-        "XMM0D": {
-          "Caucasia": 1
-        },
-        "JLnKc": {
-          "Caucasia": 1
-        },
-        "gLmBN": {
-          "Caucasia": 1
-        },
-        "7WJnm": {
-          "Caucasia": 1
-        },
-        "ntQMt": {
-          "Caucasia": 1
-        },
-        "_tFM4": {
-          "Caucasia": 1
-        },
-        "Wvky5": {
-          "Caucasia": 1
-        },
-        "qQ5qn": {
-          "Caucasia": 1
-        },
-        "eTONp": {
-          "Caucasia": 1
-        },
-        "Z2Yfi": {
-          "Caucasia": 1
-        }
-      },
-      "hard": {
-        "v5bmB": {
-          "British Isles": 2
-        },
-        "gcrbN": {
-          "British Isles": 1
-        },
-        "BKF1s": {
-          "British Isles": 1
-        },
-        "eIoJe": {
-          "British Isles": 1,
-          "Middle East": 1
-        },
-        "CkYvD": {
-          "British Isles": 1
-        },
-        "nyKrT": {
-          "British Isles": 1
-        },
-        "Oyf9y": {
-          "Middle East": 1
-        },
-        "QbVtK": {
-          "Middle East": 1
-        },
-        "yCvWW": {
-          "Middle East": 1
-        },
-        "TMwcb": {
-          "Middle East": 1
-        },
-        "tv999": {
-          "Middle East": 1
-        },
-        "gbc5Y": {
-          "Middle East": 1
-        },
-        "w2zZB": {
-          "Middle East": 1
-        },
-        "Z2Yfi": {
-          "Middle East": 1,
-          "British Isles": 1,
-          "Caucasia": 1
-        },
-        "tt8yD": {
-          "Middle East": 1
-        },
-        "BjxRv": {
-          "Middle East": 1,
-          "Caucasia": 2
-        },
-        "_tFM4": {
-          "Middle East": 1,
-          "Caucasia": 1
-        },
-        "4jULA": {
-          "Middle East": 1
-        },
-        "59ycQ": {
-          "Middle East": 1
-        },
-        "Xbq1b": {
-          "Middle East": 1
-        },
-        "L5TJn": {
-          "Middle East": 1
-        },
-        "7v7CV": {
-          "Middle East": 1
-        },
-        "Q5Y5c": {
-          "Middle East": 1
-        },
-        "kJc9b": {
-          "Caucasia": 1
-        },
-        "9K5K9": {
-          "Caucasia": 1
-        },
-        "2T988": {
-          "Caucasia": 1
-        },
-        "mcJ88": {
-          "Caucasia": 1
-        },
-        "YwvqC": {
-          "Caucasia": 1
-        },
-        "XMM0D": {
-          "Caucasia": 1
-        },
-        "JLnKc": {
-          "Caucasia": 1
-        },
-        "gLmBN": {
-          "Caucasia": 1
-        },
-        "7WJnm": {
-          "Caucasia": 1
-        },
-        "b9wNN": {
-          "Mare Nostrum": 1
-        },
-        "kVWBK": {
-          "Mare Nostrum": 1
-        },
-        "vt2Mr": {
-          "British Isles": 2
-        },
-        "YtTDR": {
-          "British Isles": 1
-        },
-        "CN5qG": {
-          "British Isles": 1
-        },
-        "LnrrG": {
-          "British Isles": 1
-        },
-        "u5pPA": {
-          "British Isles": 1
-        },
-        "TV5Yg": {
-          "British Isles": 1
-        },
-        "8NVCV": {
-          "British Isles": 1
-        },
-        "QdgDQ": {
-          "British Isles": 1
-        },
-        "VdqV8": {
-          "British Isles": 1
-        },
-        "ntQMt": {
-          "British Isles": 1,
-          "Caucasia": 1
-        },
-        "2FwQ6": {
-          "British Isles": 1
-        },
-        "TVvmR": {
-          "British Isles": 1
-        },
-        "RTLBN": {
-          "British Isles": 1
-        },
-        "QBY87": {
-          "British Isles": 1
-        },
-        "ehEzK": {
-          "British Isles": 1
-        },
-        "bTkDw": {
-          "British Isles": 1
-        },
-        "ycd5y": {
-          "British Isles": 1
-        },
-        "VWwbt": {
-          "British Isles": 1
-        },
-        "Wvky5": {
-          "Caucasia": 1
-        },
-        "qQ5qn": {
-          "Caucasia": 1
-        },
-        "eTONp": {
-          "Caucasia": 1
-        }
-      }
+      "medium": {},
+      "hard": {}
     }
   },
   "last_quest_day": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "quests": {
       "easy": {
-        "text": "Win 4 times on White Plains",
+        "text": "Win 4 times on White Arena",
         "reward": 50,
         "done_by": null,
         "done_at": null
       },
       "medium": {
-        "text": "Win 4 times on North America",
+        "text": "Win 4 times on Caucasia",
         "reward": 100,
         "done_by": null,
         "done_at": null
       },
       "hard": {
-        "text": "Win on all continent maps",
+        "text": "Win on all regional maps",
         "reward": 150,
         "done_by": null,
         "done_at": null
@@ -34689,7 +34462,7 @@
     }
   },
   "win_last_id": "1581022242840645803",
-  "team_last_id": "1581094606315978864",
+  "team_last_id": "1581098558055129130",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
