@@ -1840,7 +1840,7 @@
       "eligible_match_count": 6
     }
   ],
-  "last_seen_time": "2026-12-13T09:15:47+00:00",
+  "last_seen_time": "2026-12-13T10:13:12+00:00",
   "current_scores": {
     "MRtLb": {
       "points": 16.05,
@@ -1951,10 +1951,15 @@
       "points": 0.08,
       "match_count": 1,
       "last_score_time": "2026-12-13T09:15:47+00:00"
+    },
+    "GYTL5": {
+      "points": 12.0,
+      "match_count": 1,
+      "last_score_time": "2026-12-13T10:13:12+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-13T05:30:00+00:00",
-  "current_cycle_match_count": 5,
+  "current_cycle_match_count": 6,
   "last_announced_event_time": "2026-12-13T05:30:00+00:00",
   "daily_quests": {
     "date": "2026-12-13",
@@ -34246,10 +34251,27 @@
       "claim_ids": [
         "1581600528482304151"
       ]
+    },
+    "1581614985031720991": {
+      "id": "1581614985031720991",
+      "time": "2026-12-13T10:13:12+00:00",
+      "map": "Europe",
+      "prev": "11.99681",
+      "curr": "12.01553",
+      "contest": false,
+      "accounts": [
+        "GYTL5```"
+      ],
+      "claims": [],
+      "points": 14,
+      "posted": false,
+      "claim_ids": [
+        "1581614986495664271"
+      ]
     }
   },
-  "win_last_id": "1581600528482304151",
-  "team_last_id": "1581611851744153661",
+  "win_last_id": "1581614986495664271",
+  "team_last_id": "1581615402277011519",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
