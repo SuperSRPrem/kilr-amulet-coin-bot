@@ -1833,7 +1833,7 @@
       "eligible_match_count": 32
     }
   ],
-  "last_seen_time": "2026-12-12T21:31:07+00:00",
+  "last_seen_time": "2026-12-13T04:03:20+00:00",
   "current_scores": {
     "vt2Mr": {
       "points": 14.85,
@@ -2039,10 +2039,35 @@
       "points": 0.32,
       "match_count": 1,
       "last_score_time": "2026-12-12T21:31:07+00:00"
+    },
+    "rGtjy": {
+      "points": 39.71,
+      "match_count": 1,
+      "last_score_time": "2026-12-13T04:03:20+00:00"
+    },
+    "bCNcM": {
+      "points": 0.16,
+      "match_count": 1,
+      "last_score_time": "2026-12-13T04:03:20+00:00"
+    },
+    "nz4bR": {
+      "points": 0.12,
+      "match_count": 1,
+      "last_score_time": "2026-12-13T04:03:20+00:00"
+    },
+    "CTmDg": {
+      "points": 0.01,
+      "match_count": 1,
+      "last_score_time": "2026-12-13T04:03:20+00:00"
+    },
+    "yw8yg": {
+      "points": 0.0,
+      "match_count": 1,
+      "last_score_time": "2026-12-13T04:03:20+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-12T09:30:00+00:00",
-  "current_cycle_match_count": 5,
+  "current_cycle_match_count": 6,
   "last_announced_event_time": "2026-12-12T09:30:00+00:00",
   "daily_quests": {
     "date": "2026-12-13",
@@ -34221,10 +34246,27 @@
       "claim_ids": [
         "1581423197474259148"
       ]
+    },
+    "1581521897248522315": {
+      "id": "1581521897248522315",
+      "time": "2026-12-13T04:03:20+00:00",
+      "map": "World 2",
+      "prev": "12.00931",
+      "curr": "12.07179",
+      "contest": false,
+      "accounts": [
+        "rGtjy```"
+      ],
+      "claims": [],
+      "points": 46,
+      "posted": false,
+      "claim_ids": [
+        "1581521902109720606"
+      ]
     }
   },
-  "win_last_id": "1581423197474259148",
-  "team_last_id": "1581521293214224455",
+  "win_last_id": "1581521902109720606",
+  "team_last_id": "1581524891780391074",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
