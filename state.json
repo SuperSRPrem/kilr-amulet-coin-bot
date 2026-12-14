@@ -1840,12 +1840,12 @@
       "eligible_match_count": 6
     }
   ],
-  "last_seen_time": "2026-12-14T06:48:44+00:00",
+  "last_seen_time": "2026-12-14T12:46:45+00:00",
   "current_scores": {
     "MRtLb": {
-      "points": 16.05,
-      "match_count": 1,
-      "last_score_time": "2026-12-13T08:02:32+00:00"
+      "points": 19.01,
+      "match_count": 2,
+      "last_score_time": "2026-12-14T12:46:45+00:00"
     },
     "tCtQ8": {
       "points": 7.95,
@@ -2141,10 +2141,30 @@
       "points": 13.52,
       "match_count": 1,
       "last_score_time": "2026-12-14T06:48:44+00:00"
+    },
+    "zCEBN": {
+      "points": 7.39,
+      "match_count": 1,
+      "last_score_time": "2026-12-14T12:46:45+00:00"
+    },
+    "WPKP0": {
+      "points": 4.04,
+      "match_count": 1,
+      "last_score_time": "2026-12-14T12:46:45+00:00"
+    },
+    "9R7Mb": {
+      "points": 2.22,
+      "match_count": 1,
+      "last_score_time": "2026-12-14T12:46:45+00:00"
+    },
+    "qtjJM": {
+      "points": 1.39,
+      "match_count": 1,
+      "last_score_time": "2026-12-14T12:46:45+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-13T05:30:00+00:00",
-  "current_cycle_match_count": 16,
+  "current_cycle_match_count": 17,
   "last_announced_event_time": "2026-12-13T05:30:00+00:00",
   "daily_quests": {
     "date": "2026-12-14",
@@ -34635,10 +34655,27 @@
       "claim_ids": [
         "1581925912239411222"
       ]
+    },
+    "1582016014617542819": {
+      "id": "1582016014617542819",
+      "time": "2026-12-14T12:46:45+00:00",
+      "map": "Middle East",
+      "prev": "11.07915",
+      "curr": "11.10786",
+      "contest": false,
+      "accounts": [
+        "MRtLb```"
+      ],
+      "claims": [],
+      "points": 20,
+      "posted": false,
+      "claim_ids": [
+        "1582016015951335556"
+      ]
     }
   },
-  "win_last_id": "1581925912239411222",
-  "team_last_id": "1582015675918975121",
+  "win_last_id": "1582016015951335556",
+  "team_last_id": "1582019652735860737",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
