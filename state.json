@@ -1854,7 +1854,7 @@
       "eligible_match_count": 10
     }
   ],
-  "last_seen_time": "2026-12-15T19:33:24+00:00",
+  "last_seen_time": "2026-12-15T20:07:59+00:00",
   "current_scores": {
     "dyKXY": {
       "points": 10.260000000000002,
@@ -2130,10 +2130,20 @@
       "points": 0.0,
       "match_count": 1,
       "last_score_time": "2026-12-15T19:33:24+00:00"
+    },
+    "8wL5S": {
+      "points": 9.81,
+      "match_count": 1,
+      "last_score_time": "2026-12-15T20:07:59+00:00"
+    },
+    "yxo8K": {
+      "points": 3.19,
+      "match_count": 1,
+      "last_score_time": "2026-12-15T20:07:59+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-15T06:00:00+00:00",
-  "current_cycle_match_count": 19,
+  "current_cycle_match_count": 20,
   "last_announced_event_time": "2026-12-15T06:00:00+00:00",
   "daily_quests": {
     "date": "2026-12-15",
@@ -2286,6 +2296,12 @@
         },
         "Ld4Yy": {
           "Caucasia": 1
+        },
+        "8wL5S": {
+          "British Isles": 1
+        },
+        "yxo8K": {
+          "British Isles": 1
         }
       }
     }
@@ -35370,14 +35386,33 @@
         "1423709238445867089"
       ],
       "points": 17,
-      "posted": false,
+      "posted": true,
       "claim_ids": [
         "1582480740770127905"
       ]
+    },
+    "1582489436782985268": {
+      "id": "1582489436782985268",
+      "time": "2026-12-15T20:07:59+00:00",
+      "map": "British Isles",
+      "prev": "11.04403",
+      "curr": "11.06477",
+      "contest": false,
+      "accounts": [
+        "8wL5S```"
+      ],
+      "claims": [
+        "1345384809295511563"
+      ],
+      "points": 16,
+      "posted": false,
+      "claim_ids": [
+        "1582489437894353179"
+      ]
     }
   },
-  "win_last_id": "1582480740770127905",
-  "team_last_id": "1582487762903498834",
+  "win_last_id": "1582489437894353179",
+  "team_last_id": "1582490998213320848",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
@@ -49651,6 +49686,13 @@
         "time": "2026-12-15T19:33:24+00:00",
         "block": "18:00-21:00",
         "points": 17
+      },
+      "1582489436782985268:1345384809295511563": {
+        "user": "1345384809295511563",
+        "game": "1582489436782985268",
+        "time": "2026-12-15T20:07:59+00:00",
+        "block": "18:00-21:00",
+        "points": 16
       }
     }
   },
