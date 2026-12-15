@@ -1854,7 +1854,7 @@
       "eligible_match_count": 10
     }
   ],
-  "last_seen_time": "2026-12-15T20:26:37+00:00",
+  "last_seen_time": "2026-12-15T21:10:47+00:00",
   "current_scores": {
     "dyKXY": {
       "points": 10.260000000000002,
@@ -2160,10 +2160,20 @@
       "points": 1.15,
       "match_count": 1,
       "last_score_time": "2026-12-15T20:26:37+00:00"
+    },
+    "k5bTQ": {
+      "points": 19.94,
+      "match_count": 1,
+      "last_score_time": "2026-12-15T21:10:47+00:00"
+    },
+    "GueSH": {
+      "points": 0.06,
+      "match_count": 1,
+      "last_score_time": "2026-12-15T21:10:47+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-15T06:00:00+00:00",
-  "current_cycle_match_count": 21,
+  "current_cycle_match_count": 22,
   "last_announced_event_time": "2026-12-15T06:00:00+00:00",
   "daily_quests": {
     "date": "2026-12-15",
@@ -2321,6 +2331,12 @@
           "British Isles": 1
         },
         "yxo8K": {
+          "British Isles": 1
+        },
+        "k5bTQ": {
+          "British Isles": 1
+        },
+        "GueSH": {
           "British Isles": 1
         }
       }
@@ -35448,10 +35464,27 @@
       "claim_ids": [
         "1582494131001892937"
       ]
+    },
+    "1582505238118535201": {
+      "id": "1582505238118535201",
+      "time": "2026-12-15T21:10:47+00:00",
+      "map": "British Isles",
+      "prev": "11.04502",
+      "curr": "11.07694",
+      "contest": false,
+      "accounts": [
+        "GueSH```"
+      ],
+      "claims": [],
+      "points": 22,
+      "posted": false,
+      "claim_ids": [
+        "1582505242379948156"
+      ]
     }
   },
-  "win_last_id": "1582494131001892937",
-  "team_last_id": "1582502849181388864",
+  "win_last_id": "1582505242379948156",
+  "team_last_id": "1582506410682486855",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
