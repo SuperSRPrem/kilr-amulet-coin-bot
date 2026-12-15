@@ -1854,7 +1854,7 @@
       "eligible_match_count": 10
     }
   ],
-  "last_seen_time": "2026-12-15T15:28:56+00:00",
+  "last_seen_time": "2026-12-15T15:39:20+00:00",
   "current_scores": {
     "dyKXY": {
       "points": 10.260000000000002,
@@ -1932,9 +1932,9 @@
       "last_score_time": "2026-12-15T11:48:12+00:00"
     },
     "BjxRv": {
-      "points": 35.36,
-      "match_count": 4,
-      "last_score_time": "2026-12-15T15:28:56+00:00"
+      "points": 37.76,
+      "match_count": 5,
+      "last_score_time": "2026-12-15T15:39:20+00:00"
     },
     "KDQ87": {
       "points": 2.25,
@@ -2035,10 +2035,15 @@
       "points": 8.26,
       "match_count": 1,
       "last_score_time": "2026-12-15T15:28:56+00:00"
+    },
+    "KJ8Lr": {
+      "points": 7.6,
+      "match_count": 1,
+      "last_score_time": "2026-12-15T15:39:20+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-15T06:00:00+00:00",
-  "current_cycle_match_count": 10,
+  "current_cycle_match_count": 11,
   "last_announced_event_time": "2026-12-15T06:00:00+00:00",
   "daily_quests": {
     "date": "2026-12-15",
@@ -35054,10 +35059,29 @@
       "claim_ids": [
         "1582419213933346978"
       ]
+    },
+    "1582421826590740553": {
+      "id": "1582421826590740553",
+      "time": "2026-12-15T15:39:20+00:00",
+      "map": "Europe",
+      "prev": "11.02015",
+      "curr": "11.03611",
+      "contest": false,
+      "accounts": [
+        "BjxRv```"
+      ],
+      "claims": [
+        "1423709238445867089"
+      ],
+      "points": 13,
+      "posted": false,
+      "claim_ids": [
+        "1582421828046037083"
+      ]
     }
   },
-  "win_last_id": "1582419213933346978",
-  "team_last_id": "1582419717975711918",
+  "win_last_id": "1582421828046037083",
+  "team_last_id": "1582423464168656909",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
@@ -49268,6 +49292,13 @@
         "time": "2026-12-15T15:28:56+00:00",
         "block": "15:00-18:00",
         "points": 20
+      },
+      "1582421826590740553:1423709238445867089": {
+        "user": "1423709238445867089",
+        "game": "1582421826590740553",
+        "time": "2026-12-15T15:39:20+00:00",
+        "block": "15:00-18:00",
+        "points": 13
       }
     }
   },
