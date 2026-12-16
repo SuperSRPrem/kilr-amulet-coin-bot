@@ -1861,12 +1861,12 @@
       "eligible_match_count": 38
     }
   ],
-  "last_seen_time": "2026-12-16T17:58:28+00:00",
+  "last_seen_time": "2026-12-16T18:07:04+00:00",
   "current_scores": {
     "BjxRv": {
-      "points": 7.83,
-      "match_count": 1,
-      "last_score_time": "2026-12-16T17:58:28+00:00"
+      "points": 22.83,
+      "match_count": 2,
+      "last_score_time": "2026-12-16T18:07:04+00:00"
     },
     "97g9m": {
       "points": 6.24,
@@ -1880,7 +1880,7 @@
     }
   },
   "current_cycle_started_at": "2026-12-16T16:30:00+00:00",
-  "current_cycle_match_count": 1,
+  "current_cycle_match_count": 2,
   "last_announced_event_time": "2026-12-16T16:30:00+00:00",
   "daily_quests": {
     "date": "2026-12-16",
@@ -35371,10 +35371,29 @@
       "claim_ids": [
         "1582819237947252929"
       ]
+    },
+    "1582821400220278836": {
+      "id": "1582821400220278836",
+      "time": "2026-12-16T18:07:04+00:00",
+      "map": "Middle East",
+      "prev": "10.84252",
+      "curr": "10.86656",
+      "contest": false,
+      "accounts": [
+        "BjxRv```"
+      ],
+      "claims": [
+        "1423709238445867089"
+      ],
+      "points": 16,
+      "posted": false,
+      "claim_ids": [
+        "1582821401294016566"
+      ]
     }
   },
-  "win_last_id": "1582819237947252929",
-  "team_last_id": "1582819875116552244",
+  "win_last_id": "1582821401294016566",
+  "team_last_id": "1582823574224380036",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
@@ -49711,6 +49730,13 @@
         "time": "2026-12-16T17:58:28+00:00",
         "block": "15:00-18:00",
         "points": 20
+      },
+      "1582821400220278836:1423709238445867089": {
+        "user": "1423709238445867089",
+        "game": "1582821400220278836",
+        "time": "2026-12-16T18:07:04+00:00",
+        "block": "18:00-21:00",
+        "points": 16
       }
     }
   },
