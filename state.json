@@ -2176,16 +2176,16 @@
   "current_cycle_match_count": 22,
   "last_announced_event_time": "2026-12-15T06:00:00+00:00",
   "daily_quests": {
-    "date": "2026-12-15",
-    "created_at": "2026-12-15T00:01:32.663710+00:00",
+    "date": "2026-12-16",
+    "created_at": "2026-12-16T00:01:30.818913+00:00",
     "quests": {
       "easy": {
         "level": "easy",
         "kind": "map_wins",
-        "map": "Island",
+        "map": "Black Arena",
         "target": 4,
         "reward": 50,
-        "text": "Win 4 times on Island",
+        "text": "Win 4 times on Black Arena",
         "done_by": null,
         "done_at": null,
         "halfway_posted": false,
@@ -2195,9 +2195,9 @@
         "level": "medium",
         "kind": "map_wins",
         "map": "World 2",
-        "target": 3,
+        "target": 4,
         "reward": 100,
-        "text": "Win 3 times on World 2",
+        "text": "Win 4 times on World 2",
         "done_by": null,
         "done_at": null,
         "halfway_posted": false,
@@ -2205,160 +2205,40 @@
       },
       "hard": {
         "level": "hard",
-        "kind": "map_set",
-        "maps": [
-          "Caucasia",
-          "Scandinavia",
-          "Middle East",
-          "British Isles",
-          "Mare Nostrum"
-        ],
-        "target": 5,
+        "kind": "map_wins",
+        "map": "World 1",
+        "target": 6,
         "reward": 150,
-        "text": "Win on all regional maps",
+        "text": "Win 6 times on World 1",
         "done_by": null,
         "done_at": null,
-        "halfway_posted": true,
-        "last_leader": "BjxRv"
+        "halfway_posted": false,
+        "last_leader": null
       }
     },
     "data": {
       "easy": {},
-      "medium": {
-        "tv999": {
-          "World 2": 1
-        },
-        "rQMTD": {
-          "World 2": 1
-        },
-        "jyyBW": {
-          "World 2": 1
-        },
-        "7MGym": {
-          "World 2": 1
-        },
-        "5qTTY": {
-          "World 2": 1
-        }
-      },
-      "hard": {
-        "gYWwm": {
-          "British Isles": 1
-        },
-        "dyKXY": {
-          "British Isles": 1
-        },
-        "j8DrD": {
-          "British Isles": 1
-        },
-        "BjxRv": {
-          "Caucasia": 6,
-          "Middle East": 2,
-          "British Isles": 1
-        },
-        "QWBmj": {
-          "Caucasia": 1
-        },
-        "5bCmt": {
-          "Caucasia": 1
-        },
-        "G1bSr": {
-          "Caucasia": 1
-        },
-        "LyN5w": {
-          "Caucasia": 1,
-          "British Isles": 1
-        },
-        "GVt9n": {
-          "Caucasia": 1
-        },
-        "G25GT": {
-          "Middle East": 1,
-          "Caucasia": 2
-        },
-        "JDgJ2": {
-          "Caucasia": 1
-        },
-        "Tr8v7": {
-          "Caucasia": 1
-        },
-        "EaDlv": {
-          "Caucasia": 1
-        },
-        "SGdOJ": {
-          "Caucasia": 1
-        },
-        "TCyT9": {
-          "Caucasia": 1
-        },
-        "J8kt9": {
-          "Caucasia": 1
-        },
-        "jTKnr": {
-          "Caucasia": 1
-        },
-        "7qvWb": {
-          "Caucasia": 1
-        },
-        "QVvQ5": {
-          "Middle East": 1
-        },
-        "BRmr8": {
-          "Middle East": 1
-        },
-        "QNCV8": {
-          "British Isles": 1
-        },
-        "82LjY": {
-          "British Isles": 1
-        },
-        "MBMvv": {
-          "Caucasia": 1
-        },
-        "yq7K-": {
-          "Caucasia": 1
-        },
-        "gtLmr": {
-          "Caucasia": 1
-        },
-        "rd7Vm": {
-          "Caucasia": 1
-        },
-        "Ld4Yy": {
-          "Caucasia": 1
-        },
-        "8wL5S": {
-          "British Isles": 1
-        },
-        "yxo8K": {
-          "British Isles": 1
-        },
-        "k5bTQ": {
-          "British Isles": 1
-        },
-        "GueSH": {
-          "British Isles": 1
-        }
-      }
+      "medium": {},
+      "hard": {}
     }
   },
   "last_quest_day": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "quests": {
       "easy": {
-        "text": "Win 4 times on Mountains 1",
+        "text": "Win 4 times on Island",
         "reward": 50,
         "done_by": null,
         "done_at": null
       },
       "medium": {
-        "text": "Win 3 times on World 1",
+        "text": "Win 3 times on World 2",
         "reward": 100,
         "done_by": null,
         "done_at": null
       },
       "hard": {
-        "text": "Win 2 Contests",
+        "text": "Win on all regional maps",
         "reward": 150,
         "done_by": null,
         "done_at": null
@@ -35484,7 +35364,7 @@
     }
   },
   "win_last_id": "1582505242379948156",
-  "team_last_id": "1582544250145603646",
+  "team_last_id": "1582547958967046325",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
