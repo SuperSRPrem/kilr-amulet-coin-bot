@@ -1854,12 +1854,12 @@
       "eligible_match_count": 10
     }
   ],
-  "last_seen_time": "2026-12-16T12:46:01+00:00",
+  "last_seen_time": "2026-12-16T13:01:36+00:00",
   "current_scores": {
     "dyKXY": {
-      "points": 46.26,
-      "match_count": 8,
-      "last_score_time": "2026-12-16T12:46:01+00:00"
+      "points": 57.43,
+      "match_count": 9,
+      "last_score_time": "2026-12-16T13:01:36+00:00"
     },
     "QqRMy": {
       "points": 2.35,
@@ -2265,10 +2265,15 @@
       "points": 2.85,
       "match_count": 1,
       "last_score_time": "2026-12-16T12:46:01+00:00"
+    },
+    "2T8bW": {
+      "points": 2.83,
+      "match_count": 1,
+      "last_score_time": "2026-12-16T13:01:36+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-15T06:00:00+00:00",
-  "current_cycle_match_count": 31,
+  "current_cycle_match_count": 32,
   "last_announced_event_time": "2026-12-15T06:00:00+00:00",
   "daily_quests": {
     "date": "2026-12-16",
@@ -35588,7 +35593,7 @@
       ],
       "claims": [],
       "points": 30,
-      "posted": false,
+      "posted": true,
       "claim_ids": [
         "1582740354350850069"
       ]
@@ -35605,14 +35610,31 @@
       ],
       "claims": [],
       "points": 14,
-      "posted": false,
+      "posted": true,
       "claim_ids": [
         "1582740606302691542"
       ]
+    },
+    "1582744528643694657": {
+      "id": "1582744528643694657",
+      "time": "2026-12-16T13:01:36+00:00",
+      "map": "Mare Nostrum",
+      "prev": "10.87325",
+      "curr": "10.89567",
+      "contest": false,
+      "accounts": [
+        "dyKXY```"
+      ],
+      "claims": [],
+      "points": 18,
+      "posted": false,
+      "claim_ids": [
+        "1582744529348595805"
+      ]
     }
   },
-  "win_last_id": "1582740606302691542",
-  "team_last_id": "1582744478333141043",
+  "win_last_id": "1582744529348595805",
+  "team_last_id": "1582748000545935424",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
