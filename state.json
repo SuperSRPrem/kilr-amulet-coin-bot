@@ -1861,10 +1861,26 @@
       "eligible_match_count": 38
     }
   ],
-  "last_seen_time": "2026-12-16T16:23:42+00:00",
-  "current_scores": {},
+  "last_seen_time": "2026-12-16T17:58:28+00:00",
+  "current_scores": {
+    "BjxRv": {
+      "points": 7.83,
+      "match_count": 1,
+      "last_score_time": "2026-12-16T17:58:28+00:00"
+    },
+    "97g9m": {
+      "points": 6.24,
+      "match_count": 1,
+      "last_score_time": "2026-12-16T17:58:28+00:00"
+    },
+    "TTQ9Q": {
+      "points": 2.93,
+      "match_count": 1,
+      "last_score_time": "2026-12-16T17:58:28+00:00"
+    }
+  },
   "current_cycle_started_at": "2026-12-16T16:30:00+00:00",
-  "current_cycle_match_count": 0,
+  "current_cycle_match_count": 1,
   "last_announced_event_time": "2026-12-16T16:30:00+00:00",
   "daily_quests": {
     "date": "2026-12-16",
@@ -35336,10 +35352,29 @@
       "claim_ids": [
         "1582795389612986500"
       ]
+    },
+    "1582819236739289289": {
+      "id": "1582819236739289289",
+      "time": "2026-12-16T17:58:28+00:00",
+      "map": "Africa",
+      "prev": "10.82199",
+      "curr": "10.84924",
+      "contest": false,
+      "accounts": [
+        "BjxRv```"
+      ],
+      "claims": [
+        "1423709238445867089"
+      ],
+      "points": 20,
+      "posted": false,
+      "claim_ids": [
+        "1582819237947252929"
+      ]
     }
   },
-  "win_last_id": "1582795389612986500",
-  "team_last_id": "1582816036368023666",
+  "win_last_id": "1582819237947252929",
+  "team_last_id": "1582819875116552244",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
@@ -49667,6 +49702,13 @@
         "user": "1423709238445867089",
         "game": "1582795388224667680",
         "time": "2026-12-16T16:23:42+00:00",
+        "block": "15:00-18:00",
+        "points": 20
+      },
+      "1582819236739289289:1423709238445867089": {
+        "user": "1423709238445867089",
+        "game": "1582819236739289289",
+        "time": "2026-12-16T17:58:28+00:00",
         "block": "15:00-18:00",
         "points": 20
       }
