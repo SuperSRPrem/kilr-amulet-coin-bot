@@ -1868,7 +1868,7 @@
       "eligible_match_count": 8
     }
   ],
-  "last_seen_time": "2026-12-18T17:59:58+00:00",
+  "last_seen_time": "2026-12-18T18:24:50+00:00",
   "current_scores": {
     "asMVv": {
       "points": 8.13,
@@ -1906,9 +1906,9 @@
       "last_score_time": "2026-12-17T09:52:46+00:00"
     },
     "BjxRv": {
-      "points": 173.27,
-      "match_count": 24,
-      "last_score_time": "2026-12-18T17:59:58+00:00"
+      "points": 180.27,
+      "match_count": 25,
+      "last_score_time": "2026-12-18T18:24:50+00:00"
     },
     "7BLqq": {
       "points": 2.54,
@@ -2277,7 +2277,7 @@
     }
   },
   "current_cycle_started_at": "2026-12-17T05:00:00+00:00",
-  "current_cycle_match_count": 34,
+  "current_cycle_match_count": 35,
   "last_announced_event_time": "2026-12-17T05:00:00+00:00",
   "daily_quests": {
     "date": "2026-12-18",
@@ -36603,14 +36603,33 @@
         "1423709238445867089"
       ],
       "points": 11,
-      "posted": false,
+      "posted": true,
       "claim_ids": [
         "1583544389551267841"
       ]
+    },
+    "1583550640099954811": {
+      "id": "1583550640099954811",
+      "time": "2026-12-18T18:24:50+00:00",
+      "map": "Anatolia",
+      "prev": "10.50367",
+      "curr": "10.51497",
+      "contest": false,
+      "accounts": [
+        "BjxRv```"
+      ],
+      "claims": [
+        "1423709238445867089"
+      ],
+      "points": 7,
+      "posted": false,
+      "claim_ids": [
+        "1583550641308172502"
+      ]
     }
   },
-  "win_last_id": "1583544389551267841",
-  "team_last_id": "1583548311745593355",
+  "win_last_id": "1583550641308172502",
+  "team_last_id": "1583552339514761247",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
@@ -51178,6 +51197,13 @@
         "time": "2026-12-18T17:59:58+00:00",
         "block": "15:00-18:00",
         "points": 11
+      },
+      "1583550640099954811:1423709238445867089": {
+        "user": "1423709238445867089",
+        "game": "1583550640099954811",
+        "time": "2026-12-18T18:24:50+00:00",
+        "block": "18:00-21:00",
+        "points": 7
       }
     }
   },
