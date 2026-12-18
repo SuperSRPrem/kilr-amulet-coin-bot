@@ -1868,7 +1868,7 @@
       "eligible_match_count": 8
     }
   ],
-  "last_seen_time": "2026-12-18T16:09:32+00:00",
+  "last_seen_time": "2026-12-18T16:58:04+00:00",
   "current_scores": {
     "asMVv": {
       "points": 8.13,
@@ -1906,9 +1906,9 @@
       "last_score_time": "2026-12-17T09:52:46+00:00"
     },
     "BjxRv": {
-      "points": 141.18,
-      "match_count": 20,
-      "last_score_time": "2026-12-18T16:09:32+00:00"
+      "points": 148.95000000000002,
+      "match_count": 21,
+      "last_score_time": "2026-12-18T16:58:04+00:00"
     },
     "7BLqq": {
       "points": 2.54,
@@ -2234,10 +2234,20 @@
       "points": 3.37,
       "match_count": 1,
       "last_score_time": "2026-12-18T16:09:32+00:00"
+    },
+    "K9yYk": {
+      "points": 5.38,
+      "match_count": 1,
+      "last_score_time": "2026-12-18T16:58:04+00:00"
+    },
+    "ambH2": {
+      "points": 4.85,
+      "match_count": 1,
+      "last_score_time": "2026-12-18T16:58:04+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-17T05:00:00+00:00",
-  "current_cycle_match_count": 30,
+  "current_cycle_match_count": 31,
   "last_announced_event_time": "2026-12-17T05:00:00+00:00",
   "daily_quests": {
     "date": "2026-12-18",
@@ -2282,8 +2292,8 @@
         "text": "Win on all regional maps",
         "done_by": null,
         "done_at": null,
-        "halfway_posted": false,
-        "last_leader": null
+        "halfway_posted": true,
+        "last_leader": "BjxRv"
       }
     },
     "data": {
@@ -2306,7 +2316,8 @@
           "Caucasia": 1
         },
         "BjxRv": {
-          "Middle East": 3
+          "Middle East": 3,
+          "British Isles": 1
         },
         "KMtGd": {
           "Middle East": 1
@@ -2334,6 +2345,12 @@
         },
         "BDmVC": {
           "Middle East": 1
+        },
+        "K9yYk": {
+          "British Isles": 1
+        },
+        "ambH2": {
+          "British Isles": 1
         }
       }
     }
@@ -36463,10 +36480,29 @@
       "claim_ids": [
         "1583516598428377199"
       ]
+    },
+    "1583528809431437334": {
+      "id": "1583528809431437334",
+      "time": "2026-12-18T16:58:04+00:00",
+      "map": "British Isles",
+      "prev": "10.43566",
+      "curr": "10.46475",
+      "contest": false,
+      "accounts": [
+        "BjxRv```"
+      ],
+      "claims": [
+        "1423709238445867089"
+      ],
+      "points": 20,
+      "posted": false,
+      "claim_ids": [
+        "1583528810706505911"
+      ]
     }
   },
-  "win_last_id": "1583516598428377199",
-  "team_last_id": "1583525537119207466",
+  "win_last_id": "1583528810706505911",
+  "team_last_id": "1583529515152310283",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
@@ -50992,6 +51028,13 @@
         "time": "2026-12-18T16:09:32+00:00",
         "block": "15:00-18:00",
         "points": 17
+      },
+      "1583528809431437334:1423709238445867089": {
+        "user": "1423709238445867089",
+        "game": "1583528809431437334",
+        "time": "2026-12-18T16:58:04+00:00",
+        "block": "15:00-18:00",
+        "points": 20
       }
     }
   },
