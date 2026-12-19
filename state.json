@@ -1881,16 +1881,16 @@
   "current_cycle_match_count": 0,
   "last_announced_event_time": "2026-12-18T21:30:00+00:00",
   "daily_quests": {
-    "date": "2026-12-18",
-    "created_at": "2026-12-18T00:01:58.070691+00:00",
+    "date": "2026-12-19",
+    "created_at": "2026-12-19T00:01:33.673866+00:00",
     "quests": {
       "easy": {
         "level": "easy",
         "kind": "map_wins",
-        "map": "Pond",
+        "map": "Halo",
         "target": 4,
         "reward": 50,
-        "text": "Win 4 times on Pond",
+        "text": "Win 4 times on Halo",
         "done_by": null,
         "done_at": null,
         "halfway_posted": false,
@@ -1899,10 +1899,10 @@
       "medium": {
         "level": "medium",
         "kind": "map_wins",
-        "map": "South America",
+        "map": "Middle East",
         "target": 4,
         "reward": 100,
-        "text": "Win 4 times on South America",
+        "text": "Win 4 times on Middle East",
         "done_by": null,
         "done_at": null,
         "halfway_posted": false,
@@ -1923,103 +1923,33 @@
         "text": "Win on all regional maps",
         "done_by": null,
         "done_at": null,
-        "halfway_posted": true,
-        "last_leader": "BjxRv"
+        "halfway_posted": false,
+        "last_leader": null
       }
     },
     "data": {
       "easy": {},
       "medium": {},
-      "hard": {
-        "79kYL": {
-          "Scandinavia": 1
-        },
-        "wSM3X": {
-          "Scandinavia": 1
-        },
-        "dyKXY": {
-          "Caucasia": 2
-        },
-        "jctV7": {
-          "Caucasia": 1
-        },
-        "J8mYc": {
-          "Caucasia": 1
-        },
-        "BjxRv": {
-          "Middle East": 3,
-          "British Isles": 1,
-          "Caucasia": 2
-        },
-        "KMtGd": {
-          "Middle East": 1,
-          "Caucasia": 1
-        },
-        "rg8gN": {
-          "Middle East": 1
-        },
-        "WGjyn": {
-          "Middle East": 1
-        },
-        "jKNQ9": {
-          "Middle East": 1
-        },
-        "YqCqV": {
-          "Middle East": 1
-        },
-        "vN1SY": {
-          "Caucasia": 1
-        },
-        "tMQkt": {
-          "Middle East": 1
-        },
-        "zHOBh": {
-          "Middle East": 1
-        },
-        "BDmVC": {
-          "Middle East": 1
-        },
-        "K9yYk": {
-          "British Isles": 1
-        },
-        "ambH2": {
-          "British Isles": 1
-        },
-        "VKJJQ": {
-          "Caucasia": 1
-        },
-        "CjLvQ": {
-          "Caucasia": 1
-        },
-        "tv999": {
-          "Caucasia": 2
-        },
-        "kmMQv": {
-          "Caucasia": 1
-        },
-        "GQYvg": {
-          "Caucasia": 1
-        }
-      }
+      "hard": {}
     }
   },
   "last_quest_day": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "quests": {
       "easy": {
-        "text": "Win 4 times on Mountains 1",
+        "text": "Win 4 times on Pond",
         "reward": 50,
         "done_by": null,
         "done_at": null
       },
       "medium": {
-        "text": "Win 3 times on World 1",
+        "text": "Win 4 times on South America",
         "reward": 100,
         "done_by": null,
         "done_at": null
       },
       "hard": {
-        "text": "Win 6 times on World 2",
+        "text": "Win on all regional maps",
         "reward": 150,
         "done_by": null,
         "done_at": null
@@ -36230,7 +36160,7 @@
     }
   },
   "win_last_id": "1583550641308172502",
-  "team_last_id": "1583631333836718261",
+  "team_last_id": "1583635160715501681",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
