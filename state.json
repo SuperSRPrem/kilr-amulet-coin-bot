@@ -1896,7 +1896,7 @@
       "eligible_match_count": 11
     }
   ],
-  "last_seen_time": "2026-12-21T17:26:10+00:00",
+  "last_seen_time": "2026-12-21T23:36:10+00:00",
   "current_scores": {
     "Z2Yfi": {
       "points": 147.21,
@@ -1962,10 +1962,15 @@
       "points": 4.18,
       "match_count": 1,
       "last_score_time": "2026-12-21T17:26:10+00:00"
+    },
+    "yVYIM": {
+      "points": 5.0,
+      "match_count": 1,
+      "last_score_time": "2026-12-21T23:36:10+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-21T11:00:00+00:00",
-  "current_cycle_match_count": 6,
+  "current_cycle_match_count": 7,
   "last_announced_event_time": "2026-12-21T11:00:00+00:00",
   "daily_quests": {
     "date": "2026-12-21",
@@ -36742,10 +36747,27 @@
       "claim_ids": [
         "1584623045505712160"
       ]
+    },
+    "1584716159553372254": {
+      "id": "1584716159553372254",
+      "time": "2026-12-21T23:36:10+00:00",
+      "map": "Middle East",
+      "prev": "9.84743",
+      "curr": "9.85562",
+      "contest": false,
+      "accounts": [
+        "yVYIM```"
+      ],
+      "claims": [],
+      "points": 7,
+      "posted": false,
+      "claim_ids": [
+        "1584716161105268958"
+      ]
     }
   },
-  "win_last_id": "1584623045505712160",
-  "team_last_id": "1584714749533225038",
+  "win_last_id": "1584716161105268958",
+  "team_last_id": "1584718574596128909",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
