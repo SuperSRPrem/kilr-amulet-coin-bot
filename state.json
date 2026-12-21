@@ -1889,7 +1889,7 @@
       "eligible_match_count": 5
     }
   ],
-  "last_seen_time": "2026-12-21T07:52:52+00:00",
+  "last_seen_time": "2026-12-21T08:36:26+00:00",
   "current_scores": {
     "B2yYY": {
       "points": 9.31,
@@ -1982,9 +1982,9 @@
       "last_score_time": "2026-12-21T07:52:52+00:00"
     },
     "LDdGR": {
-      "points": 17.42,
-      "match_count": 1,
-      "last_score_time": "2026-12-21T07:52:52+00:00"
+      "points": 34.66,
+      "match_count": 2,
+      "last_score_time": "2026-12-21T08:36:26+00:00"
     },
     "WVcCY": {
       "points": 9.0,
@@ -2010,10 +2010,45 @@
       "points": 0.23,
       "match_count": 1,
       "last_score_time": "2026-12-21T07:52:52+00:00"
+    },
+    "4jULA": {
+      "points": 7.21,
+      "match_count": 1,
+      "last_score_time": "2026-12-21T08:36:26+00:00"
+    },
+    "MNCKK": {
+      "points": 5.11,
+      "match_count": 1,
+      "last_score_time": "2026-12-21T08:36:26+00:00"
+    },
+    "Q2wBK": {
+      "points": 4.14,
+      "match_count": 1,
+      "last_score_time": "2026-12-21T08:36:26+00:00"
+    },
+    "2WNbL": {
+      "points": 3.92,
+      "match_count": 1,
+      "last_score_time": "2026-12-21T08:36:26+00:00"
+    },
+    "Tj5vy": {
+      "points": 3.59,
+      "match_count": 1,
+      "last_score_time": "2026-12-21T08:36:26+00:00"
+    },
+    "gw28T": {
+      "points": 2.55,
+      "match_count": 1,
+      "last_score_time": "2026-12-21T08:36:26+00:00"
+    },
+    "WDL9q": {
+      "points": 2.23,
+      "match_count": 1,
+      "last_score_time": "2026-12-21T08:36:26+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-20T20:30:00+00:00",
-  "current_cycle_match_count": 6,
+  "current_cycle_match_count": 7,
   "last_announced_event_time": "2026-12-20T20:30:00+00:00",
   "daily_quests": {
     "date": "2026-12-21",
@@ -2040,8 +2075,8 @@
         "text": "Win 3 times on World 2",
         "done_by": null,
         "done_at": null,
-        "halfway_posted": false,
-        "last_leader": null
+        "halfway_posted": true,
+        "last_leader": "LDdGR"
       },
       "hard": {
         "level": "hard",
@@ -2070,7 +2105,7 @@
           "World 2": 1
         },
         "LDdGR": {
-          "World 2": 1
+          "World 2": 2
         },
         "WVcCY": {
           "World 2": 1
@@ -2085,6 +2120,27 @@
           "World 2": 1
         },
         "7cqmw": {
+          "World 2": 1
+        },
+        "4jULA": {
+          "World 2": 1
+        },
+        "MNCKK": {
+          "World 2": 1
+        },
+        "Q2wBK": {
+          "World 2": 1
+        },
+        "2WNbL": {
+          "World 2": 1
+        },
+        "Tj5vy": {
+          "World 2": 1
+        },
+        "gw28T": {
+          "World 2": 1
+        },
+        "WDL9q": {
           "World 2": 1
         }
       },
@@ -36556,10 +36612,29 @@
       "claim_ids": [
         "1584478770541232250"
       ]
+    },
+    "1584489726792962122": {
+      "id": "1584489726792962122",
+      "time": "2026-12-21T08:36:26+00:00",
+      "map": "World 2",
+      "prev": "9.48715",
+      "curr": "9.56301",
+      "contest": true,
+      "accounts": [
+        "LDdGR```"
+      ],
+      "claims": [
+        "1377087381974417408"
+      ],
+      "points": 50,
+      "posted": false,
+      "claim_ids": [
+        "1584489729204682813"
+      ]
     }
   },
-  "win_last_id": "1584478770541232250",
-  "team_last_id": "1584488028951412869",
+  "win_last_id": "1584489729204682813",
+  "team_last_id": "1584492080313409617",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
@@ -51204,6 +51279,13 @@
         "time": "2026-12-21T07:52:52+00:00",
         "block": "06:00-09:00",
         "points": 66
+      },
+      "1584489726792962122:1377087381974417408": {
+        "user": "1377087381974417408",
+        "game": "1584489726792962122",
+        "time": "2026-12-21T08:36:26+00:00",
+        "block": "06:00-09:00",
+        "points": 50
       }
     }
   },
