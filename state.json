@@ -1903,10 +1903,21 @@
       "eligible_match_count": 7
     }
   ],
-  "last_seen_time": "2026-12-21T23:36:10+00:00",
-  "current_scores": {},
+  "last_seen_time": "2026-12-22T05:15:02+00:00",
+  "current_scores": {
+    "8kqCD": {
+      "points": 5.36,
+      "match_count": 1,
+      "last_score_time": "2026-12-22T05:15:02+00:00"
+    },
+    "tv999": {
+      "points": 2.64,
+      "match_count": 1,
+      "last_score_time": "2026-12-22T05:15:02+00:00"
+    }
+  },
   "current_cycle_started_at": "2026-12-22T00:00:00+00:00",
-  "current_cycle_match_count": 0,
+  "current_cycle_match_count": 1,
   "last_announced_event_time": "2026-12-22T00:00:00+00:00",
   "daily_quests": {
     "date": "2026-12-22",
@@ -36642,10 +36653,27 @@
       "claim_ids": [
         "1584716161105268958"
       ]
+    },
+    "1584801430877904947": {
+      "id": "1584801430877904947",
+      "time": "2026-12-22T05:15:02+00:00",
+      "map": "Black Sea",
+      "prev": "9.76345",
+      "curr": "9.77657",
+      "contest": false,
+      "accounts": [
+        "tv999```"
+      ],
+      "claims": [],
+      "points": 8,
+      "posted": false,
+      "claim_ids": [
+        "1584801432345907211"
+      ]
     }
   },
-  "win_last_id": "1584716161105268958",
-  "team_last_id": "1584797724673441793",
+  "win_last_id": "1584801432345907211",
+  "team_last_id": "1584801522070454283",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
