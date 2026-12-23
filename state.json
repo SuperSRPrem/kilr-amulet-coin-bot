@@ -1903,7 +1903,7 @@
       "eligible_match_count": 7
     }
   ],
-  "last_seen_time": "2026-12-23T07:24:46+00:00",
+  "last_seen_time": "2026-12-23T14:15:08+00:00",
   "current_scores": {
     "8kqCD": {
       "points": 5.36,
@@ -2294,10 +2294,30 @@
       "points": 0.68,
       "match_count": 1,
       "last_score_time": "2026-12-23T07:24:46+00:00"
+    },
+    "8Vq22": {
+      "points": 12.24,
+      "match_count": 1,
+      "last_score_time": "2026-12-23T14:15:08+00:00"
+    },
+    "8DLkq": {
+      "points": 9.01,
+      "match_count": 1,
+      "last_score_time": "2026-12-23T14:15:08+00:00"
+    },
+    "7MGym": {
+      "points": 1.48,
+      "match_count": 1,
+      "last_score_time": "2026-12-23T14:15:08+00:00"
+    },
+    "7bYL2": {
+      "points": 0.27,
+      "match_count": 1,
+      "last_score_time": "2026-12-23T14:15:08+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-22T00:00:00+00:00",
-  "current_cycle_match_count": 21,
+  "current_cycle_match_count": 22,
   "last_announced_event_time": "2026-12-22T00:00:00+00:00",
   "daily_quests": {
     "date": "2026-12-23",
@@ -37428,10 +37448,27 @@
       "claim_ids": [
         "1585196495366389833"
       ]
+    },
+    "1585299740398977186": {
+      "id": "1585299740398977186",
+      "time": "2026-12-23T14:15:08+00:00",
+      "map": "British Isles",
+      "prev": "10.75884",
+      "curr": "10.79579",
+      "contest": false,
+      "accounts": [
+        "7MGym```"
+      ],
+      "claims": [],
+      "points": 26,
+      "posted": false,
+      "claim_ids": [
+        "1585299742013923409"
+      ]
     }
   },
-  "win_last_id": "1585196495366389833",
-  "team_last_id": "1585296305046163507",
+  "win_last_id": "1585299742013923409",
+  "team_last_id": "1585299917193089257",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
