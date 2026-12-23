@@ -2285,16 +2285,16 @@
   "current_cycle_match_count": 20,
   "last_announced_event_time": "2026-12-22T00:00:00+00:00",
   "daily_quests": {
-    "date": "2026-12-22",
-    "created_at": "2026-12-22T00:01:32.842229+00:00",
+    "date": "2026-12-23",
+    "created_at": "2026-12-23T00:01:34.564602+00:00",
     "quests": {
       "easy": {
         "level": "easy",
         "kind": "map_wins",
-        "map": "Swamp",
+        "map": "Desert",
         "target": 4,
         "reward": 50,
-        "text": "Win 4 times on Swamp",
+        "text": "Win 4 times on Desert",
         "done_by": null,
         "done_at": null,
         "halfway_posted": false,
@@ -2303,10 +2303,10 @@
       "medium": {
         "level": "medium",
         "kind": "map_wins",
-        "map": "World 1",
-        "target": 3,
+        "map": "Island Kingdom",
+        "target": 6,
         "reward": 100,
-        "text": "Win 3 times on World 1",
+        "text": "Win 6 times on Island Kingdom",
         "done_by": null,
         "done_at": null,
         "halfway_posted": false,
@@ -2318,8 +2318,8 @@
         "target": 2,
         "reward": 150,
         "text": "Win 2 Contests",
-        "done_by": "ktymq",
-        "done_at": "2026-12-22T06:31:14.515958+00:00",
+        "done_by": null,
+        "done_at": null,
         "halfway_posted": false,
         "last_leader": null
       }
@@ -2327,42 +2327,29 @@
     "data": {
       "easy": {},
       "medium": {},
-      "hard": {
-        "ktymq": {
-          "Contest": 2
-        },
-        "GQKvq": {
-          "Contest": 1
-        },
-        "bMQkn": {
-          "Contest": 1
-        },
-        "GCjDw": {
-          "Contest": 1
-        }
-      }
+      "hard": {}
     }
   },
   "last_quest_day": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "quests": {
       "easy": {
-        "text": "Win 4 times on Pond",
+        "text": "Win 4 times on Swamp",
         "reward": 50,
         "done_by": null,
         "done_at": null
       },
       "medium": {
-        "text": "Win 3 times on World 2",
+        "text": "Win 3 times on World 1",
         "reward": 100,
-        "done_by": "LDdGR",
-        "done_at": "2026-12-21T09:15:50.965418+00:00"
-      },
-      "hard": {
-        "text": "Win on all continent maps",
-        "reward": 150,
         "done_by": null,
         "done_at": null
+      },
+      "hard": {
+        "text": "Win 2 Contests",
+        "reward": 150,
+        "done_by": "ktymq",
+        "done_at": "2026-12-22T06:31:14.515958+00:00"
       }
     }
   },
@@ -37412,7 +37399,7 @@
     }
   },
   "win_last_id": "1584965991589347445",
-  "team_last_id": "1585080910796161195",
+  "team_last_id": "1585084773162946692",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
