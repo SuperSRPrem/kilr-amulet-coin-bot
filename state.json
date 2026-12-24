@@ -1922,16 +1922,16 @@
   "current_cycle_match_count": 1,
   "last_announced_event_time": "2026-12-23T17:30:00+00:00",
   "daily_quests": {
-    "date": "2026-12-23",
-    "created_at": "2026-12-23T00:01:34.564602+00:00",
+    "date": "2026-12-24",
+    "created_at": "2026-12-24T00:01:48.451437+00:00",
     "quests": {
       "easy": {
         "level": "easy",
         "kind": "map_wins",
-        "map": "Desert",
+        "map": "Mountains 1",
         "target": 4,
         "reward": 50,
-        "text": "Win 4 times on Desert",
+        "text": "Win 4 times on Mountains 1",
         "done_by": null,
         "done_at": null,
         "halfway_posted": false,
@@ -1940,10 +1940,10 @@
       "medium": {
         "level": "medium",
         "kind": "map_wins",
-        "map": "Island Kingdom",
-        "target": 6,
+        "map": "Africa",
+        "target": 4,
         "reward": 100,
-        "text": "Win 6 times on Island Kingdom",
+        "text": "Win 4 times on Africa",
         "done_by": null,
         "done_at": null,
         "halfway_posted": false,
@@ -1951,10 +1951,18 @@
       },
       "hard": {
         "level": "hard",
-        "kind": "contest_wins",
-        "target": 2,
+        "kind": "map_set",
+        "maps": [
+          "Europe",
+          "Africa",
+          "North America",
+          "South America",
+          "Asia",
+          "Australia"
+        ],
+        "target": 6,
         "reward": 150,
-        "text": "Win 2 Contests",
+        "text": "Win on all continent maps",
         "done_by": null,
         "done_at": null,
         "halfway_posted": false,
@@ -1968,16 +1976,16 @@
     }
   },
   "last_quest_day": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "quests": {
       "easy": {
-        "text": "Win 4 times on Swamp",
+        "text": "Win 4 times on Desert",
         "reward": 50,
         "done_by": null,
         "done_at": null
       },
       "medium": {
-        "text": "Win 3 times on World 1",
+        "text": "Win 6 times on Island Kingdom",
         "reward": 100,
         "done_by": null,
         "done_at": null
@@ -1985,8 +1993,8 @@
       "hard": {
         "text": "Win 2 Contests",
         "reward": 150,
-        "done_by": "ktymq",
-        "done_at": "2026-12-22T06:31:14.515958+00:00"
+        "done_by": null,
+        "done_at": null
       }
     }
   },
@@ -37087,7 +37095,7 @@
     }
   },
   "win_last_id": "1585399552410779710",
-  "team_last_id": "1585443275362537553",
+  "team_last_id": "1585446961992040533",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
