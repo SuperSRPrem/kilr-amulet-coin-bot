@@ -1917,10 +1917,71 @@
       "eligible_match_count": 6
     }
   ],
-  "last_seen_time": "2026-12-24T18:21:35+00:00",
-  "current_scores": {},
+  "last_seen_time": "2026-12-24T19:52:29+00:00",
+  "current_scores": {
+    "8wL5S": {
+      "points": 57.01,
+      "match_count": 1,
+      "last_score_time": "2026-12-24T19:52:29+00:00"
+    },
+    "vJcBy": {
+      "points": 16.95,
+      "match_count": 1,
+      "last_score_time": "2026-12-24T19:52:29+00:00"
+    },
+    "GYTL5": {
+      "points": 11.38,
+      "match_count": 1,
+      "last_score_time": "2026-12-24T19:52:29+00:00"
+    },
+    "YDngj": {
+      "points": 11.2,
+      "match_count": 1,
+      "last_score_time": "2026-12-24T19:52:29+00:00"
+    },
+    "WmKcG": {
+      "points": 6.78,
+      "match_count": 1,
+      "last_score_time": "2026-12-24T19:52:29+00:00"
+    },
+    "qVdkD": {
+      "points": 4.66,
+      "match_count": 1,
+      "last_score_time": "2026-12-24T19:52:29+00:00"
+    },
+    "3_Z4B": {
+      "points": 3.3,
+      "match_count": 1,
+      "last_score_time": "2026-12-24T19:52:29+00:00"
+    },
+    "KJbmN": {
+      "points": 2.83,
+      "match_count": 1,
+      "last_score_time": "2026-12-24T19:52:29+00:00"
+    },
+    "mgJmq": {
+      "points": 2.4,
+      "match_count": 1,
+      "last_score_time": "2026-12-24T19:52:29+00:00"
+    },
+    "ZQPGh": {
+      "points": 1.68,
+      "match_count": 1,
+      "last_score_time": "2026-12-24T19:52:29+00:00"
+    },
+    "Qr5mv": {
+      "points": 1.38,
+      "match_count": 1,
+      "last_score_time": "2026-12-24T19:52:29+00:00"
+    },
+    "T8tnY": {
+      "points": 0.42,
+      "match_count": 1,
+      "last_score_time": "2026-12-24T19:52:29+00:00"
+    }
+  },
   "current_cycle_started_at": "2026-12-24T19:00:00+00:00",
-  "current_cycle_match_count": 0,
+  "current_cycle_match_count": 1,
   "last_announced_event_time": "2026-12-24T19:00:00+00:00",
   "daily_quests": {
     "date": "2026-12-24",
@@ -37237,10 +37298,30 @@
       "claim_ids": [
         "1585724151430381703"
       ]
+    },
+    "1585747028871348305": {
+      "id": "1585747028871348305",
+      "time": "2026-12-24T19:52:29+00:00",
+      "map": "World 2",
+      "prev": "10.26749",
+      "curr": "10.46240",
+      "contest": true,
+      "accounts": [
+        "8wL5S",
+        "GYTL5```"
+      ],
+      "claims": [
+        "1345384809295511563"
+      ],
+      "points": 122,
+      "posted": false,
+      "claim_ids": [
+        "1585747029953613875"
+      ]
     }
   },
-  "win_last_id": "1585724151430381703",
-  "team_last_id": "1585744988954820690",
+  "win_last_id": "1585747029953613875",
+  "team_last_id": "1585749265739948086",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
@@ -52116,6 +52197,13 @@
         "time": "2026-12-24T11:45:33+00:00",
         "block": "09:00-12:00",
         "points": 82
+      },
+      "1585747028871348305:1345384809295511563": {
+        "user": "1345384809295511563",
+        "game": "1585747028871348305",
+        "time": "2026-12-24T19:52:29+00:00",
+        "block": "18:00-21:00",
+        "points": 122
       }
     }
   },
