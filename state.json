@@ -2059,16 +2059,16 @@
   "current_cycle_match_count": 3,
   "last_announced_event_time": "2026-12-24T19:00:00+00:00",
   "daily_quests": {
-    "date": "2026-12-24",
-    "created_at": "2026-12-24T00:01:48.451437+00:00",
+    "date": "2026-12-25",
+    "created_at": "2026-12-25T00:01:32.070393+00:00",
     "quests": {
       "easy": {
         "level": "easy",
         "kind": "map_wins",
-        "map": "Mountains 1",
+        "map": "White Plains",
         "target": 4,
         "reward": 50,
-        "text": "Win 4 times on Mountains 1",
+        "text": "Win 4 times on White Plains",
         "done_by": null,
         "done_at": null,
         "halfway_posted": false,
@@ -2077,14 +2077,14 @@
       "medium": {
         "level": "medium",
         "kind": "map_wins",
-        "map": "Africa",
+        "map": "Asia",
         "target": 4,
         "reward": 100,
-        "text": "Win 4 times on Africa",
+        "text": "Win 4 times on Asia",
         "done_by": null,
         "done_at": null,
-        "halfway_posted": true,
-        "last_leader": "8wL5S"
+        "halfway_posted": false,
+        "last_leader": null
       },
       "hard": {
         "level": "hard",
@@ -2108,156 +2108,27 @@
     },
     "data": {
       "easy": {},
-      "medium": {
-        "8Vq22": {
-          "Africa": 1
-        },
-        "dyKXY": {
-          "Africa": 1
-        },
-        "9bWMC": {
-          "Africa": 1
-        },
-        "vQtT2": {
-          "Africa": 1
-        },
-        "77QN5": {
-          "Africa": 1
-        },
-        "8wL5S": {
-          "Africa": 2
-        },
-        "DMWRG": {
-          "Africa": 1
-        },
-        "jJQkq": {
-          "Africa": 1
-        },
-        "BRwNb": {
-          "Africa": 1
-        },
-        "y8NDR": {
-          "Africa": 1
-        },
-        "vQSML": {
-          "Africa": 1
-        },
-        "b9Bdk": {
-          "Africa": 1
-        },
-        "KVYJ5": {
-          "Africa": 1
-        },
-        "wWQKy": {
-          "Africa": 1
-        },
-        "P83_t": {
-          "Africa": 1
-        }
-      },
-      "hard": {
-        "8Vq22": {
-          "Africa": 1
-        },
-        "dyKXY": {
-          "Africa": 1,
-          "Asia": 1
-        },
-        "9bWMC": {
-          "Africa": 1
-        },
-        "vQtT2": {
-          "Africa": 1
-        },
-        "77QN5": {
-          "Africa": 1
-        },
-        "8wL5S": {
-          "Africa": 2
-        },
-        "8wTW2": {
-          "Asia": 1
-        },
-        "VBWwK": {
-          "Asia": 1
-        },
-        "VCrwJ": {
-          "Asia": 1
-        },
-        "55tgR": {
-          "Asia": 1
-        },
-        "BR8Qb": {
-          "Asia": 1
-        },
-        "99BL2": {
-          "Asia": 1
-        },
-        "DMWRG": {
-          "Africa": 1
-        },
-        "jJQkq": {
-          "Africa": 1
-        },
-        "BRwNb": {
-          "Africa": 1
-        },
-        "y8NDR": {
-          "Africa": 1
-        },
-        "vQSML": {
-          "Africa": 1
-        },
-        "b9Bdk": {
-          "Africa": 1
-        },
-        "KVYJ5": {
-          "Africa": 1
-        },
-        "wWQKy": {
-          "Africa": 1
-        },
-        "P83_t": {
-          "Africa": 1
-        },
-        "rjqKq": {
-          "Asia": 1
-        },
-        "wSM3X": {
-          "Asia": 1
-        },
-        "vwNGT": {
-          "Asia": 1
-        },
-        "DDqL7": {
-          "Asia": 1
-        },
-        "9V2d9": {
-          "Asia": 1
-        },
-        "CnJQG": {
-          "Asia": 1
-        }
-      }
+      "medium": {},
+      "hard": {}
     }
   },
   "last_quest_day": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "quests": {
       "easy": {
-        "text": "Win 4 times on Desert",
+        "text": "Win 4 times on Mountains 1",
         "reward": 50,
         "done_by": null,
         "done_at": null
       },
       "medium": {
-        "text": "Win 6 times on Island Kingdom",
+        "text": "Win 4 times on Africa",
         "reward": 100,
         "done_by": null,
         "done_at": null
       },
       "hard": {
-        "text": "Win 2 Contests",
+        "text": "Win on all continent maps",
         "reward": 150,
         "done_by": null,
         "done_at": null
@@ -37504,7 +37375,7 @@
     }
   },
   "win_last_id": "1585797182081081355",
-  "team_last_id": "1585805449956167773",
+  "team_last_id": "1585809674756956221",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
