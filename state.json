@@ -1917,7 +1917,7 @@
       "eligible_match_count": 6
     }
   ],
-  "last_seen_time": "2026-12-25T04:00:44+00:00",
+  "last_seen_time": "2026-12-25T07:10:11+00:00",
   "current_scores": {
     "8wL5S": {
       "points": 77.25999999999999,
@@ -2078,10 +2078,35 @@
       "points": 5.17,
       "match_count": 1,
       "last_score_time": "2026-12-25T04:00:44+00:00"
+    },
+    "8YtwX": {
+      "points": 36.66,
+      "match_count": 1,
+      "last_score_time": "2026-12-25T07:10:11+00:00"
+    },
+    "Z2Yfi": {
+      "points": 21.35,
+      "match_count": 1,
+      "last_score_time": "2026-12-25T07:10:11+00:00"
+    },
+    "koebf": {
+      "points": 4.94,
+      "match_count": 1,
+      "last_score_time": "2026-12-25T07:10:11+00:00"
+    },
+    "NQMTq": {
+      "points": 1.04,
+      "match_count": 1,
+      "last_score_time": "2026-12-25T07:10:11+00:00"
+    },
+    "T7n2y": {
+      "points": 0.02,
+      "match_count": 1,
+      "last_score_time": "2026-12-25T07:10:11+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-24T19:00:00+00:00",
-  "current_cycle_match_count": 6,
+  "current_cycle_match_count": 7,
   "last_announced_event_time": "2026-12-24T19:00:00+00:00",
   "daily_quests": {
     "date": "2026-12-25",
@@ -37452,10 +37477,29 @@
       "claim_ids": [
         "1585869898419277927"
       ]
+    },
+    "1585917574531518477": {
+      "id": "1585917574531518477",
+      "time": "2026-12-25T07:10:11+00:00",
+      "map": "World 2",
+      "prev": "10.59084",
+      "curr": "10.69392",
+      "contest": true,
+      "accounts": [
+        "Z2Yfi```"
+      ],
+      "claims": [
+        "1402645821505278114"
+      ],
+      "points": 72,
+      "posted": false,
+      "claim_ids": [
+        "1585917575810777120"
+      ]
     }
   },
-  "win_last_id": "1585869898419277927",
-  "team_last_id": "1585915333611618368",
+  "win_last_id": "1585917575810777120",
+  "team_last_id": "1585918706842734603",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
@@ -52345,6 +52389,13 @@
         "time": "2026-12-24T20:38:43+00:00",
         "block": "18:00-21:00",
         "points": 96
+      },
+      "1585917574531518477:1402645821505278114": {
+        "user": "1402645821505278114",
+        "game": "1585917574531518477",
+        "time": "2026-12-25T07:10:11+00:00",
+        "block": "06:00-09:00",
+        "points": 72
       }
     }
   },
