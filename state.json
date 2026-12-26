@@ -1931,7 +1931,7 @@
       "eligible_match_count": 11
     }
   ],
-  "last_seen_time": "2026-12-26T22:40:47+00:00",
+  "last_seen_time": "2026-12-26T23:01:09+00:00",
   "current_scores": {
     "Z2Yfi": {
       "points": 155.73,
@@ -2137,10 +2137,20 @@
       "points": 0.18,
       "match_count": 1,
       "last_score_time": "2026-12-26T22:40:47+00:00"
+    },
+    "q7Ggb": {
+      "points": 15.79,
+      "match_count": 1,
+      "last_score_time": "2026-12-26T23:01:09+00:00"
+    },
+    "Gc8Mb": {
+      "points": 5.21,
+      "match_count": 1,
+      "last_score_time": "2026-12-26T23:01:09+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-26T10:30:00+00:00",
-  "current_cycle_match_count": 6,
+  "current_cycle_match_count": 7,
   "last_announced_event_time": "2026-12-26T10:30:00+00:00",
   "daily_quests": {
     "date": "2026-12-26",
@@ -38296,10 +38306,29 @@
       "claim_ids": [
         "1586514155698126860"
       ]
+    },
+    "1586519288490106883": {
+      "id": "1586519288490106883",
+      "time": "2026-12-26T23:01:09+00:00",
+      "map": "Italy",
+      "prev": "10.59588",
+      "curr": "10.62968",
+      "contest": false,
+      "accounts": [
+        "Gc8Mb```"
+      ],
+      "claims": [
+        "708709434159005759"
+      ],
+      "points": 25,
+      "posted": false,
+      "claim_ids": [
+        "1586519291203682472"
+      ]
     }
   },
-  "win_last_id": "1586514155698126860",
-  "team_last_id": "1586515414282805310",
+  "win_last_id": "1586519291203682472",
+  "team_last_id": "1586519326293499948",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
@@ -53518,6 +53547,13 @@
         "time": "2026-12-26T18:44:41+00:00",
         "block": "18:00-21:00",
         "points": 42
+      },
+      "1586519288490106883:708709434159005759": {
+        "user": "708709434159005759",
+        "game": "1586519288490106883",
+        "time": "2026-12-26T23:01:09+00:00",
+        "block": "21:00-00:00",
+        "points": 25
       }
     }
   },
