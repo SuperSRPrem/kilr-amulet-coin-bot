@@ -2178,8 +2178,8 @@
   "current_cycle_match_count": 8,
   "last_announced_event_time": "2026-12-26T10:30:00+00:00",
   "daily_quests": {
-    "date": "2026-12-26",
-    "created_at": "2026-12-26T00:01:29.658698+00:00",
+    "date": "2026-12-27",
+    "created_at": "2026-12-27T00:01:48.123530+00:00",
     "quests": {
       "easy": {
         "level": "easy",
@@ -2196,22 +2196,22 @@
       "medium": {
         "level": "medium",
         "kind": "map_wins",
-        "map": "World 2",
-        "target": 3,
+        "map": "Island Kingdom",
+        "target": 6,
         "reward": 100,
-        "text": "Win 3 times on World 2",
+        "text": "Win 6 times on Island Kingdom",
         "done_by": null,
         "done_at": null,
-        "halfway_posted": true,
-        "last_leader": "YsRY1"
+        "halfway_posted": false,
+        "last_leader": null
       },
       "hard": {
         "level": "hard",
         "kind": "map_wins",
-        "map": "World 1",
+        "map": "World 2",
         "target": 6,
         "reward": 150,
-        "text": "Win 6 times on World 1",
+        "text": "Win 6 times on World 2",
         "done_by": null,
         "done_at": null,
         "halfway_posted": false,
@@ -2220,148 +2220,27 @@
     },
     "data": {
       "easy": {},
-      "medium": {
-        "Z2Yfi": {
-          "World 2": 2
-        },
-        "GYQ87": {
-          "World 2": 1
-        },
-        "uloJq": {
-          "World 2": 1
-        },
-        "rMm79": {
-          "World 2": 1
-        },
-        "DKjMd": {
-          "World 2": 1
-        },
-        "bqQyb": {
-          "World 2": 1
-        },
-        "J78qT": {
-          "World 2": 1
-        },
-        "SLqOx": {
-          "World 2": 1
-        },
-        "cNG8W": {
-          "World 2": 1
-        },
-        "ktymq": {
-          "World 2": 1
-        },
-        "YsRY1": {
-          "World 2": 2
-        },
-        "K1BXK": {
-          "World 2": 1
-        },
-        "4jULA": {
-          "World 2": 1
-        },
-        "2VBT5": {
-          "World 2": 1
-        },
-        "McGCM": {
-          "World 2": 1
-        },
-        "k5Ct2": {
-          "World 2": 1
-        },
-        "jWrKb": {
-          "World 2": 1
-        },
-        "Bkj9g": {
-          "World 2": 1
-        },
-        "s4zKk": {
-          "World 2": 1
-        },
-        "LyKbR": {
-          "World 2": 1
-        },
-        "Qnwvh": {
-          "World 2": 1
-        },
-        "eY4oU": {
-          "World 2": 1
-        },
-        "WG55R": {
-          "World 2": 1
-        },
-        "rC7mT": {
-          "World 2": 1
-        },
-        "7bCdV": {
-          "World 2": 1
-        },
-        "tv999": {
-          "World 2": 1
-        },
-        "v9Dm9": {
-          "World 2": 1
-        },
-        "hujCy": {
-          "World 2": 1
-        },
-        "8YmVR": {
-          "World 2": 1
-        },
-        "2Tgv9": {
-          "World 2": 1
-        },
-        "nQQ2J": {
-          "World 2": 1
-        },
-        "mTDn9": {
-          "World 2": 1
-        },
-        "_tFM4": {
-          "World 2": 1
-        },
-        "YqbtW": {
-          "World 2": 1
-        },
-        "ZXNkL": {
-          "World 2": 1
-        },
-        "BntxU": {
-          "World 2": 1
-        },
-        "GJMQY": {
-          "World 2": 1
-        },
-        "bTJLQ": {
-          "World 2": 1
-        },
-        "MTnVQ": {
-          "World 2": 1
-        },
-        "9V9vL": {
-          "World 2": 1
-        }
-      },
+      "medium": {},
       "hard": {}
     }
   },
   "last_quest_day": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "quests": {
       "easy": {
-        "text": "Win 4 times on White Plains",
+        "text": "Win 4 times on Mountains 2",
         "reward": 50,
         "done_by": null,
         "done_at": null
       },
       "medium": {
-        "text": "Win 4 times on Asia",
+        "text": "Win 3 times on World 2",
         "reward": 100,
         "done_by": null,
         "done_at": null
       },
       "hard": {
-        "text": "Win on all continent maps",
+        "text": "Win 6 times on World 1",
         "reward": 150,
         "done_by": null,
         "done_at": null
@@ -38371,7 +38250,7 @@
     }
   },
   "win_last_id": "1586522472944107571",
-  "team_last_id": "1586530450632081483",
+  "team_last_id": "1586534525616529475",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
