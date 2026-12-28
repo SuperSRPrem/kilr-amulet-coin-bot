@@ -1938,7 +1938,7 @@
       "eligible_match_count": 16
     }
   ],
-  "last_seen_time": "2026-12-27T22:51:13+00:00",
+  "last_seen_time": "2026-12-27T23:57:49+00:00",
   "current_scores": {
     "YsRY1": {
       "points": 56.03999999999999,
@@ -2211,9 +2211,9 @@
       "last_score_time": "2026-12-27T22:51:13+00:00"
     },
     "STJAm": {
-      "points": 3.56,
-      "match_count": 1,
-      "last_score_time": "2026-12-27T22:51:13+00:00"
+      "points": 7.23,
+      "match_count": 2,
+      "last_score_time": "2026-12-27T23:57:49+00:00"
     },
     "br2rr": {
       "points": 2.24,
@@ -2239,22 +2239,57 @@
       "points": 1.1,
       "match_count": 1,
       "last_score_time": "2026-12-27T22:51:13+00:00"
+    },
+    "QQQQ9": {
+      "points": 3.08,
+      "match_count": 1,
+      "last_score_time": "2026-12-27T23:57:49+00:00"
+    },
+    "zVN6T": {
+      "points": 2.85,
+      "match_count": 1,
+      "last_score_time": "2026-12-27T23:57:49+00:00"
+    },
+    "79NbJ": {
+      "points": 2.55,
+      "match_count": 1,
+      "last_score_time": "2026-12-27T23:57:49+00:00"
+    },
+    "QV5qT": {
+      "points": 2.16,
+      "match_count": 1,
+      "last_score_time": "2026-12-27T23:57:49+00:00"
+    },
+    "bwKWy": {
+      "points": 1.32,
+      "match_count": 1,
+      "last_score_time": "2026-12-27T23:57:49+00:00"
+    },
+    "R2B5K": {
+      "points": 1.24,
+      "match_count": 1,
+      "last_score_time": "2026-12-27T23:57:49+00:00"
+    },
+    "9Y8LR": {
+      "points": 1.12,
+      "match_count": 1,
+      "last_score_time": "2026-12-27T23:57:49+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-27T14:30:00+00:00",
-  "current_cycle_match_count": 12,
+  "current_cycle_match_count": 13,
   "last_announced_event_time": "2026-12-27T14:30:00+00:00",
   "daily_quests": {
-    "date": "2026-12-27",
-    "created_at": "2026-12-27T00:01:48.123530+00:00",
+    "date": "2026-12-28",
+    "created_at": "2026-12-28T00:01:27.717529+00:00",
     "quests": {
       "easy": {
         "level": "easy",
         "kind": "map_wins",
-        "map": "Mountains 2",
+        "map": "Halo",
         "target": 4,
         "reward": 50,
-        "text": "Win 4 times on Mountains 2",
+        "text": "Win 4 times on Halo",
         "done_by": null,
         "done_at": null,
         "halfway_posted": false,
@@ -2263,10 +2298,10 @@
       "medium": {
         "level": "medium",
         "kind": "map_wins",
-        "map": "Island Kingdom",
-        "target": 6,
+        "map": "Europe",
+        "target": 4,
         "reward": 100,
-        "text": "Win 6 times on Island Kingdom",
+        "text": "Win 4 times on Europe",
         "done_by": null,
         "done_at": null,
         "halfway_posted": false,
@@ -2281,202 +2316,18 @@
         "text": "Win 6 times on World 2",
         "done_by": null,
         "done_at": null,
-        "halfway_posted": true,
-        "last_leader": "8tBQL"
+        "halfway_posted": false,
+        "last_leader": null
       }
     },
     "data": {
       "easy": {},
       "medium": {},
-      "hard": {
-        "Z2Yfi": {
-          "World 2": 3
-        },
-        "Oyf9y": {
-          "World 2": 2
-        },
-        "JwD5G": {
-          "World 2": 1
-        },
-        "G9v13": {
-          "World 2": 1
-        },
-        "XjONh": {
-          "World 2": 1
-        },
-        "WJbbr": {
-          "World 2": 1
-        },
-        "WRnCv": {
-          "World 2": 1
-        },
-        "2vN5N": {
-          "World 2": 1
-        },
-        "bMDqB": {
-          "World 2": 1
-        },
-        "B2v2Q": {
-          "World 2": 1
-        },
-        "2n4kR": {
-          "World 2": 1
-        },
-        "Drkyn": {
-          "World 2": 1
-        },
-        "8wL5S": {
-          "World 2": 2
-        },
-        "psE1Z": {
-          "World 2": 1
-        },
-        "MQ222": {
-          "World 2": 2
-        },
-        "BmLQR": {
-          "World 2": 1
-        },
-        "bYBrw": {
-          "World 2": 1
-        },
-        "MjvNv": {
-          "World 2": 1
-        },
-        "R9w8c": {
-          "World 2": 1
-        },
-        "2VLQ9": {
-          "World 2": 1
-        },
-        "rrLVM": {
-          "World 2": 1
-        },
-        "6H2Fh": {
-          "World 2": 1
-        },
-        "QYRTk": {
-          "World 2": 1
-        },
-        "v_o3L": {
-          "World 2": 1
-        },
-        "9cRrL": {
-          "World 2": 1
-        },
-        "VrazK": {
-          "World 2": 1
-        },
-        "tv999": {
-          "World 2": 2
-        },
-        "m8bnd": {
-          "World 2": 1
-        },
-        "GYQ87": {
-          "World 2": 1
-        },
-        "c8y8L": {
-          "World 2": 1
-        },
-        "8rcCj": {
-          "World 2": 1
-        },
-        "vdnBj": {
-          "World 2": 1
-        },
-        "gCDrW": {
-          "World 2": 1
-        },
-        "5RRMb": {
-          "World 2": 1
-        },
-        "RRCgr": {
-          "World 2": 1
-        },
-        "G9vJQ": {
-          "World 2": 1
-        },
-        "5jVkn": {
-          "World 2": 1
-        },
-        "K1BXK": {
-          "World 2": 1
-        },
-        "StW86": {
-          "World 2": 1
-        },
-        "Tk5dy": {
-          "World 2": 1
-        },
-        "_tFM4": {
-          "World 2": 4
-        },
-        "KdJQY": {
-          "World 2": 1
-        },
-        "DkcrW": {
-          "World 2": 1
-        },
-        "2qqNm": {
-          "World 2": 1
-        },
-        "ntQMt": {
-          "World 2": 3
-        },
-        "YsRY1": {
-          "World 2": 3
-        },
-        "BRMrb": {
-          "World 2": 1
-        },
-        "8tBQL": {
-          "World 2": 4
-        },
-        "jTKnr": {
-          "World 2": 1
-        },
-        "9yGC2": {
-          "World 2": 1
-        },
-        "CyrDn": {
-          "World 2": 1
-        },
-        "8YRBN": {
-          "World 2": 1
-        },
-        "KdK7N": {
-          "World 2": 1
-        },
-        "WYg89": {
-          "World 2": 1
-        },
-        "NKLLb": {
-          "World 2": 1
-        },
-        "Vq27M": {
-          "World 2": 1
-        },
-        "QymJM": {
-          "World 2": 1
-        },
-        "rQtMb": {
-          "World 2": 1
-        },
-        "JcnBC": {
-          "World 2": 1
-        },
-        "y8G7q": {
-          "World 2": 1
-        },
-        "7nY7w": {
-          "World 2": 1
-        }
-      }
+      "hard": {}
     }
   },
   "last_quest_day": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "quests": {
       "easy": {
         "text": "Win 4 times on Mountains 2",
@@ -2485,13 +2336,13 @@
         "done_at": null
       },
       "medium": {
-        "text": "Win 3 times on World 2",
+        "text": "Win 6 times on Island Kingdom",
         "reward": 100,
         "done_by": null,
         "done_at": null
       },
       "hard": {
-        "text": "Win 6 times on World 1",
+        "text": "Win 6 times on World 2",
         "reward": 150,
         "done_by": null,
         "done_at": null
@@ -38932,10 +38783,29 @@
       "claim_ids": [
         "1586879175292358830"
       ]
+    },
+    "1586895932404924507": {
+      "id": "1586895932404924507",
+      "time": "2026-12-27T23:57:49+00:00",
+      "map": "Scandinavia",
+      "prev": "10.89999",
+      "curr": "10.92859",
+      "contest": false,
+      "accounts": [
+        "STJAm```"
+      ],
+      "claims": [
+        "1280501562342641694"
+      ],
+      "points": 18,
+      "posted": false,
+      "claim_ids": [
+        "1586895933390590063"
+      ]
     }
   },
-  "win_last_id": "1586879175292358830",
-  "team_last_id": "1586892662840107020",
+  "win_last_id": "1586895933390590063",
+  "team_last_id": "1586896802525880373",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
@@ -54455,6 +54325,13 @@
         "time": "2026-12-27T22:12:14+00:00",
         "block": "21:00-00:00",
         "points": 23
+      },
+      "1586895932404924507:1280501562342641694": {
+        "user": "1280501562342641694",
+        "game": "1586895932404924507",
+        "time": "2026-12-27T23:57:49+00:00",
+        "block": "21:00-00:00",
+        "points": 18
       }
     }
   },
