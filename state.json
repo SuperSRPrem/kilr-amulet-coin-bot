@@ -1945,7 +1945,7 @@
       "eligible_match_count": 14
     }
   ],
-  "last_seen_time": "2026-12-28T13:12:52+00:00",
+  "last_seen_time": "2026-12-28T13:18:58+00:00",
   "current_scores": {
     "QCtNL": {
       "points": 8.38,
@@ -2003,9 +2003,9 @@
       "last_score_time": "2026-12-28T09:59:13+00:00"
     },
     "STJAm": {
-      "points": 38.41,
-      "match_count": 2,
-      "last_score_time": "2026-12-28T13:09:19+00:00"
+      "points": 62.94,
+      "match_count": 3,
+      "last_score_time": "2026-12-28T13:18:58+00:00"
     },
     "BctR8": {
       "points": 0.0,
@@ -2061,10 +2061,30 @@
       "points": 0.51,
       "match_count": 1,
       "last_score_time": "2026-12-28T13:12:52+00:00"
+    },
+    "VRGV5": {
+      "points": 6.22,
+      "match_count": 1,
+      "last_score_time": "2026-12-28T13:18:58+00:00"
+    },
+    "BRbNN": {
+      "points": 3.16,
+      "match_count": 1,
+      "last_score_time": "2026-12-28T13:18:58+00:00"
+    },
+    "72959": {
+      "points": 3.09,
+      "match_count": 1,
+      "last_score_time": "2026-12-28T13:18:58+00:00"
+    },
+    "CtkTJ": {
+      "points": 0.0,
+      "match_count": 1,
+      "last_score_time": "2026-12-28T13:18:58+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-28T05:00:00+00:00",
-  "current_cycle_match_count": 8,
+  "current_cycle_match_count": 9,
   "last_announced_event_time": "2026-12-28T05:00:00+00:00",
   "daily_quests": {
     "date": "2026-12-28",
@@ -2118,6 +2138,21 @@
           "World 2": 1
         },
         "tQGq5": {
+          "World 2": 1
+        },
+        "STJAm": {
+          "World 2": 1
+        },
+        "VRGV5": {
+          "World 2": 1
+        },
+        "BRbNN": {
+          "World 2": 1
+        },
+        "72959": {
+          "World 2": 1
+        },
+        "CtkTJ": {
           "World 2": 1
         }
       }
@@ -38763,10 +38798,27 @@
       "claim_ids": [
         "1587096016425975811"
       ]
+    },
+    "1587097549280641085": {
+      "id": "1587097549280641085",
+      "time": "2026-12-28T13:18:58+00:00",
+      "map": "World 2",
+      "prev": "10.70875",
+      "curr": "10.76729",
+      "contest": false,
+      "accounts": [
+        "STJAm```"
+      ],
+      "claims": [],
+      "points": 41,
+      "posted": false,
+      "claim_ids": [
+        "1587097550547329085"
+      ]
     }
   },
-  "win_last_id": "1587096016425975811",
-  "team_last_id": "1587096770314506362",
+  "win_last_id": "1587097550547329085",
+  "team_last_id": "1587100543011262558",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
