@@ -39156,14 +39156,14 @@
       ],
       "claims": [],
       "points": 40,
-      "posted": false,
+      "posted": true,
       "claim_ids": [
         "1587605497190813808"
       ]
     }
   },
   "win_last_id": "1587605497190813808",
-  "team_last_id": "1587610116033880265",
+  "team_last_id": "1587613814386458635",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
