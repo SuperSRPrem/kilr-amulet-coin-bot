@@ -1945,7 +1945,7 @@
       "eligible_match_count": 14
     }
   ],
-  "last_seen_time": "2026-12-29T03:59:44+00:00",
+  "last_seen_time": "2026-12-29T05:49:41+00:00",
   "current_scores": {
     "QCtNL": {
       "points": 8.38,
@@ -1968,9 +1968,9 @@
       "last_score_time": "2026-12-28T05:00:38+00:00"
     },
     "QTr2T": {
-      "points": 23.97,
-      "match_count": 3,
-      "last_score_time": "2026-12-28T23:53:47+00:00"
+      "points": 31.169999999999998,
+      "match_count": 4,
+      "last_score_time": "2026-12-29T05:49:41+00:00"
     },
     "NvvvM": {
       "points": 1.49,
@@ -2231,10 +2231,20 @@
       "points": 0.61,
       "match_count": 1,
       "last_score_time": "2026-12-29T03:47:18+00:00"
+    },
+    "GYWJw": {
+      "points": 2.77,
+      "match_count": 1,
+      "last_score_time": "2026-12-29T05:49:41+00:00"
+    },
+    "YMDbR": {
+      "points": 1.03,
+      "match_count": 1,
+      "last_score_time": "2026-12-29T05:49:41+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-28T05:00:00+00:00",
-  "current_cycle_match_count": 15,
+  "current_cycle_match_count": 16,
   "last_announced_event_time": "2026-12-28T05:00:00+00:00",
   "daily_quests": {
     "date": "2026-12-29",
@@ -39081,10 +39091,27 @@
       "claim_ids": [
         "1587319199817011221"
       ]
+    },
+    "1587346866964537515": {
+      "id": "1587346866964537515",
+      "time": "2026-12-29T05:49:41+00:00",
+      "map": "Anatolia",
+      "prev": "10.17225",
+      "curr": "10.19010",
+      "contest": false,
+      "accounts": [
+        "QTr2T```"
+      ],
+      "claims": [],
+      "points": 12,
+      "posted": false,
+      "claim_ids": [
+        "1587346868520615936"
+      ]
     }
   },
-  "win_last_id": "1587319199817011221",
-  "team_last_id": "1587345896759099437",
+  "win_last_id": "1587346868520615936",
+  "team_last_id": "1587349408645914668",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
