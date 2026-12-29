@@ -1945,7 +1945,7 @@
       "eligible_match_count": 14
     }
   ],
-  "last_seen_time": "2026-12-28T23:23:52+00:00",
+  "last_seen_time": "2026-12-28T23:53:47+00:00",
   "current_scores": {
     "QCtNL": {
       "points": 8.38,
@@ -1968,9 +1968,9 @@
       "last_score_time": "2026-12-28T05:00:38+00:00"
     },
     "QTr2T": {
-      "points": 19.82,
-      "match_count": 2,
-      "last_score_time": "2026-12-28T12:19:52+00:00"
+      "points": 23.97,
+      "match_count": 3,
+      "last_score_time": "2026-12-28T23:53:47+00:00"
     },
     "NvvvM": {
       "points": 1.49,
@@ -2156,22 +2156,62 @@
       "points": 1.12,
       "match_count": 1,
       "last_score_time": "2026-12-28T23:23:52+00:00"
+    },
+    "wbdRd": {
+      "points": 5.35,
+      "match_count": 1,
+      "last_score_time": "2026-12-28T23:53:47+00:00"
+    },
+    "BKF1s": {
+      "points": 3.36,
+      "match_count": 1,
+      "last_score_time": "2026-12-28T23:53:47+00:00"
+    },
+    "YsRY1": {
+      "points": 3.33,
+      "match_count": 1,
+      "last_score_time": "2026-12-28T23:53:47+00:00"
+    },
+    "nb9gM": {
+      "points": 3.06,
+      "match_count": 1,
+      "last_score_time": "2026-12-28T23:53:47+00:00"
+    },
+    "mGq9J": {
+      "points": 2.66,
+      "match_count": 1,
+      "last_score_time": "2026-12-28T23:53:47+00:00"
+    },
+    "7QLvQ": {
+      "points": 1.62,
+      "match_count": 1,
+      "last_score_time": "2026-12-28T23:53:47+00:00"
+    },
+    "7qrYC": {
+      "points": 1.36,
+      "match_count": 1,
+      "last_score_time": "2026-12-28T23:53:47+00:00"
+    },
+    "kVyvL": {
+      "points": 0.1,
+      "match_count": 1,
+      "last_score_time": "2026-12-28T23:53:47+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-28T05:00:00+00:00",
-  "current_cycle_match_count": 12,
+  "current_cycle_match_count": 13,
   "last_announced_event_time": "2026-12-28T05:00:00+00:00",
   "daily_quests": {
-    "date": "2026-12-28",
-    "created_at": "2026-12-28T00:01:27.717529+00:00",
+    "date": "2026-12-29",
+    "created_at": "2026-12-29T00:01:34.101769+00:00",
     "quests": {
       "easy": {
         "level": "easy",
         "kind": "map_wins",
-        "map": "Halo",
+        "map": "Swamp",
         "target": 4,
         "reward": 50,
-        "text": "Win 4 times on Halo",
+        "text": "Win 4 times on Swamp",
         "done_by": null,
         "done_at": null,
         "halfway_posted": false,
@@ -2180,10 +2220,10 @@
       "medium": {
         "level": "medium",
         "kind": "map_wins",
-        "map": "Europe",
-        "target": 4,
+        "map": "World 1",
+        "target": 3,
         "reward": 100,
-        "text": "Win 4 times on Europe",
+        "text": "Win 3 times on World 1",
         "done_by": null,
         "done_at": null,
         "halfway_posted": false,
@@ -2191,95 +2231,69 @@
       },
       "hard": {
         "level": "hard",
-        "kind": "map_wins",
-        "map": "World 2",
+        "kind": "map_set",
+        "maps": [
+          "Europe",
+          "Africa",
+          "North America",
+          "South America",
+          "Asia",
+          "Australia"
+        ],
         "target": 6,
         "reward": 150,
-        "text": "Win 6 times on World 2",
+        "text": "Win on all continent maps",
         "done_by": null,
         "done_at": null,
-        "halfway_posted": true,
-        "last_leader": "Z2Yfi"
+        "halfway_posted": false,
+        "last_leader": null
       }
     },
     "data": {
       "easy": {},
       "medium": {},
       "hard": {
-        "Z2Yfi": {
-          "World 2": 3
+        "wbdRd": {
+          "Australia": 1
         },
-        "GzBlz": {
-          "World 2": 1
+        "QTr2T": {
+          "Australia": 1
         },
-        "tQGq5": {
-          "World 2": 1
+        "BKF1s": {
+          "Australia": 1
         },
-        "STJAm": {
-          "World 2": 1
+        "YsRY1": {
+          "Australia": 1
         },
-        "VRGV5": {
-          "World 2": 1
+        "nb9gM": {
+          "Australia": 1
         },
-        "BRbNN": {
-          "World 2": 1
+        "mGq9J": {
+          "Australia": 1
         },
-        "72959": {
-          "World 2": 1
+        "7QLvQ": {
+          "Australia": 1
         },
-        "CtkTJ": {
-          "World 2": 1
+        "7qrYC": {
+          "Australia": 1
         },
-        "TvQyR": {
-          "World 2": 1
-        },
-        "LVTrB": {
-          "World 2": 1
-        },
-        "tqDY5": {
-          "World 2": 1
-        },
-        "Djkd8": {
-          "World 2": 1
-        },
-        "QV5qT": {
-          "World 2": 1
-        },
-        "wSM3X": {
-          "World 2": 1
-        },
-        "jWrKb": {
-          "World 2": 1
-        },
-        "bJU-v": {
-          "World 2": 1
-        },
-        "29Dyd": {
-          "World 2": 1
-        },
-        "wause": {
-          "World 2": 1
-        },
-        "Qy2Qk": {
-          "World 2": 1
-        },
-        "8YmVR": {
-          "World 2": 1
+        "kVyvL": {
+          "Australia": 1
         }
       }
     }
   },
   "last_quest_day": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "quests": {
       "easy": {
-        "text": "Win 4 times on Mountains 2",
+        "text": "Win 4 times on Halo",
         "reward": 50,
         "done_by": null,
         "done_at": null
       },
       "medium": {
-        "text": "Win 6 times on Island Kingdom",
+        "text": "Win 4 times on Europe",
         "reward": 100,
         "done_by": null,
         "done_at": null
@@ -38973,14 +38987,35 @@
       ],
       "claims": [],
       "points": 10,
-      "posted": false,
+      "posted": true,
       "claim_ids": [
         "1587249794726760570"
       ]
+    },
+    "1587257302593835059": {
+      "id": "1587257302593835059",
+      "time": "2026-12-28T23:53:47+00:00",
+      "map": "Australia",
+      "prev": "10.22745",
+      "curr": "10.26798",
+      "contest": false,
+      "accounts": [
+        "QTr2T",
+        "YsRY1```"
+      ],
+      "claims": [
+        "1306762612679250021",
+        "699484450173747211"
+      ],
+      "points": 27,
+      "posted": false,
+      "claim_ids": [
+        "1587257303869030401"
+      ]
     }
   },
-  "win_last_id": "1587249794726760570",
-  "team_last_id": "1587255060809908387",
+  "win_last_id": "1587257303869030401",
+  "team_last_id": "1587259062934962187",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
@@ -54542,6 +54577,20 @@
         "time": "2026-12-28T13:12:52+00:00",
         "block": "12:00-15:00",
         "points": 35
+      },
+      "1587257302593835059:1306762612679250021": {
+        "user": "1306762612679250021",
+        "game": "1587257302593835059",
+        "time": "2026-12-28T23:53:47+00:00",
+        "block": "21:00-00:00",
+        "points": 27
+      },
+      "1587257302593835059:699484450173747211": {
+        "user": "699484450173747211",
+        "game": "1587257302593835059",
+        "time": "2026-12-28T23:53:47+00:00",
+        "block": "21:00-00:00",
+        "points": 27
       }
     }
   },
