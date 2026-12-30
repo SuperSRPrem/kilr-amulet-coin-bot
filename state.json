@@ -2054,16 +2054,16 @@
   "current_cycle_match_count": 3,
   "last_announced_event_time": "2026-12-29T16:00:00+00:00",
   "daily_quests": {
-    "date": "2026-12-29",
-    "created_at": "2026-12-29T00:01:34.101769+00:00",
+    "date": "2026-12-30",
+    "created_at": "2026-12-30T00:01:33.400095+00:00",
     "quests": {
       "easy": {
         "level": "easy",
         "kind": "map_wins",
-        "map": "Swamp",
+        "map": "Island",
         "target": 4,
         "reward": 50,
-        "text": "Win 4 times on Swamp",
+        "text": "Win 4 times on Island",
         "done_by": null,
         "done_at": null,
         "halfway_posted": false,
@@ -2072,10 +2072,10 @@
       "medium": {
         "level": "medium",
         "kind": "map_wins",
-        "map": "World 1",
-        "target": 3,
+        "map": "Europe",
+        "target": 4,
         "reward": 100,
-        "text": "Win 3 times on World 1",
+        "text": "Win 4 times on Europe",
         "done_by": null,
         "done_at": null,
         "halfway_posted": false,
@@ -2083,18 +2083,11 @@
       },
       "hard": {
         "level": "hard",
-        "kind": "map_set",
-        "maps": [
-          "Europe",
-          "Africa",
-          "North America",
-          "South America",
-          "Asia",
-          "Australia"
-        ],
+        "kind": "map_wins",
+        "map": "World 2",
         "target": 6,
         "reward": 150,
-        "text": "Win on all continent maps",
+        "text": "Win 6 times on World 2",
         "done_by": null,
         "done_at": null,
         "halfway_posted": false,
@@ -2104,78 +2097,26 @@
     "data": {
       "easy": {},
       "medium": {},
-      "hard": {
-        "wbdRd": {
-          "Australia": 1
-        },
-        "QTr2T": {
-          "Australia": 1
-        },
-        "BKF1s": {
-          "Australia": 1
-        },
-        "YsRY1": {
-          "Australia": 1
-        },
-        "nb9gM": {
-          "Australia": 1
-        },
-        "mGq9J": {
-          "Australia": 1
-        },
-        "7QLvQ": {
-          "Australia": 1
-        },
-        "7qrYC": {
-          "Australia": 1
-        },
-        "kVyvL": {
-          "Australia": 1
-        },
-        "2LQTr": {
-          "Asia": 1
-        },
-        "TLNMN": {
-          "Asia": 1
-        },
-        "WW8km": {
-          "Asia": 1
-        },
-        "7MGym": {
-          "Asia": 1
-        },
-        "G4LJY": {
-          "Asia": 1
-        },
-        "QtByR": {
-          "Asia": 1
-        },
-        "7gMjc": {
-          "Asia": 1
-        },
-        "mcdKM": {
-          "Asia": 1
-        }
-      }
+      "hard": {}
     }
   },
   "last_quest_day": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "quests": {
       "easy": {
-        "text": "Win 4 times on Halo",
+        "text": "Win 4 times on Swamp",
         "reward": 50,
         "done_by": null,
         "done_at": null
       },
       "medium": {
-        "text": "Win 4 times on Europe",
+        "text": "Win 3 times on World 1",
         "reward": 100,
         "done_by": null,
         "done_at": null
       },
       "hard": {
-        "text": "Win 6 times on World 2",
+        "text": "Win on all continent maps",
         "reward": 150,
         "done_by": null,
         "done_at": null
@@ -39163,7 +39104,7 @@
     }
   },
   "win_last_id": "1587605497190813808",
-  "team_last_id": "1587617575603404983",
+  "team_last_id": "1587621601791180973",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
