@@ -1952,7 +1952,7 @@
       "eligible_match_count": 25
     }
   ],
-  "last_seen_time": "2026-12-30T05:15:49+00:00",
+  "last_seen_time": "2026-12-30T05:47:18+00:00",
   "current_scores": {
     "wqV9b": {
       "points": 10.59,
@@ -2055,9 +2055,9 @@
       "last_score_time": "2026-12-30T02:53:33+00:00"
     },
     "VvBtJ": {
-      "points": 18.92,
-      "match_count": 1,
-      "last_score_time": "2026-12-30T02:53:33+00:00"
+      "points": 18.950000000000003,
+      "match_count": 2,
+      "last_score_time": "2026-12-30T05:47:18+00:00"
     },
     "fd4KF": {
       "points": 5.58,
@@ -2095,13 +2095,28 @@
       "last_score_time": "2026-12-30T02:53:33+00:00"
     },
     "dyKXY": {
-      "points": 18.0,
+      "points": 20.45,
+      "match_count": 2,
+      "last_score_time": "2026-12-30T05:47:18+00:00"
+    },
+    "2dKmg": {
+      "points": 5.69,
       "match_count": 1,
-      "last_score_time": "2026-12-30T05:15:49+00:00"
+      "last_score_time": "2026-12-30T05:47:18+00:00"
+    },
+    "UXUc9": {
+      "points": 2.57,
+      "match_count": 1,
+      "last_score_time": "2026-12-30T05:47:18+00:00"
+    },
+    "TRTRt": {
+      "points": 1.26,
+      "match_count": 1,
+      "last_score_time": "2026-12-30T05:47:18+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-29T16:00:00+00:00",
-  "current_cycle_match_count": 5,
+  "current_cycle_match_count": 6,
   "last_announced_event_time": "2026-12-29T16:00:00+00:00",
   "daily_quests": {
     "date": "2026-12-30",
@@ -39222,10 +39237,27 @@
       "claim_ids": [
         "1587700737255800832"
       ]
+    },
+    "1587708651798536254": {
+      "id": "1587708651798536254",
+      "time": "2026-12-30T05:47:18+00:00",
+      "map": "Middle East",
+      "prev": "9.88252",
+      "curr": "9.90203",
+      "contest": false,
+      "accounts": [
+        "dyKXY```"
+      ],
+      "claims": [],
+      "points": 13,
+      "posted": false,
+      "claim_ids": [
+        "1587708652834263144"
+      ]
     }
   },
-  "win_last_id": "1587700737255800832",
-  "team_last_id": "1587708171730821131",
+  "win_last_id": "1587708652834263144",
+  "team_last_id": "1587711959967465573",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
