@@ -1959,7 +1959,7 @@
       "eligible_match_count": 11
     }
   ],
-  "last_seen_time": "2026-12-30T16:45:25+00:00",
+  "last_seen_time": "2026-12-30T19:02:30+00:00",
   "current_scores": {
     "TLq7n": {
       "points": 171.52,
@@ -1970,10 +1970,20 @@
       "points": 0.48,
       "match_count": 1,
       "last_score_time": "2026-12-30T16:45:25+00:00"
+    },
+    "wSM3X": {
+      "points": 58.64,
+      "match_count": 1,
+      "last_score_time": "2026-12-30T19:02:30+00:00"
+    },
+    "wMM2j": {
+      "points": 0.36,
+      "match_count": 1,
+      "last_score_time": "2026-12-30T19:02:30+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-30T15:30:00+00:00",
-  "current_cycle_match_count": 1,
+  "current_cycle_match_count": 2,
   "last_announced_event_time": "2026-12-30T15:30:00+00:00",
   "daily_quests": {
     "date": "2026-12-30",
@@ -2145,6 +2155,12 @@
           "World 2": 1
         },
         "79kYL": {
+          "World 2": 1
+        },
+        "wSM3X": {
+          "World 2": 1
+        },
+        "wMM2j": {
           "World 2": 1
         }
       }
@@ -39323,10 +39339,27 @@
       "claim_ids": [
         "1587874280127991970"
       ]
+    },
+    "1587908781654679695": {
+      "id": "1587908781654679695",
+      "time": "2026-12-30T19:02:30+00:00",
+      "map": "World 2",
+      "prev": "10.04096",
+      "curr": "10.13640",
+      "contest": false,
+      "accounts": [
+        "wSM3X```"
+      ],
+      "claims": [],
+      "points": 63,
+      "posted": false,
+      "claim_ids": [
+        "1587908783479460082"
+      ]
     }
   },
-  "win_last_id": "1587874280127991970",
-  "team_last_id": "1587908467270623296",
+  "win_last_id": "1587908783479460082",
+  "team_last_id": "1587911980612583556",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
