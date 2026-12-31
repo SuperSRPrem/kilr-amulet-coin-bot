@@ -2081,16 +2081,16 @@
   "current_cycle_match_count": 3,
   "last_announced_event_time": "2026-12-30T15:30:00+00:00",
   "daily_quests": {
-    "date": "2026-12-30",
-    "created_at": "2026-12-30T00:01:33.400095+00:00",
+    "date": "2026-12-31",
+    "created_at": "2026-12-31T00:01:35.741891+00:00",
     "quests": {
       "easy": {
         "level": "easy",
         "kind": "map_wins",
-        "map": "Island",
+        "map": "Swamp",
         "target": 4,
         "reward": 50,
-        "text": "Win 4 times on Island",
+        "text": "Win 4 times on Swamp",
         "done_by": null,
         "done_at": null,
         "halfway_posted": false,
@@ -2099,10 +2099,10 @@
       "medium": {
         "level": "medium",
         "kind": "map_wins",
-        "map": "Europe",
+        "map": "North America",
         "target": 4,
         "reward": 100,
-        "text": "Win 4 times on Europe",
+        "text": "Win 4 times on North America",
         "done_by": null,
         "done_at": null,
         "halfway_posted": false,
@@ -2110,11 +2110,17 @@
       },
       "hard": {
         "level": "hard",
-        "kind": "map_wins",
-        "map": "World 2",
-        "target": 6,
+        "kind": "map_set",
+        "maps": [
+          "Caucasia",
+          "Scandinavia",
+          "Middle East",
+          "British Isles",
+          "Mare Nostrum"
+        ],
+        "target": 5,
         "reward": 150,
-        "text": "Win 6 times on World 2",
+        "text": "Win on all regional maps",
         "done_by": null,
         "done_at": null,
         "halfway_posted": false,
@@ -2123,215 +2129,27 @@
     },
     "data": {
       "easy": {},
-      "medium": {
-        "dyKXY": {
-          "Europe": 1
-        },
-        "GGgGG": {
-          "Europe": 1
-        },
-        "MkMkk": {
-          "Europe": 1
-        },
-        "dm5nb": {
-          "Europe": 1
-        },
-        "VWMgw": {
-          "Europe": 1
-        },
-        "Tnggt": {
-          "Europe": 1
-        },
-        "psE1Z": {
-          "Europe": 1
-        },
-        "BdcMb": {
-          "Europe": 1
-        },
-        "TLq7n": {
-          "Europe": 1
-        },
-        "9nNRn": {
-          "Europe": 1
-        }
-      },
-      "hard": {
-        "KNcgk": {
-          "World 2": 1
-        },
-        "VvBtJ": {
-          "World 2": 1
-        },
-        "YsRY1": {
-          "World 2": 1
-        },
-        "fd4KF": {
-          "World 2": 1
-        },
-        "y9JLG": {
-          "World 2": 1
-        },
-        "-6vsM": {
-          "World 2": 1
-        },
-        "MrQvn": {
-          "World 2": 1
-        },
-        "jqy9w": {
-          "World 2": 1
-        },
-        "TNqL5": {
-          "World 2": 1
-        },
-        "YLyRW": {
-          "World 2": 1
-        },
-        "GGgGG": {
-          "World 2": 2
-        },
-        "KCvqU": {
-          "World 2": 1
-        },
-        "gLDqB": {
-          "World 2": 1
-        },
-        "L5Mcg": {
-          "World 2": 1
-        },
-        "Lc7qQ": {
-          "World 2": 1
-        },
-        "WcjCT": {
-          "World 2": 1
-        },
-        "T5RkB": {
-          "World 2": 1
-        },
-        "T7Qm2": {
-          "World 2": 1
-        },
-        "ngQwq": {
-          "World 2": 1
-        },
-        "bbB2B": {
-          "World 2": 1
-        },
-        "ntQMt": {
-          "World 2": 1
-        },
-        "TMRRN": {
-          "World 2": 1
-        },
-        "tv999": {
-          "World 2": 1
-        },
-        "psE1Z": {
-          "World 2": 1
-        },
-        "nbTvT": {
-          "World 2": 1
-        },
-        "cYK9D": {
-          "World 2": 2
-        },
-        "Z2Yfi": {
-          "World 2": 1
-        },
-        "YKCbC": {
-          "World 2": 1
-        },
-        "QYRTk": {
-          "World 2": 1
-        },
-        "SLqOx": {
-          "World 2": 1
-        },
-        "8wKvq": {
-          "World 2": 1
-        },
-        "79kYL": {
-          "World 2": 1
-        },
-        "wSM3X": {
-          "World 2": 1
-        },
-        "wMM2j": {
-          "World 2": 1
-        },
-        "Oyf9y": {
-          "World 2": 1
-        },
-        "Lrt7N": {
-          "World 2": 1
-        },
-        "cgbdL": {
-          "World 2": 1
-        },
-        "elPnm": {
-          "World 2": 1
-        },
-        "MBYjk": {
-          "World 2": 1
-        },
-        "RtQtq": {
-          "World 2": 1
-        },
-        "7b5nv": {
-          "World 2": 1
-        },
-        "WgMQJ": {
-          "World 2": 1
-        },
-        "QJNDN": {
-          "World 2": 1
-        },
-        "QbLGM": {
-          "World 2": 1
-        },
-        "2KTbD": {
-          "World 2": 1
-        },
-        "V855m": {
-          "World 2": 1
-        },
-        "9Bvrv": {
-          "World 2": 1
-        },
-        "WCRJj": {
-          "World 2": 1
-        },
-        "9kgDj": {
-          "World 2": 1
-        },
-        "DnbGD": {
-          "World 2": 1
-        },
-        "9tnQV": {
-          "World 2": 1
-        },
-        "2VcKq": {
-          "World 2": 1
-        }
-      }
+      "medium": {},
+      "hard": {}
     }
   },
   "last_quest_day": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "quests": {
       "easy": {
-        "text": "Win 4 times on Swamp",
+        "text": "Win 4 times on Island",
         "reward": 50,
         "done_by": null,
         "done_at": null
       },
       "medium": {
-        "text": "Win 3 times on World 1",
+        "text": "Win 4 times on Europe",
         "reward": 100,
         "done_by": null,
         "done_at": null
       },
       "hard": {
-        "text": "Win on all continent maps",
+        "text": "Win 6 times on World 2",
         "reward": 150,
         "done_by": null,
         "done_at": null
@@ -39531,7 +39349,7 @@
     }
   },
   "win_last_id": "1587928426449215589",
-  "team_last_id": "1587979802114130052",
+  "team_last_id": "1587983727097675837",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
