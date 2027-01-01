@@ -1966,7 +1966,7 @@
       "eligible_match_count": 12
     }
   ],
-  "last_seen_time": "2027-01-01T08:52:41+00:00",
+  "last_seen_time": "2027-01-01T09:45:26+00:00",
   "current_scores": {
     "tv999": {
       "points": 18.37,
@@ -2102,10 +2102,25 @@
       "points": 0.31,
       "match_count": 1,
       "last_score_time": "2027-01-01T08:52:41+00:00"
+    },
+    "_tFM4": {
+      "points": 20.4,
+      "match_count": 1,
+      "last_score_time": "2027-01-01T09:45:26+00:00"
+    },
+    "uloJq": {
+      "points": 1.57,
+      "match_count": 1,
+      "last_score_time": "2027-01-01T09:45:26+00:00"
+    },
+    "krk5g": {
+      "points": 1.04,
+      "match_count": 1,
+      "last_score_time": "2027-01-01T09:45:26+00:00"
     }
   },
   "current_cycle_started_at": "2026-12-31T21:00:00+00:00",
-  "current_cycle_match_count": 4,
+  "current_cycle_match_count": 5,
   "last_announced_event_time": "2026-12-31T21:00:00+00:00",
   "daily_quests": {
     "date": "2027-01-01",
@@ -2185,6 +2200,15 @@
         },
         "RCt7M": {
           "Europe": 1
+        },
+        "_tFM4": {
+          "Australia": 1
+        },
+        "uloJq": {
+          "Australia": 1
+        },
+        "krk5g": {
+          "Australia": 1
         }
       }
     }
@@ -39660,10 +39684,28 @@
       "claim_ids": [
         "1588480085793443913"
       ]
+    },
+    "1588493364016189565": {
+      "id": "1588493364016189565",
+      "time": "2027-01-01T09:45:26+00:00",
+      "map": "Australia",
+      "prev": "10.03976",
+      "curr": "10.07712",
+      "contest": false,
+      "accounts": [
+        "_tFM4",
+        "krk5g```"
+      ],
+      "claims": [],
+      "points": 25,
+      "posted": false,
+      "claim_ids": [
+        "1588493366234972172"
+      ]
     }
   },
-  "win_last_id": "1588480085793443913",
-  "team_last_id": "1588489349354229831",
+  "win_last_id": "1588493366234972172",
+  "team_last_id": "1588493371314544804",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
