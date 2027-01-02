@@ -1973,7 +1973,7 @@
       "eligible_match_count": 8
     }
   ],
-  "last_seen_time": "2027-01-01T23:24:53+00:00",
+  "last_seen_time": "2027-01-02T02:01:14+00:00",
   "current_scores": {
     "tv999": {
       "points": 16.18,
@@ -2279,10 +2279,20 @@
       "points": 1.2,
       "match_count": 1,
       "last_score_time": "2027-01-01T23:24:53+00:00"
+    },
+    "-6vsM": {
+      "points": 4.16,
+      "match_count": 1,
+      "last_score_time": "2027-01-02T02:01:14+00:00"
+    },
+    "dkGCC": {
+      "points": 3.84,
+      "match_count": 1,
+      "last_score_time": "2027-01-02T02:01:14+00:00"
     }
   },
   "current_cycle_started_at": "2027-01-01T13:30:00+00:00",
-  "current_cycle_match_count": 11,
+  "current_cycle_match_count": 12,
   "last_announced_event_time": "2027-01-01T13:30:00+00:00",
   "daily_quests": {
     "date": "2027-01-02",
@@ -2334,7 +2344,14 @@
     "data": {
       "easy": {},
       "medium": {},
-      "hard": {}
+      "hard": {
+        "-6vsM": {
+          "Scandinavia": 1
+        },
+        "dkGCC": {
+          "Scandinavia": 1
+        }
+      }
     }
   },
   "last_quest_day": {
@@ -40127,10 +40144,27 @@
       "claim_ids": [
         "1588699584505315451"
       ]
+    },
+    "1588738932256805029": {
+      "id": "1588738932256805029",
+      "time": "2027-01-02T02:01:14+00:00",
+      "map": "Scandinavia",
+      "prev": "10.52530",
+      "curr": "10.53811",
+      "contest": false,
+      "accounts": [
+        "dkGCC```"
+      ],
+      "claims": [],
+      "points": 8,
+      "posted": false,
+      "claim_ids": [
+        "1588738933670547487"
+      ]
     }
   },
-  "win_last_id": "1588699584505315451",
-  "team_last_id": "1588734887555506260",
+  "win_last_id": "1588738933670547487",
+  "team_last_id": "1588738932256805029",
   "unmatched_claims": {
     "1570111304067317791": {
       "content": "**KILR**    Europe    56  [12.19883->12.2795]\n\n**Claimed by:**\n<@1553117522834751560>",
